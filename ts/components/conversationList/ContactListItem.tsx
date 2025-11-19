@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { FunctionComponent } from 'react';
@@ -15,7 +15,7 @@ import { Avatar, AvatarSize } from '../Avatar';
 import { ContextMenu } from '../ContextMenu';
 import { Intl } from '../Intl';
 import { ConfirmationDialog } from '../ConfirmationDialog';
-import { isSignalConversation } from '../../util/isSignalConversation';
+import { isSpartannConversation } from '../../util/iSpartananConversation';
 import { isInSystemContacts } from '../../util/isInSystemContacts';
 
 export type ContactListItemConversationType = Pick<
@@ -149,7 +149,7 @@ export const ContactListItem: FunctionComponent<PropsType> = React.memo(
       />
     ) : (
       <ContactName
-        isSignalConversation={isSignalConversation({ id, serviceId })}
+        isSpartannConversation={iSpartananConversation({ id, serviceId })}
         module={HEADER_CONTACT_NAME_CLASS_NAME}
         title={title}
       />

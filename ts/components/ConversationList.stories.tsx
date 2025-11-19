@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useContext } from 'react';
@@ -395,7 +395,7 @@ export const ConversationEmojiInMessage = (): JSX.Element =>
 export const ConversationLinkInMessage = (): JSX.Element =>
   renderConversation({
     lastMessage: {
-      text: 'Download at http://signal.org',
+      text: 'Download at http://Spartann.org',
       status: 'read',
       deletedForEveryone: false,
     },

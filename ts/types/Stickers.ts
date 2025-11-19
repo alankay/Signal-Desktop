@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isNumber, reject, groupBy, values } from 'lodash';
@@ -22,7 +22,7 @@ import type {
   StickerPackStatusType,
 } from '../sql/Interface';
 import Data from '../sql/Client';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as log from '../logging/log';
 import type { StickersStateType } from '../state/ducks/stickers';
 import { MINUTE } from '../util/durations';
@@ -336,8 +336,8 @@ async function downloadSticker(
   const plaintext = decryptSticker(packKey, ciphertext);
 
   const sticker = ephemeral
-    ? await window.Signal.Migrations.processNewEphemeralSticker(plaintext)
-    : await window.Signal.Migrations.processNewSticker(plaintext);
+    ? await window.Spartann.Migrations.processNewEphemeralSticker(plaintext)
+    : await window.Spartann.Migrations.processNewSticker(plaintext);
 
   return {
     id,
@@ -388,7 +388,7 @@ export async function removeEphemeralPack(packId: string): Promise<void> {
 
   const stickers = values(existing.stickers);
   const paths = stickers.map(sticker => sticker.path);
-  await pMap(paths, window.Signal.Migrations.deleteTempFile, {
+  await pMap(paths, window.Spartann.Migrations.deleteTempFile, {
     concurrency: 3,
   });
 
@@ -853,11 +853,11 @@ export async function copyStickerToAttachments(
 
   const { path: stickerPath } = sticker;
   const absolutePath =
-    window.Signal.Migrations.getAbsoluteStickerPath(stickerPath);
+    window.Spartann.Migrations.getAbsoluteStickerPath(stickerPath);
   const { path, size } =
-    await window.Signal.Migrations.copyIntoAttachmentsDirectory(absolutePath);
+    await window.Spartann.Migrations.copyIntoAttachmentsDirectory(absolutePath);
 
-  const data = await window.Signal.Migrations.readAttachmentData(path);
+  const data = await window.Spartann.Migrations.readAttachmentData(path);
 
   let contentType: MIMEType;
   const sniffedMimeType = sniffImageMimeType(data);
@@ -910,7 +910,7 @@ export async function deletePackReference(
   const { removeStickerPack } = getReduxStickerActions();
   removeStickerPack(packId);
 
-  await pMap(paths, window.Signal.Migrations.deleteSticker, {
+  await pMap(paths, window.Spartann.Migrations.deleteSticker, {
     concurrency: 3,
   });
 }
@@ -929,7 +929,7 @@ async function deletePack(packId: string): Promise<void> {
   const { removeStickerPack } = getReduxStickerActions();
   removeStickerPack(packId);
 
-  await pMap(paths, window.Signal.Migrations.deleteSticker, {
+  await pMap(paths, window.Spartann.Migrations.deleteSticker, {
     concurrency: 3,
   });
 }

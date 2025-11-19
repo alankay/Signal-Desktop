@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -8,7 +8,7 @@ import { PermissionsPopup } from '../../components/PermissionsPopup';
 import { i18n } from '../sandboxedInit';
 import { strictAssert } from '../../util/assert';
 
-const { PermissionsWindowProps } = window.Signal;
+const { PermissionsWindowProps } = window.Spartann;
 
 strictAssert(PermissionsWindowProps, 'window values not provided');
 

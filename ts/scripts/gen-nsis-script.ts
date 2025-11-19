@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { createIntl } from '@formatjs/intl';
@@ -15,7 +15,7 @@ import { REQUIRED_LANGUAGES, LCID } from '../util/nsis';
 
 const STRING_VARS = new Map([
   [
-    'signalMinWinVersionErr',
+    'SpartannMinWinVersionErr',
     {
       id: 'icu:UnsupportedOSErrorToast',
       replacements: {
@@ -24,7 +24,7 @@ const STRING_VARS = new Map([
     },
   ],
   [
-    'signalMinAppVersionErr',
+    'SpartannMinAppVersionErr',
     {
       id: 'icu:NSIS__semver-downgrade',
       replacements: {},
@@ -99,9 +99,9 @@ for (const lang of REQUIRED_LANGUAGES) {
 // See: https://www.electron.build/configuration/nsis.html#custom-nsis-script
 //   for description of what `build/installer.nsh` does.
 fs.writeFileSync(
-  path.join(ROOT_DIR, 'build', 'SignalStrings.nsh'),
+  path.join(ROOT_DIR, 'build', 'SpartannStrings.nsh'),
   [
-    '# Copyright 2023 Signal Messenger, LLC',
+    '# Copyright 2023 Spartann Messenger, LLC',
     '# SPDX-License-Identifier: AGPL-3.0-only',
     '#',
     '# DO NOT EDIT. This is a generated file.',

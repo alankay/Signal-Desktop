@@ -1,10 +1,10 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
 import * as sinon from 'sinon';
 import { cloneDeep, noop } from 'lodash';
-import type { PeekInfo } from '@signalapp/ringrtc';
+import type { PeekInfo } from '@Spartannapp/ringrtc';
 import type { StateType as RootStateType } from '../../../state/reducer';
 import { reducer as rootReducer } from '../../../state/reducer';
 import { noopAction } from '../../../state/ducks/noop';

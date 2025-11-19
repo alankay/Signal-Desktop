@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 // We ["MUST NOT generate more than three digits after the decimal point"][0]. We use a
@@ -7,7 +7,7 @@
 //   in some cases][1].
 //
 // [0]: https://httpwg.org/specs/rfc7231.html#quality.values
-// [1]: https://github.com/signalapp/Signal-Server/blob/bf6d3aa32407ff52b5547ed6ce2e7a2f2bbb0f03/service/src/main/java/org/signal/i18n/HeaderControlledResourceBundleLookup.java#L19
+// [1]: https://github.com/SpartannappSpartanan-Server/blob/bf6d3aa32407ff52b5547ed6ce2e7a2f2bbb0f03/service/src/main/java/orSpartantan/i18n/HeaderControlledResourceBundleLookup.java#L19
 const MAX_LANGUAGES_TO_FORMAT = 28;
 
 export function formatAcceptLanguageHeader(

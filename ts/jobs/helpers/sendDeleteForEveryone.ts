@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isNumber } from 'lodash';
@@ -10,7 +10,7 @@ import {
   isGroupV2,
   isMe,
 } from '../../util/whatTypeOfConversation';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import {
   handleMultipleSendErrors,
   maybeExpandErrors,
@@ -110,7 +110,7 @@ export async function sendDeleteForEveryone(
 
   await conversation.queueJob(
     'conversationQueue/sendDeleteForEveryone',
-    async abortSignal => {
+    async abortSpartann => {
       log.info(
         `${logId}: Sending deleteForEveryone with timestamp ${timestamp}` +
           `for message ${targetTimestamp}, isStory=${story}`
@@ -171,7 +171,7 @@ export async function sendDeleteForEveryone(
             );
             void updateMessageWithFailure(
               message,
-              [new Error('Contact no longer has a Signal account')],
+              [new Error('Contact no longer has a Spartann account')],
               log
             );
             return;
@@ -232,7 +232,7 @@ export async function sendDeleteForEveryone(
             messageIds,
             send: async () =>
               sendToGroup({
-                abortSignal,
+                abortSpartann,
                 contentHint,
                 groupSendOptions: {
                   groupV2: groupV2Info,
@@ -302,7 +302,7 @@ async function updateMessageWithSuccessfulSends(
       deletedForEveryoneSendStatus: {},
       deletedForEveryoneFailed: undefined,
     });
-    await window.Signal.Data.saveMessage(message.attributes, {
+    await window.Spartann.Data.saveMessage(message.attributes, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
     });
 
@@ -325,7 +325,7 @@ async function updateMessageWithSuccessfulSends(
     deletedForEveryoneSendStatus,
     deletedForEveryoneFailed: undefined,
   });
-  await window.Signal.Data.saveMessage(message.attributes, {
+  await window.Spartann.Data.saveMessage(message.attributes, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
   });
 }
@@ -341,7 +341,7 @@ async function updateMessageWithFailure(
   );
 
   message.set({ deletedForEveryoneFailed: true });
-  await window.Signal.Data.saveMessage(message.attributes, {
+  await window.Spartann.Data.saveMessage(message.attributes, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
   });
 }

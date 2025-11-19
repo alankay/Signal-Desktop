@@ -1,10 +1,10 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useEffect, useState } from 'react';
 
 export function useIsWindowActive(): boolean {
-  const { activeWindowService } = window.SignalContext;
+  const { activeWindowService } = window.SpartannContext;
   const [isActive, setIsActive] = useState(activeWindowService.isActive());
 
   useEffect(() => {

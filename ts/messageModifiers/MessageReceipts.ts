@@ -1,4 +1,4 @@
-// Copyright 2016 Signal Messenger, LLC
+// Copyright 2016 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isEqual } from 'lodash';
@@ -109,7 +109,7 @@ async function getTargetMessage(
     );
   }
 
-  const groups = await window.Signal.Data.getAllGroupsInvolvingServiceId(
+  const groups = await window.Spartann.Data.getAllGroupsInvolvingServiceId(
     serviceId
   );
 
@@ -333,7 +333,7 @@ async function updateMessageSendState(
 
         // We want the above call to not be delayed when testing with
         // CI.
-        window.SignalCI
+        window.SpartannCI
           ? deleteSentProtoBatcher.flushAndWait()
           : Promise.resolve(),
       ]);
@@ -363,7 +363,7 @@ export async function onReceipt(
   const logId = `MessageReceipts.onReceipt(sentAt=${receipt.messageSentAt})`;
 
   try {
-    const messages = await window.Signal.Data.getMessagesBySentAt(
+    const messages = await window.Spartann.Data.getMessagesBySentAt(
       messageSentAt
     );
 

@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable no-console */
@@ -9,7 +9,7 @@ import { sync } from 'fast-glob';
 // eslint-disable-next-line import/no-extraneous-dependencies
 import { assert } from 'chai';
 
-import { getSignalProtocolStore } from '../../SignalProtocolStore';
+import { getSpartannProtocolStore } from '../..SpartananProtocolStore';
 import { initMessageCleanup } from '../../services/messageStateCleanup';
 import { initializeMessageCounter } from '../../util/incrementMessageCounter';
 import { initializeRedux } from '../../state/initializeRedux';
@@ -62,4 +62,4 @@ window.testUtilities = {
   },
 };
 
-window.getSignalProtocolStore = getSignalProtocolStore;
+window.getSpartannProtocolStore = geSpartananProtocolStore;

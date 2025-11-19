@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -10,7 +10,7 @@ import { Preferences } from '../../components/Preferences';
 import { startInteractionMode } from '../../services/InteractionMode';
 import { strictAssert } from '../../util/assert';
 
-const { SettingsWindowProps } = window.Signal;
+const { SettingsWindowProps } = window.Spartann;
 
 strictAssert(SettingsWindowProps, 'window values not provided');
 

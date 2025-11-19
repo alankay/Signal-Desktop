@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { noop } from 'lodash';
@@ -190,7 +190,7 @@ export async function deleteStoryForEveryone(
     await conversationJobQueue.add(jobData, async jobToInsert => {
       log.info(`${logId}: Deleting message with job ${jobToInsert.id}`);
 
-      await window.Signal.Data.saveMessage(message.attributes, {
+      await window.Spartann.Data.saveMessage(message.attributes, {
         jobToInsert,
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });

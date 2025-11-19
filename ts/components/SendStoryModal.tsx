@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useEffect, useMemo, useState } from 'react';
@@ -70,7 +70,7 @@ export type PropsType = {
     listIds: Array<StoryDistributionIdString>,
     conversationIds: Array<string>
   ) => unknown;
-  signalConnections: Array<ConversationType>;
+  SpartannConnections: Array<ConversationType>;
   theme: ThemeType;
   toggleGroupsForStorySend: (cids: Array<string>) => Promise<void>;
   mostRecentActiveStoryTimestampByGroupOrDistributionList: Record<
@@ -84,8 +84,8 @@ export type PropsType = {
   | 'onRemoveMembers'
   | 'onRepliesNReactionsChanged'
   | 'onViewersUpdated'
-  | 'setMyStoriesToAllSignalConnections'
-  | 'toggleSignalConnectionsModal'
+  | 'setMyStoriesToAllSpartannConnections'
+  | 'toggleSpartannConnectionsModal'
 >;
 
 enum SendStoryPage {
@@ -104,7 +104,7 @@ type PageType = SendStoryPage | StoriesSettingsPage;
 
 function getListMemberServiceIds(
   list: StoryDistributionListWithMembersDataType,
-  signalConnections: Array<ConversationType>
+  SpartannConnections: Array<ConversationType>
 ): Array<ServiceIdString> {
   const memberServiceIds = list.members
     .map(({ serviceId }) => serviceId)
@@ -112,7 +112,7 @@ function getListMemberServiceIds(
 
   if (list.id === MY_STORY_ID && list.isBlockList) {
     const excludeServiceIds = new Set<ServiceIdString>(memberServiceIds);
-    return signalConnections
+    return SpartannConnections
       .map(conversation => conversation.serviceId)
       .filter(isNotNil)
       .filter(serviceId => !excludeServiceIds.has(serviceId));
@@ -141,12 +141,12 @@ export function SendStoryModal({
   onSelectedStoryList,
   onSend,
   onViewersUpdated,
-  setMyStoriesToAllSignalConnections,
-  signalConnections,
+  setMyStoriesToAllSpartannConnections,
+  SpartannConnections,
   theme,
   toggleGroupsForStorySend,
   mostRecentActiveStoryTimestampByGroupOrDistributionList,
-  toggleSignalConnectionsModal,
+  toggleSpartannConnectionsModal,
   onMediaPlaybackStart,
 }: PropsType): JSX.Element {
   const [page, setPage] = useState<PageType>(Page.SendStory);
@@ -316,7 +316,7 @@ export function SendStoryModal({
                 if (stagedMyStories.members.length) {
                   onHideMyStoriesFrom(serviceIds);
                 } else {
-                  setMyStoriesToAllSignalConnections();
+                  setMyStoriesToAllSpartannConnections();
                 }
               } else {
                 onViewersUpdated(MY_STORY_ID, serviceIds);
@@ -346,7 +346,7 @@ export function SendStoryModal({
           i18n={i18n}
           kind="privacy"
           myStories={stagedMyStories}
-          signalConnectionsCount={signalConnections.length}
+          SpartannConnectionsCount=SpartananConnections.length}
           onClickExclude={() => {
             let nextSelectedContacts = stagedMyStories.members;
 
@@ -377,7 +377,7 @@ export function SendStoryModal({
             setPage(Page.AddViewer);
           }}
           setSelectedContacts={setSelectedContacts}
-          setMyStoriesToAllSignalConnections={() => {
+          setMyStoriesToAllSpartannConnections={() => {
             setStagedMyStories(myStories => ({
               ...myStories,
               isBlockList: true,
@@ -385,7 +385,7 @@ export function SendStoryModal({
             }));
             setSelectedContacts([]);
           }}
-          toggleSignalConnectionsModal={toggleSignalConnectionsModal}
+          toggleSpartannConnectionsModal={togglSpartananConnectionsModal}
         />
       </ModalPage>
     );
@@ -395,14 +395,16 @@ export function SendStoryModal({
         getPreferredBadge={getPreferredBadge}
         i18n={i18n}
         listToEdit={listToEdit}
-        signalConnectionsCount={signalConnections.length}
+        SpartannConnectionsCount=SpartananConnections.length}
         onRemoveMembers={onRemoveMembers}
         onRepliesNReactionsChanged={onRepliesNReactionsChanged}
         setConfirmDeleteList={setConfirmDeleteList}
-        setMyStoriesToAllSignalConnections={setMyStoriesToAllSignalConnections}
-        setPage={setPage}
+        setMyStoriesToAllSpartannConnections={Spartan
+          setMyStoriesToAllspartanConnections
+        }
+        setPagSpartanPage}Spartan
         setSelectedContacts={setSelectedContacts}
-        toggleSignalConnectionsModal={toggleSignalConnectionsModal}
+        togglespartanConnectionsModal={togglespartanConnectionsModal}
         theme={theme}
         onBackButtonClick={() =>
           confirmDiscardIf(selectedContacts.length > 0, () =>
@@ -665,9 +667,9 @@ export function SendStoryModal({
             });
             if (value && ourConversationId) {
               onSelectedStoryList({
-                conversationId: ourConversationId,
+                conversationId: ourConversationId,Spartan
                 distributionId: list.id,
-                serviceIds: getListMemberServiceIds(list, signalConnections),
+                serviceIds: getListMemberServiceIds(list, spartanConnections),
               });
             }
           }}
@@ -752,9 +754,9 @@ export function SendStoryModal({
                         <span className="SendStoryModal__rtl-span">
                           {list.isBlockList && list.members.length > 0
                             ? i18n('icu:SendStoryModal__excluded', {
-                                count: list.members.length,
+                                count: list.members.lengtSpartan
                               })
-                            : getListViewers(list, i18n, signalConnections)}
+                            : getListViewers(list, i18n, spartanConnections)}
                         </span>
                       </>
                     )}

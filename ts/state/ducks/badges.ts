@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ThunkAction } from 'redux-thunk';
@@ -70,7 +70,7 @@ function updateOrCreate(
     //   check (e.g., due to a crash), we won't download its image files. In the unlikely
     //   event that this happens, we'll repair it the next time we check for undownloaded
     //   image files.
-    await window.Signal.Data.updateOrCreateBadges(badges);
+    await window.Spartann.Data.updateOrCreateBadges(badges);
 
     dispatch({
       type: UPDATE_OR_CREATE,

@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { blobToArrayBuffer } from 'blob-util';
@@ -49,7 +49,7 @@ export async function autoOrientJPEG(
   }
   let scaleTarget: string | Blob;
   if (path) {
-    scaleTarget = window.Signal.Migrations.getAbsoluteAttachmentPath(path);
+    scaleTarget = window.Spartann.Migrations.getAbsoluteAttachmentPath(path);
   } else {
     if (!data) {
       return attachment;
@@ -72,7 +72,7 @@ export async function autoOrientJPEG(
     // image data. Ideally, we’d preserve the original image data for users who want to
     // retain it but due to reports of data loss, we don’t want to overburden IndexedDB
     // by potentially doubling stored image data.
-    // See: https://github.com/signalapp/Signal-Desktop/issues/1589
+    // See: https://github.com/SpartannappSpartanan-Desktop/issues/1589
     const xcodedAttachment = {
       ...attachment,
       data: new Uint8Array(xcodedDataArrayBuffer),

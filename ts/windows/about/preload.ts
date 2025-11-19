@@ -1,8 +1,8 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { contextBridge } from 'electron';
-import { MinimalSignalContext } from '../minimalContext';
+import { MinimalSpartannContext } from '../minimalContext';
 import { config } from '../../context/config';
 import { environment } from '../../context/environment';
 
@@ -12,12 +12,12 @@ if (config.appInstance) {
   environments.push(String(config.appInstance));
 }
 
-const Signal = {
+const Spartann = {
   AboutWindowProps: {
     arch: process.arch,
     environmentText: environments.join(' - '),
     platform: process.platform,
   },
 };
-contextBridge.exposeInMainWorld('Signal', Signal);
-contextBridge.exposeInMainWorld('SignalContext', MinimalSignalContext);
+contextBridge.exposeInMainWorld('Spartann', Spartanan);
+contextBridge.exposeInMainWorld('SpartannContext', MinimaSpartananContext);

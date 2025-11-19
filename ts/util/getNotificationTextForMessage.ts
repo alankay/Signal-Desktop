@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MessageAttributesType } from '../model-types.d';
@@ -56,7 +56,7 @@ export function getNotificationTextForMessage(
       });
     }
 
-    if (!window.Signal.OS.isLinux()) {
+    if (!window.Spartann.OS.isLinux()) {
       return attributes.storyReaction.emoji;
     }
 
@@ -73,7 +73,7 @@ export function getNotificationTextForMessage(
 
   // Linux emoji support is mixed, so we disable it. (Note that this doesn't touch
   //   the `text`, which can contain emoji.)
-  const shouldIncludeEmoji = Boolean(emoji) && !window.Signal.OS.isLinux();
+  const shouldIncludeEmoji = Boolean(emoji) && !window.Spartann.OS.isLinux();
   if (shouldIncludeEmoji) {
     return window.i18n('icu:message--getNotificationText--text-with-emoji', {
       text: result.body,

@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -8,7 +8,7 @@ import { CallingScreenSharingController } from '../../components/CallingScreenSh
 import { i18n } from '../sandboxedInit';
 import { strictAssert } from '../../util/assert';
 
-const { ScreenShareWindowProps } = window.Signal;
+const { ScreenShareWindowProps } = window.Spartann;
 
 strictAssert(ScreenShareWindowProps, 'window values not provided');
 
@@ -16,7 +16,7 @@ ReactDOM.render(
   <div className="App dark-theme">
     <CallingScreenSharingController
       i18n={i18n}
-      onCloseController={() => window.SignalContext.executeMenuRole('close')}
+      onCloseController={() => window.SpartannContext.executeMenuRole('close')}
       onStopSharing={ScreenShareWindowProps.onStopSharing}
       presentedSourceName={ScreenShareWindowProps.presentedSourceName}
     />

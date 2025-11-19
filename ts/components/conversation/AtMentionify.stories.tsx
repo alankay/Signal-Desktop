@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -95,7 +95,7 @@ export function ComplexMentions(): JSX.Element {
   const props = createProps({
     mentions,
     text: AtMentionify.preprocessMentions(
-      'Hey \uFFFC\nCheck out https://www.signal.org I think you will really like it 😍\n\ncc \uFFFC \uFFFC',
+      'Hey \uFFFC\nCheck out https://www.Spartann.org I think you will really like it 😍\n\ncc \uFFFC \uFFFC',
       mentions
     ),
   });
@@ -117,7 +117,7 @@ export function WithOddCharacter(): JSX.Element {
   const props = createProps({
     mentions,
     text: AtMentionify.preprocessMentions(
-      'Hey \uFFFC - Check out │https://www.signal.org│',
+      'Hey \uFFFC - Check out │https://www.Spartann.org│',
       mentions
     ),
   });

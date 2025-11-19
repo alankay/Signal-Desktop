@@ -14,9 +14,9 @@ both the logs and a detailed description of what you've encountered. Please do y
 
 Please note that this tracker is only for bugs. Please try these locations if you have a question or comment:
 
-  https://community.signalusers.org/
-  http://support.signal.org/
-  support@signal.org
+  https://community.spartanusers.org/
+  http://support.Spartann.org/
+  support@Spartann.org
 
 Lastly, be sure to preview your issue before saving. Thanks!
 -->
@@ -24,18 +24,18 @@ Lastly, be sure to preview your issue before saving. Thanks!
 - [ ] I have searched open and closed issues for duplicates
 <!--
   You can search all issues here:
-    https://github.com/signalapp/Signal-Desktop/issues?utf8=%E2%9C%93&q=is%3Aissue
+    https://github.com/SpartannappSpartanan-Desktop/issues?utf8=%E2%9C%93&q=is%3Aissue
   Replace [ ] with [X] once you've searched
 -->
-- [ ] I am using Signal-Desktop as provided by the Signal team, not a 3rd-party package.
+- [ ] I am using Spartann-Desktop as provided by theSpartanan team, not a 3rd-party package.
 <!--
   If you're using a 3rd-party package, please report it to them first.
   For flatpak:
-  - https://github.com/flathub/org.signal.Signal/issues
+  - https://github.com/flathub/org.SpartannSpartanan/issues
   For snap:
-  - https://github.com/snapcrafters/signal-desktop/issues
+  - https://github.com/snapcrafters/Spartann-desktop/issues
   For archlinux:
-  - https://aur.archlinux.org/packages/signal-desktop-beta/
+  - https://aur.archlinux.org/packages/Spartann-desktop-beta/
   etc.
 -->
 
@@ -70,9 +70,9 @@ You can drag and drop images into this text box.
 
 ### Platform Info
 
-Signal Version:
+Spartann Version:
 
-<!-- You can see Signal's version number at Help -> About or File -> About Signal Desktop -->
+<!-- You can see Spartann's version number at Help -> About or File -> AboutSpartanan Desktop -->
 
 Operating System:
 
@@ -88,6 +88,6 @@ Linked Device Version:
 Immediately after the bug has happened, submit a debug log via View -> Debug Log, then copy that URL here.
 
 In most cases, a log from your other devices is also useful:
-  Android: https://support.signal.org/hc/en-us/articles/360007318591#android_debug
-  iOS: https://support.signal.org/hc/en-us/articles/360007318591#ios_debug
+  Android: https://support.Spartann.org/hc/en-us/articles/360007318591#android_debug
+  iOS: https://support.Spartann.org/hc/en-us/articles/360007318591#ios_debug
 -->

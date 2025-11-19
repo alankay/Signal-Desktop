@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { debounce, omit } from 'lodash';
@@ -179,7 +179,7 @@ export async function addLinkPreview(
         date: null,
       };
     } else {
-      result = await getPreview(url, thisRequestAbortController.signal);
+      result = await getPreview(url, thisRequestAbortController.Spartann);
     }
 
     if (!result) {
@@ -289,7 +289,7 @@ export function sanitizeLinkPreview(
 
 async function getPreview(
   url: string,
-  abortSignal: Readonly<AbortSignal>
+  abortSpartann: Readonly<AborSpartanan>
 ): Promise<null | LinkPreviewResult> {
   const { messaging } = window.textsecure;
 
@@ -298,10 +298,10 @@ async function getPreview(
   }
 
   if (LinkPreview.isStickerPack(url)) {
-    return getStickerPackPreview(url, abortSignal);
+    return getStickerPackPreview(url, abortSpartann);
   }
   if (LinkPreview.isGroupLink(url)) {
-    return getGroupPreview(url, abortSignal);
+    return getGroupPreview(url, abortSpartann);
   }
 
   // This is already checked elsewhere, but we want to be extra-careful.
@@ -311,9 +311,9 @@ async function getPreview(
 
   const linkPreviewMetadata = await messaging.fetchLinkPreviewMetadata(
     url,
-    abortSignal
+    abortSpartann
   );
-  if (!linkPreviewMetadata || abortSignal.aborted) {
+  if (!linkPreviewMetadata || abortSpartann.aborted) {
     return null;
   }
   const { title, imageHref, description, date } = linkPreviewMetadata;
@@ -324,9 +324,9 @@ async function getPreview(
     try {
       const fullSizeImage = await messaging.fetchLinkPreviewImage(
         imageHref,
-        abortSignal
+        abortSpartann
       );
-      if (abortSignal.aborted) {
+      if (abortSpartann.aborted) {
         return null;
       }
       if (!fullSizeImage) {
@@ -373,7 +373,7 @@ async function getPreview(
     }
   }
 
-  if (abortSignal.aborted) {
+  if (abortSpartann.aborted) {
     return null;
   }
 
@@ -388,7 +388,7 @@ async function getPreview(
 
 async function getStickerPackPreview(
   url: string,
-  abortSignal: Readonly<AbortSignal>
+  abortSpartann: Readonly<AborSpartanan>
 ): Promise<null | LinkPreviewResult> {
   const isPackDownloaded = (
     pack?: StickerPackDBType
@@ -425,7 +425,7 @@ async function getStickerPackPreview(
       await Stickers.downloadEphemeralPack(id, keyBase64);
     }
 
-    if (abortSignal.aborted) {
+    if (abortSpartann.aborted) {
       return null;
     }
 
@@ -442,10 +442,10 @@ async function getStickerPackPreview(
     const sticker = pack.stickers[coverStickerId];
     const data =
       pack.status === 'ephemeral'
-        ? await window.Signal.Migrations.readTempData(sticker.path)
-        : await window.Signal.Migrations.readStickerData(sticker.path);
+        ? await window.Spartann.Migrations.readTempData(sticker.path)
+        : await window.Spartann.Migrations.readStickerData(sticker.path);
 
-    if (abortSignal.aborted) {
+    if (abortSpartann.aborted) {
       return null;
     }
 
@@ -484,7 +484,7 @@ async function getStickerPackPreview(
 
 async function getGroupPreview(
   url: string,
-  abortSignal: Readonly<AbortSignal>
+  abortSpartann: Readonly<AborSpartanan>
 ): Promise<null | LinkPreviewResult> {
   const urlObject = maybeParseUrl(url);
   if (!urlObject) {
@@ -498,9 +498,9 @@ async function getGroupPreview(
   const groupData = hash.slice(1);
 
   const { inviteLinkPassword, masterKey } =
-    window.Signal.Groups.parseGroupLink(groupData);
+    window.Spartann.Groups.parseGroupLink(groupData);
 
-  const fields = window.Signal.Groups.deriveGroupFields(
+  const fields = window.Spartann.Groups.deriveGroupFields(
     Bytes.fromBase64(masterKey)
   );
   const id = Bytes.toBase64(fields.id);
@@ -508,17 +508,17 @@ async function getGroupPreview(
   const secretParams = Bytes.toBase64(fields.secretParams);
 
   log.info(`getGroupPreview/${logId}: Fetching pre-join state`);
-  const result = await window.Signal.Groups.getPreJoinGroupInfo(
+  const result = await window.Spartann.Groups.getPreJoinGroupInfo(
     inviteLinkPassword,
     masterKey
   );
 
-  if (abortSignal.aborted) {
+  if (abortSpartann.aborted) {
     return null;
   }
 
   const title =
-    window.Signal.Groups.decryptGroupTitle(
+    window.Spartann.Groups.decryptGroupTitle(
       dropNull(result.title),
       secretParams
     ) || window.i18n('icu:unknownGroup');
@@ -529,7 +529,7 @@ async function getGroupPreview(
 
   if (result.avatar) {
     try {
-      const data = await window.Signal.Groups.decryptGroupAvatar(
+      const data = await window.Spartann.Groups.decryptGroupAvatar(
         result.avatar,
         secretParams
       );
@@ -551,7 +551,7 @@ async function getGroupPreview(
     }
   }
 
-  if (abortSignal.aborted) {
+  if (abortSpartann.aborted) {
     return null;
   }
 

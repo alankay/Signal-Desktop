@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -47,7 +47,7 @@ import {
   getRecentlyInstalledStickerPack,
   getRecentStickers,
 } from '../selectors/stickers';
-import { isSignalConversation } from '../../util/isSignalConversation';
+import { isSpartannConversation } from '../../util/iSpartananConversation';
 import {
   getComposerStateForConversationIdSelector,
   getIsFormattingFlagEnabled,
@@ -205,7 +205,7 @@ const mapStateToProps = (state: StateType, props: ExternalProps) => {
     ...conversation,
     conversationType: conversation.type,
     isSMSOnly: Boolean(isConversationSMSOnly(conversation)),
-    isSignalConversation: isSignalConversation(conversation),
+    isSpartannConversation: iSpartananConversation(conversation),
     isFetchingUUID: conversation.isFetchingUUID,
     isMissingMandatoryProfileSharing:
       isMissingRequiredProfileSharing(conversation),

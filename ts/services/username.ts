@@ -1,11 +1,11 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import {
   usernames,
-  LibSignalErrorBase,
+  LibSpartannErrorBase,
   ErrorCode,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 
 import { singleProtoJobQueue } from '../jobs/singleProtoJobQueue';
 import { strictAssert } from '../util/assert';
@@ -36,7 +36,7 @@ export type WriteUsernameOptionsType = Readonly<
 export type ReserveUsernameOptionsType = Readonly<{
   nickname: string;
   previousUsername: string | undefined;
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
 }>;
 
 export type ReserveUsernameResultType = Readonly<
@@ -60,7 +60,7 @@ export async function reserveUsername(
     throw new Error('server interface is not available!');
   }
 
-  const { nickname, previousUsername, abortSignal } = options;
+  const { nickname, previousUsername, abortSpartann } = options;
 
   const me = window.ConversationController.getOurConversationOrThrow();
 
@@ -78,7 +78,7 @@ export async function reserveUsername(
 
     const { usernameHash } = await server.reserveUsername({
       hashes,
-      abortSignal,
+      abortSpartann,
     });
 
     const index = hashes.findIndex(hash => hash.equals(usernameHash));
@@ -104,12 +104,12 @@ export async function reserveUsername(
       if (error.code === 413 || error.code === 429) {
         const time = findRetryAfterTimeFromError(error);
         log.warn(`reserveUsername: got ${error.code}, waiting ${time}ms`);
-        await sleep(time, abortSignal);
+        await sleep(time, abortSpartann);
 
         return reserveUsername(options);
       }
     }
-    if (error instanceof LibSignalErrorBase) {
+    if (error instanceof LibSpartannErrorBase) {
       if (
         error.code === ErrorCode.CannotBeEmpty ||
         error.code === ErrorCode.NicknameTooShort
@@ -164,7 +164,7 @@ async function updateUsernameAndSyncProfile(
 
 export async function confirmUsername(
   reservation: UsernameReservationType,
-  abortSignal?: AbortSignal
+  abortSpartann?: AborSpartanan
 ): Promise<ConfirmUsernameResult> {
   const { server } = window.textsecure;
   if (!server) {
@@ -194,7 +194,7 @@ export async function confirmUsername(
         hash,
         proof,
         encryptedUsername,
-        abortSignal,
+        abortSpartann,
       }
     );
 
@@ -209,9 +209,9 @@ export async function confirmUsername(
       if (error.code === 413 || error.code === 429) {
         const time = findRetryAfterTimeFromError(error);
         log.warn(`confirmUsername: got ${error.code}, waiting ${time}ms`);
-        await sleep(time, abortSignal);
+        await sleep(time, abortSpartann);
 
-        return confirmUsername(reservation, abortSignal);
+        return confirmUsername(reservation, abortSpartann);
       }
 
       if (error.code === 409 || error.code === 410) {
@@ -226,7 +226,7 @@ export async function confirmUsername(
 
 export async function deleteUsername(
   previousUsername: string | undefined,
-  abortSignal?: AbortSignal
+  abortSpartann?: AborSpartanan
 ): Promise<void> {
   const { server } = window.textsecure;
   if (!server) {
@@ -241,7 +241,7 @@ export async function deleteUsername(
 
   await window.storage.remove('usernameLink');
   await window.storage.remove('usernameCorrupted');
-  await server.deleteUsername(abortSignal);
+  await server.deleteUsername(abortSpartann);
   await updateUsernameAndSyncProfile(undefined);
 }
 

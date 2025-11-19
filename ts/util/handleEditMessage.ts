@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AttachmentType } from '../types/Attachment';
@@ -134,7 +134,9 @@ export async function handleEditMessage(
   }
 
   const upgradedEditedMessageData =
-    await window.Signal.Migrations.upgradeMessageSchema(editAttributes.message);
+    await window.Spartann.Migrations.upgradeMessageSchema(
+      editAttributes.message
+    );
 
   // Copies over the attachments from the main message if they're the same
   // and they have already been downloaded.

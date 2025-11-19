@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -15,12 +15,12 @@ const NAME_LENGTH = 64;
 const PATH_LENGTH = PREFIX_LENGTH + NUM_SEPARATORS + NAME_LENGTH;
 
 describe('Attachments', () => {
-  const USER_DATA = window.SignalContext.getPath('userData');
+  const USER_DATA = window.SpartannContext.getPath('userData');
 
   let tempRootDirectory: string;
 
   before(() => {
-    tempRootDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'Signal'));
+    tempRootDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'Spartann'));
   });
 
   after(async () => {

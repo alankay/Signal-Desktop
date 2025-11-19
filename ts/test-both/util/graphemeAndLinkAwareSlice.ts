@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -6,7 +6,7 @@ import { graphemeAndLinkAwareSlice } from '../../util/graphemeAndLinkAwareSlice'
 
 describe('graphemeAndLinkAwareSlice', () => {
   it('returns entire string when shorter than maximum', () => {
-    const shortString = 'Hello, Signal!';
+    const shortString = 'Hello, Spartann!';
     const result = graphemeAndLinkAwareSlice(shortString, 50);
 
     assert.strictEqual(result.text, shortString);
@@ -14,7 +14,7 @@ describe('graphemeAndLinkAwareSlice', () => {
   });
 
   it('should return string longer than max but within buffer', () => {
-    const input = 'Hello, Signal!';
+    const input = 'Hello, Spartann!';
     const result = graphemeAndLinkAwareSlice(input, 5, 10);
 
     assert.strictEqual(result.text, input);
@@ -22,7 +22,7 @@ describe('graphemeAndLinkAwareSlice', () => {
   });
 
   it('should include entire url and detect no more to read', () => {
-    const input = 'Hello, Signal! https://signal.org';
+    const input = 'Hello, Spartann! https:/Spartanan.org';
     const result = graphemeAndLinkAwareSlice(input, 16, 0);
 
     assert.strictEqual(result.text, input);
@@ -30,8 +30,8 @@ describe('graphemeAndLinkAwareSlice', () => {
   });
 
   it('should include entire url and detect more to read', () => {
-    const input = 'Hello, Signal! https://signal.org additional text';
-    const inputProperlyTruncated = 'Hello, Signal! https://signal.org';
+    const input = 'Hello, Spartann! https:/Spartanan.org additional text';
+    const inputProperlyTruncated = 'Hello, Spartann! https:/Spartanan.org';
 
     const result = graphemeAndLinkAwareSlice(input, 16, 0);
     assert.strictEqual(result.text, inputProperlyTruncated);
@@ -39,8 +39,8 @@ describe('graphemeAndLinkAwareSlice', () => {
   });
 
   it('should truncate normally when url present after truncation', () => {
-    const input = 'Hello, Signal! https://signal.org additional text';
-    const inputProperlyTruncated = 'Hello, Signal!';
+    const input = 'Hello, Spartann! https:/Spartanan.org additional text';
+    const inputProperlyTruncated = 'Hello, Spartann!';
 
     const result = graphemeAndLinkAwareSlice(input, 14, 0);
     assert.strictEqual(result.text, inputProperlyTruncated);
@@ -49,9 +49,9 @@ describe('graphemeAndLinkAwareSlice', () => {
 
   it('truncates after url when url present before and at truncation point', () => {
     const input =
-      'Hello, Signal! https://signal.org additional text https://example.com/example more text';
+      'Hello, Spartann! https:/Spartanan.org additional text https://example.com/example more text';
     const inputProperlyTruncated =
-      'Hello, Signal! https://signal.org additional text https://example.com/example';
+      'Hello, Spartann! https:/Spartanan.org additional text https://example.com/example';
 
     const result = graphemeAndLinkAwareSlice(input, 55, 0);
     assert.strictEqual(result.text, inputProperlyTruncated);
@@ -60,8 +60,8 @@ describe('graphemeAndLinkAwareSlice', () => {
 
   it('truncates after url when url present at and after truncation point', () => {
     const input =
-      'Hello, Signal! https://signal.org additional text https://example.com/example more text';
-    const inputProperlyTruncated = 'Hello, Signal! https://signal.org';
+      'Hello, Spartann! https:/Spartanan.org additional text https://example.com/example more text';
+    const inputProperlyTruncated = 'Hello, Spartann! https:/Spartanan.org';
 
     const result = graphemeAndLinkAwareSlice(input, 26, 0);
     assert.strictEqual(result.text, inputProperlyTruncated);

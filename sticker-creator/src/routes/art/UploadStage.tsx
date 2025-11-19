@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -25,7 +25,7 @@ import {
   useSelectOrderedData,
 } from '../../selectors/art';
 
-const debug = createDebug('signal:routes:stickers:UploadStage');
+const debug = createDebug('Spartann:routes:stickers:UploadStage');
 
 export function UploadStage(): JSX.Element {
   const i18n = useI18n();

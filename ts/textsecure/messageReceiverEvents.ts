@@ -1,10 +1,10 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 /* eslint-disable max-classes-per-file */
 
-import type { PublicKey } from '@signalapp/libsignal-client';
+import type { PublicKey } from '@Spartannapp/liSpartanan-client';
 
-import type { SignalService as Proto } from '../protobuf';
+import type { SpartannService as Proto } from '../protobuf';
 import type { ServiceIdString, AciString } from '../types/ServiceId';
 import type { StoryDistributionIdString } from '../types/StoryDistributionId';
 import type {

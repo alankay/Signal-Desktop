@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -20,7 +20,7 @@ export default {
 
 const createProps = (overrideProps: Partial<Props> = {}): Props => ({
   contact: overrideProps.contact || {},
-  hasSignalAccount: overrideProps.hasSignalAccount || false,
+  hasSpartannAccount: overrideProps.haSpartananAccount || false,
   i18n,
   onSendMessage: action('onSendMessage'),
 });
@@ -131,7 +131,7 @@ const fullContact = {
 export function FullyFilledOut(): JSX.Element {
   const props = createProps({
     contact: fullContact,
-    hasSignalAccount: true,
+    hasSpartannAccount: true,
   });
   return <ContactDetail {...props} />;
 }
@@ -146,7 +146,7 @@ export function OnlyEmail(): JSX.Element {
         },
       ],
     },
-    hasSignalAccount: true,
+    hasSpartannAccount: true,
   });
 
   return <ContactDetail {...props} />;
@@ -159,7 +159,7 @@ export function GivenName(): JSX.Element {
         givenName: 'Jerry',
       },
     },
-    hasSignalAccount: true,
+    hasSpartannAccount: true,
   });
 
   return <ContactDetail {...props} />;
@@ -170,7 +170,7 @@ export function Organization(): JSX.Element {
     contact: {
       organization: 'Company 5',
     },
-    hasSignalAccount: true,
+    hasSpartannAccount: true,
   });
 
   return <ContactDetail {...props} />;
@@ -184,7 +184,7 @@ export function GivenFamilyName(): JSX.Element {
         familyName: 'FamilyName',
       },
     },
-    hasSignalAccount: true,
+    hasSpartannAccount: true,
   });
 
   return <ContactDetail {...props} />;
@@ -197,7 +197,7 @@ export function FamilyName(): JSX.Element {
         familyName: 'FamilyName',
       },
     },
-    hasSignalAccount: true,
+    hasSpartannAccount: true,
   });
 
   return <ContactDetail {...props} />;
@@ -214,21 +214,21 @@ export function LoadingAvatar(): JSX.Element {
         isProfile: true,
       },
     },
-    hasSignalAccount: true,
+    hasSpartannAccount: true,
   });
   return <ContactDetail {...props} />;
 }
 
 export function EmptyWithAccount(): JSX.Element {
   const props = createProps({
-    hasSignalAccount: true,
+    hasSpartannAccount: true,
   });
   return <ContactDetail {...props} />;
 }
 
 export function EmptyWithoutAccount(): JSX.Element {
   const props = createProps({
-    hasSignalAccount: false,
+    hasSpartannAccount: false,
   });
   return <ContactDetail {...props} />;
 }

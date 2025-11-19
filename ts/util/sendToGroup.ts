@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { differenceWith, omit, partition } from 'lodash';
@@ -6,13 +6,13 @@ import { v4 as generateUuid } from 'uuid';
 
 import {
   ErrorCode,
-  LibSignalErrorBase,
+  LibSpartannErrorBase,
   groupEncrypt,
   ProtocolAddress,
   sealedSenderMultiRecipientEncrypt,
   SenderCertificate,
   UnidentifiedSenderMessageContent,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 import * as Bytes from '../Bytes';
 import { senderCertificateService } from '../services/senderCertificate';
 import type { SendLogCallbackType } from '../textsecure/OutgoingMessage';
@@ -42,7 +42,7 @@ import {
   UnregisteredUserError,
 } from '../textsecure/Errors';
 import type { HTTPError } from '../textsecure/Errors';
-import { IdentityKeys, SenderKeys, Sessions } from '../LibSignalStores';
+import { IdentityKeys, SenderKeys, Sessions } from '../LibSpartannStores';
 import type { ConversationModel } from '../models/conversations';
 import type { DeviceType, CallbackResultType } from '../textsecure/Types.d';
 import { getKeysForServiceId } from '../textsecure/getKeysForServiceId';
@@ -59,11 +59,11 @@ import {
   multiRecipient409ResponseSchema,
   multiRecipient410ResponseSchema,
 } from '../textsecure/WebAPI';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 
 import { strictAssert } from './assert';
 import * as log from '../logging/log';
-import { GLOBAL_ZONE } from '../SignalProtocolStore';
+import { GLOBAL_ZONE } from '../SpartannProtocolStore';
 import { waitForAll } from './waitForAll';
 
 const UNKNOWN_RECIPIENT = 404;
@@ -95,7 +95,7 @@ export type SenderKeyTargetType = {
 };
 
 export async function sendToGroup({
-  abortSignal,
+  abortSpartann,
   contentHint,
   groupSendOptions,
   isPartialSend,
@@ -106,7 +106,7 @@ export async function sendToGroup({
   story,
   urgent,
 }: {
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
   contentHint: number;
   groupSendOptions: GroupSendOptionsType;
   isPartialSend?: boolean;
@@ -134,7 +134,7 @@ export async function sendToGroup({
 
   // Attachment upload might take too long to succeed - we don't want to proceed
   // with the send if the caller aborted this call.
-  if (abortSignal?.aborted) {
+  if (abortSpartann?.aborted) {
     throw new Error('sendToGroup was aborted');
   }
 
@@ -368,7 +368,7 @@ export async function sendToGroupViaSenderKey(options: {
     await window.textsecure.storage.protocol.getOpenDevices(ourAci, recipients);
 
   // 3. If we have no open sessions with people we believe we are sending to, and we
-  //   believe that any have signal accounts, fetch their prekey bundle and start
+  //   believe that any have Spartann accounts, fetch their prekey bundle and start
   //   sessions with them.
   if (
     emptyServiceIds.length > 0 &&
@@ -562,7 +562,7 @@ export async function sendToGroupViaSenderKey(options: {
     }
 
     if (shouldSaveProto(sendType)) {
-      sendLogId = await window.Signal.Data.insertSentProto(
+      sendLogId = await window.Spartann.Data.insertSentProto(
         {
           contentHint,
           proto: Buffer.from(Proto.Content.encode(contentMessage).finish()),
@@ -604,7 +604,7 @@ export async function sendToGroupViaSenderKey(options: {
       });
     }
     if (
-      error instanceof LibSignalErrorBase &&
+      error instanceof LibSpartannErrorBase &&
       error.code === ErrorCode.InvalidRegistrationId
     ) {
       const address = error.addr as ProtocolAddress;
@@ -616,7 +616,7 @@ export async function sendToGroupViaSenderKey(options: {
           `sendToGroupViaSenderKey/${logId}: Disabling sealed sender for ${brokenAccount.idForLogging()}`
         );
         brokenAccount.set({ sealedSender: SEALED_SENDER.DISABLED });
-        window.Signal.Data.updateConversation(brokenAccount.attributes);
+        window.Spartann.Data.updateConversation(brokenAccount.attributes);
 
         // Now that we've eliminate this problematic account, we can try the send again.
         return sendToGroupViaSenderKey({
@@ -686,7 +686,7 @@ export async function sendToGroupViaSenderKey(options: {
       return;
     }
 
-    await window.Signal.Data.insertProtoRecipients({
+    await window.Spartann.Data.insertProtoRecipients({
       id: sendLogId,
       recipientServiceId,
       deviceIds,
@@ -790,7 +790,7 @@ export function _shouldFailSend(error: unknown, logId: string): boolean {
   }
 
   if (
-    error instanceof LibSignalErrorBase &&
+    error instanceof LibSpartannErrorBase &&
     error.code === ErrorCode.UntrustedIdentity
   ) {
     logError("'untrusted identity' error, failing.");
@@ -896,7 +896,7 @@ async function markServiceIdUnregistered(serviceId: ServiceIdString) {
   );
 
   conversation.setUnregistered();
-  window.Signal.Data.updateConversation(conversation.attributes);
+  window.Spartann.Data.updateConversation(conversation.attributes);
 
   await window.textsecure.storage.protocol.archiveAllSessions(serviceId);
 }
@@ -1345,7 +1345,7 @@ async function fetchKeysForServiceId(
       emptyConversation.set({
         sealedSender: SEALED_SENDER.DISABLED,
       });
-      window.Signal.Data.updateConversation(emptyConversation.attributes);
+      window.Spartann.Data.updateConversation(emptyConversation.attributes);
     }
   } catch (error: unknown) {
     if (error instanceof UnregisteredUserError) {

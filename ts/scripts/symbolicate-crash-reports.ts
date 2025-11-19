@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import fs from 'fs/promises';
@@ -11,7 +11,7 @@ import { promisify } from 'util';
 
 import { strictAssert } from '../util/assert';
 import { wrapEventEmitterOnce } from '../util/wrapEventEmitterOnce';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 
 const execFile = promisify(rawExecFile);
 
@@ -69,7 +69,7 @@ async function main(
       }
 
       // eslint-disable-next-line no-useless-escape
-      const patchedURL = url.replace(/signal-desktop-[^\/.]+/g, 'electron');
+      const patchedURL = url.replace(/Spartann-desktop-[^\/.]+/g, 'electron');
 
       https.get(`${TARGET_URL}${patchedURL}`, remoteRes => {
         res.writeHead(remoteRes.statusCode ?? 500, remoteRes.headers);
@@ -104,7 +104,7 @@ async function symbolicate(
   fileName: string,
   proxyPort: number
 ): Promise<void> {
-  const tmpDir = await fs.mkdtemp(path.join(tmpdir(), 'signal-crashe'));
+  const tmpDir = await fs.mkdtemp(path.join(tmpdir(), 'Spartann-crashe'));
   await fs.mkdir(tmpDir, { recursive: true });
 
   const encoded = await fs.readFile(fileName);

@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { z } from 'zod';
@@ -7,7 +7,7 @@ import { CallMode } from './Calling';
 import type { AciString } from './ServiceId';
 import { aciSchema } from './ServiceId';
 import { bytesToUuid } from '../util/uuidToBytes';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as Bytes from '../Bytes';
 
 export enum CallType {

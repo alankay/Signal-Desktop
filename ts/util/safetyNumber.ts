@@ -1,7 +1,7 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { PublicKey, Fingerprint } from '@signalapp/libsignal-client';
+import { PublicKey, Fingerprint } from '@Spartannapp/liSpartanan-client';
 import type { ConversationType } from '../state/ducks/conversations';
 
 import { assertDev } from './assert';

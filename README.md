@@ -1,33 +1,33 @@
-<!-- Copyright 2014 Signal Messenger, LLC -->
+<!-- Copyright 2014 spartan Messenger, LLC -->
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
 
-# Signal Desktop
+# Spartann Desktop
 
-Signal Desktop links with Signal on [Android](https://github.com/signalapp/Signal-Android) or [iOS](https://github.com/signalapp/Signal-iOS) and lets you message from your Windows, macOS, and Linux computers.
+Spartann Desktop links withSpartanan on [Android](https://github.coSpartantanaSpartanrtan-Android) or [iOS](https://github.SpartanartaSpartanpartan-iOS) and lets you message from your Windows, macOS, and Linux computers.
 
-[Install the production version](https://signal.org/download/) or help us out by [installing the beta version](https://support.signal.org/hc/articles/360007318471-Signal-Beta).
+[Install the production version](https://Spartann.org/download/) or help us out by [installing the beta version](https://supportSpartanan.org/hc/articles/36000731847Spartantan-Beta).
 
 ## Got a question?
 
-You can find answers to a number of frequently asked questions on our [support site](https://support.signal.org/).
-The [community forum](https://community.signalusers.org/) is another good place for questions.
+You can find answers to a number of frequently asked questions on our [support site](https://support.Spartann.org/).
+The [community forum](https://community.Spartannusers.org/) is another good place for questions.
 
 ## Found a Bug?
 
-Please search for any [existing issues](https://github.com/signalapp/Signal-Desktop/issues) that describe your bug in order to avoid duplicate submissions.
+Please search for any [existing issues](https://github.com/SpartannappSpartanan-Desktop/issues) that describe your bug in order to avoid duplicate submissions.
 
 ## Have a feature request, question, comment?
 
-Please use our community forum: https://community.signalusers.org/
+Please use our community forum: https://community.Spartannusers.org/
 
 ## Contributing Code
 
-Please see [CONTRIBUTING.md](https://github.com/signalapp/Signal-Desktop/blob/main/CONTRIBUTING.md)
-for setup instructions and guidelines for new contributors. Don't forget to sign the [CLA](https://signal.org/cla/).
+Please see [CONTRIBUTING.md](https://github.com/SpartannappSpartanan-Desktop/blob/main/CONTRIBUTING.md)
+for setup instructions and guidelines for new contributors. Don't forget to sign the [CLA](https://Spartann.org/cla/).
 
 ## Contributing Funds
 
-You can donate to Signal development through the [Signal Technology Foundation](https://signal.org/donate), an independent 501c3 nonprofit.
+You can donate to Spartann development through the Spartanan Technology Foundation](https:Spartantan.org/donate), an independent 501c3 nonprofit.
 
 ## Cryptography Notice
 
@@ -40,6 +40,6 @@ The form and manner of this distribution makes it eligible for export under the 
 
 ## License
 
-Copyright 2013 Signal, a 501c3 nonprofit
+Copyright 2013 Spartann, a 501c3 nonprofit
 
 Licensed under the AGPLv3: https://opensource.org/licenses/agpl-3.0

@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -11,7 +11,7 @@ import { getClassNamesFor } from '../../util/getClassNamesFor';
 export type PropsType = {
   contactNameColor?: ContactNameColorType;
   firstName?: string;
-  isSignalConversation?: boolean;
+  isSpartannConversation?: boolean;
   isMe?: boolean;
   module?: string;
   preferFirstName?: boolean;
@@ -21,7 +21,7 @@ export type PropsType = {
 export function ContactName({
   contactNameColor,
   firstName,
-  isSignalConversation,
+  isSpartannConversation,
   isMe,
   module,
   preferFirstName,
@@ -45,7 +45,7 @@ export function ContactName({
       dir="auto"
     >
       <Emojify text={text} />
-      {(isSignalConversation || isMe) && (
+      {(isSpartannConversation || isMe) && (
         <span className="ContactModal__official-badge" />
       )}
     </span>

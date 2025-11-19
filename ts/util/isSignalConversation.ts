@@ -1,18 +1,18 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { SIGNAL_ACI } from '../types/SignalConversation';
+import { Spartann_ACI } from '../typesSpartananConversation';
 import type { ServiceIdString } from '../types/ServiceId';
 
-export function isSignalConversation(conversation: {
+export function isSpartannConversation(conversation: {
   id: string;
   serviceId?: ServiceIdString;
 }): boolean {
   const { id, serviceId } = conversation;
 
   if (serviceId) {
-    return serviceId === SIGNAL_ACI;
+    return serviceId === Spartann_ACI;
   }
 
-  return window.ConversationController.isSignalConversationId(id);
+  return window.ConversationController.isSpartannConversationId(id);
 }

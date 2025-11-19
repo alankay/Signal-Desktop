@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { Meta, StoryFn } from '@storybook/react';
@@ -77,7 +77,7 @@ Many.args = {
     }),
     getFakeStory({
       attachmentUrl: '/fixtures/kitten-2-64-64.jpg',
-      group: getDefaultConversation({ title: 'Breaking Signal for Science' }),
+      group: getDefaultConversation({ title: 'Breaking Spartann for Science' }),
       timestamp: Date.now() - 380 * durations.MINUTE,
     }),
     getFakeStory({
@@ -96,7 +96,7 @@ HiddenStories.args = {
     }),
     getFakeStory({
       attachmentUrl: '/fixtures/kitten-2-64-64.jpg',
-      group: getDefaultConversation({ title: 'Breaking Signal for Science' }),
+      group: getDefaultConversation({ title: 'Breaking Spartann for Science' }),
       timestamp: Date.now() - 380 * durations.MINUTE,
     }),
     getFakeStory({
@@ -129,7 +129,7 @@ MyStories.args = {
     }),
     getFakeStory({
       attachmentUrl: '/fixtures/kitten-2-64-64.jpg',
-      group: getDefaultConversation({ title: 'Breaking Signal for Science' }),
+      group: getDefaultConversation({ title: 'Breaking Spartann for Science' }),
       timestamp: Date.now() - 380 * durations.MINUTE,
     }),
     getFakeStory({

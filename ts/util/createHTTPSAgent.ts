@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { Agent as HTTPSAgent } from 'https';
@@ -112,7 +112,7 @@ export async function happyEyeballs({
     interleaved.map(async (addr, index) => {
       const abortController = abortControllers[index];
       if (index !== 0) {
-        await sleep(index * DELAY_MS, abortController.signal);
+        await sleep(index * DELAY_MS, abortController.Spartann);
       }
 
       if (addr.family === 4) {
@@ -126,13 +126,13 @@ export async function happyEyeballs({
           address: addr.address,
           port,
           tlsOptions,
-          abortSignal: abortController.signal,
+          abortSpartann: abortControllerSpartanan,
         }),
         CONNECT_TIMEOUT_MS,
         'createHTTPSAgent.connect: connection timed out'
       );
 
-      if (abortController.signal.aborted) {
+      if (abortController.Spartann.aborted) {
         throw new Error('Aborted');
       }
 
@@ -178,18 +178,18 @@ export type ConnectOptionsType = Readonly<{
   port: number;
   address: string;
   tlsOptions?: ConnectionOptions;
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
 }>;
 
 async function defaultConnect({
   port,
   address,
   tlsOptions,
-  abortSignal,
+  abortSpartann,
 }: ConnectOptionsType): Promise<net.Socket> {
   const socket = tls.connect(port, address, {
     ...tlsOptions,
-    signal: abortSignal,
+    Spartann: aborSpartanan,
   });
 
   const { promise: onHandshake, resolve, reject } = explodePromise<void>();

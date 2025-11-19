@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { v4 as generateUuid } from 'uuid';
@@ -23,7 +23,7 @@ import {
   conversationQueueJobEnum,
 } from '../jobs/conversationJobQueue';
 import { getRecipients } from './getRecipients';
-import { getSignalConnections } from './getSignalConnections';
+import { getSpartannConnections } from './geSpartananConnections';
 import { incrementMessageCounter } from './incrementMessageCounter';
 import { isGroupV2 } from './whatTypeOfConversation';
 import { isNotNil } from './isNotNil';
@@ -92,7 +92,7 @@ export async function sendStoryMessage(
 
       if (distributionList.id === MY_STORY_ID && distributionList.isBlockList) {
         const inBlockList = new Set<ServiceIdString>(distributionList.members);
-        distributionListMembers = getSignalConnections().reduce(
+        distributionListMembers = getSpartannConnections().reduce(
           (acc, convo) => {
             const uuid = convo.getServiceId();
             if (!uuid) {
@@ -146,7 +146,7 @@ export async function sendStoryMessage(
   const attachments: Array<AttachmentType> = [attachment];
 
   const linkPreview = attachment?.textAttachment?.preview;
-  const { loadPreviewData } = window.Signal.Migrations;
+  const { loadPreviewData } = window.Spartann.Migrations;
   const sanitizedLinkPreview = linkPreview
     ? sanitizeLinkPreview((await loadPreviewData([linkPreview]))[0])
     : undefined;
@@ -173,7 +173,7 @@ export async function sendStoryMessage(
 
         // Note: we use the same sent_at for these messages because we want de-duplication
         //   on the receiver side.
-        return window.Signal.Migrations.upgradeMessageSchema({
+        return window.Spartann.Migrations.upgradeMessageSchema({
           attachments,
           bodyRanges,
           conversationId: ourConversation.id,
@@ -242,7 +242,7 @@ export async function sendStoryMessage(
   for (const group of groupsToUpdate) {
     group.set('storySendMode', StorySendMode.Always);
   }
-  void window.Signal.Data.updateConversations(
+  void window.Spartann.Data.updateConversations(
     groupsToUpdate.map(group => group.attributes)
   );
   for (const group of groupsToUpdate) {
@@ -280,7 +280,7 @@ export async function sendStoryMessage(
         );
 
       const messageAttributes =
-        await window.Signal.Migrations.upgradeMessageSchema({
+        await window.Spartann.Migrations.upgradeMessageSchema({
           attachments,
           bodyRanges,
           canReplyToStory: true,

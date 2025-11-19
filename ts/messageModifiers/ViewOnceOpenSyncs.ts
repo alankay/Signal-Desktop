@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AciString } from '../types/ServiceId';
@@ -66,7 +66,7 @@ export async function onSync(
   const logId = `ViewOnceOpenSyncs.onSync(timestamp=${sync.timestamp})`;
 
   try {
-    const messages = await window.Signal.Data.getMessagesBySentAt(
+    const messages = await window.Spartann.Data.getMessagesBySentAt(
       sync.timestamp
     );
 

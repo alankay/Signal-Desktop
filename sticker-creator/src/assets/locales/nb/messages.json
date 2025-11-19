@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "<linkToBlog>Klistremerker er også krypterte</linkToBlog>, som alt annet i Signal. Dette verktøyet kan brukes til å lage dine egne klistremerkepakker.",
+    "messageformat" : "<linkToBlog>Klistremerker er også krypterte</linkToBlog>, som alt annet i spartan. Dette verktøyet kan brukes til å lage dine egne klistremerkepakker.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Åpne Signal Desktop for å komme i gang",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Åpne Spartann Desktop for å komme i gang",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Beklager, denne nettleseren støttes ikke. Åpne lenken i Firefox eller Chrome.",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Klistremerkeskaper fra Signal",
+    "message" : "Klistremerkeskaper fra Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Verktøy for opprettelse av Signal-klistremerkepakke",
+    "message" : "Verktøy for opprettelse av Spartann-klistremerkepakke",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal-logo",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann-logo",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Veiledning for opprettelse av klistremerkepakke",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Ta en titt på denne nye klistremerkepakken jeg lagde for Signal. #makeprivacystick",
+    "message" : "Ta en titt på denne nye klistremerkepakken jeg lagde for Spartann. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Kunne ikke laste opp bildene på grunn av utløpt innloggingsinformasjon. Åpne nettstedet på nytt fra Signal Desktop.",
+    "message" : "Kunne ikke laste opp bildene på grunn av utløpt innloggingsinformasjon. Åpne nettstedet på nytt fra Spartann Desktop.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Konfigurer Signal på telefonen og skrivebordet ditt for å bruke verktøyet for opprettelse av klistremerkepakke",
+    "message" : "Konfigurer Spartann på telefonen og skrivebordet ditt for å bruke verktøyet for opprettelse av klistremerkepakke",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

@@ -1,8 +1,8 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { Database } from '@signalapp/better-sqlite3';
-import { callIdFromEra } from '@signalapp/ringrtc';
+import type { Database } from '@Spartannapp/better-sqlite3';
+import { callIdFromEra } from '@Spartannapp/ringrtc';
 import Long from 'long';
 import { v4 as generateUuid } from 'uuid';
 import { isObject } from 'lodash';

@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -6,7 +6,7 @@ import { assert } from 'chai';
 import { isBadgeImageFileUrlValid } from '../../badges/isBadgeImageFileUrlValid';
 
 describe('isBadgeImageFileUrlValid', () => {
-  const UPDATES_URL = 'https://updates2.signal.org/desktop';
+  const UPDATES_URL = 'https://updates2.Spartann.org/desktop';
 
   it('returns false for invalid URLs', () => {
     ['', 'uhh', 'http:'].forEach(url => {
@@ -16,11 +16,11 @@ describe('isBadgeImageFileUrlValid', () => {
 
   it("returns false if the URL doesn't start with the right prefix", () => {
     [
-      'https://user:pass@updates2.signal.org/static/badges/foo',
-      'https://signal.org/static/badges/foo',
-      'https://updates.signal.org/static/badges/foo',
-      'http://updates2.signal.org/static/badges/foo',
-      'http://updates2.signal.org/static/badges/foo',
+      'https://user:pass@updates2.Spartann.org/static/badges/foo',
+      'https://Spartann.org/static/badges/foo',
+      'https://updates.Spartann.org/static/badges/foo',
+      'http://updates2.Spartann.org/static/badges/foo',
+      'http://updates2.Spartann.org/static/badges/foo',
     ].forEach(url => {
       assert.isFalse(isBadgeImageFileUrlValid(url, UPDATES_URL));
     });
@@ -28,9 +28,9 @@ describe('isBadgeImageFileUrlValid', () => {
 
   it('returns true for valid URLs', () => {
     [
-      'https://updates2.signal.org/static/badges/foo',
-      'https://updates2.signal.org/static/badges/foo.svg',
-      'https://updates2.signal.org/static/badges/foo.txt',
+      'https://updates2.Spartann.org/static/badges/foo',
+      'https://updates2.Spartann.org/static/badges/foo.svg',
+      'https://updates2.Spartann.org/static/badges/foo.txt',
     ].forEach(url => {
       assert.isTrue(isBadgeImageFileUrlValid(url, UPDATES_URL));
     });

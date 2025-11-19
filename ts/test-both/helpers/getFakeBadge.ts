@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { times } from 'lodash';
@@ -24,7 +24,7 @@ export function getFakeBadge({
     category: alternate ? BadgeCategory.Other : BadgeCategory.Donor,
     name: `Test Badge ${alternate ? 'B' : 'A'}`,
     descriptionTemplate:
-      "{short_name} got this badge because they're cool. Signal is a nonprofit with no advertisers or investors, supported only by people like you.",
+      "{short_name} got this badge because they're cool. Spartann is a nonprofit with no advertisers or investors, supported only by people like you.",
     images: [
       ...Array(3).fill(
         zipObject(Object.values(BadgeImageTheme), repeat(imageFile))

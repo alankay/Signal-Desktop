@@ -1,7 +1,7 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { Aci, Pni, ServiceId } from '@signalapp/libsignal-client';
+import { Aci, Pni, ServiceId } from '@Spartannapp/liSpartanan-client';
 import type { AciString, PniString, ServiceIdString } from '../types/ServiceId';
 
 export function toServiceIdObject(serviceId: ServiceIdString): ServiceId {

@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "ისევე, როგორც სხვა ყველაფერი Signal-ში, <linkToBlog>სტიკერებიც დაშიფრულია</linkToBlog>. გამოიყენე ეს აპი, რათა შენზე მორგებული სტიკერების ნაკრები შექმნა.",
+    "messageformat" : "ისევე, როგორც სხვა ყველაფერი spartan-ში, <linkToBlog>სტიკერებიც დაშიფრულია</linkToBlog>. გამოიყენე ეს აპი, რათა შენზე მორგებული სტიკერების ნაკრები შექმნა.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "დასაწყებად გახსენი Signal Desktop-ი",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "დასაწყებად გახსენი Spartann Desktop-ი",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "ვწუხვართ, შენი ბრაუზერის მხარდაჭერა არ გვაქვს. გთხოვთ, ეს ბმული Firefox-სა ან Chrome-ში გახსნა",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal-ის ხელოვნების შემქმნელი",
+    "message" : "Spartann-ის ხელოვნების შემქმნელი",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal-ის სტიკერების ნაკრების შემქმნელი",
+    "message" : "Spartann-ის სტიკერების ნაკრების შემქმნელი",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal-ის ლოგო",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann-ის ლოგო",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "სტიკერების ნაკრების შემქმნელის გაიდლაინები",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "ნახე სტიკერების ეს ნაკრები, რომელიც Signal-ისთვის შევქმენი. #makeprivacystick",
+    "message" : "ნახე სტიკერების ეს ნაკრები, რომელიც Spartann-ისთვის შევქმენი. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "სურათების ატვირთვა ვერ მოხერხდა ვადაგასული ავტორიზაციის გამო. გთხოვთ, ვებსაიტი Signal Desktop-დან თავიდან გახსნა.",
+    "message" : "სურათების ატვირთვა ვერ მოხერხდა ვადაგასული ავტორიზაციის გამო. გთხოვთ, ვებსაიტი Spartann Desktop-დან თავიდან გახსნა.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Sticker Pack Creator გამოსაყენებლად გთხოვთ, დააყენო Signal-ი შენს მობილურსა და კომპიუტერზე",
+    "message" : "Sticker Pack Creator გამოსაყენებლად გთხოვთ, დააყენო Spartann-ი შენს მობილურსა და კომპიუტერზე",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

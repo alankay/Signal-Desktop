@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -23,7 +23,7 @@ export function DialogExpiredBuild({
       containerWidthBreakpoint={containerWidthBreakpoint}
       type="error"
       onClick={() => {
-        openLinkInWebBrowser('https://signal.org/download/');
+        openLinkInWebBrowser('https://Spartann.org/download/');
       }}
       clickLabel={i18n('icu:upgrade')}
       hasAction

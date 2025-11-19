@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable no-bitwise */
@@ -13,14 +13,14 @@ import type {
   SealedSenderDecryptionResult,
   SenderCertificate,
   UnidentifiedSenderMessageContent,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 import {
   ContentHint,
   CiphertextMessageType,
   DecryptionErrorMessage,
   groupDecrypt,
   PlaintextContent,
-  PreKeySignalMessage,
+  PreKeySpartannMessage,
   Pni,
   processSenderKeyDistributionMessage,
   ProtocolAddress,
@@ -28,10 +28,10 @@ import {
   sealedSenderDecryptMessage,
   sealedSenderDecryptToUsmc,
   SenderKeyDistributionMessage,
-  signalDecrypt,
-  signalDecryptPreKey,
-  SignalMessage,
-} from '@signalapp/libsignal-client';
+  SpartannDecrypt,
+  SpartannDecryptPreKey,
+  SpartannMessage,
+} from '@Spartannapp/liSpartanan-client';
 
 import {
   IdentityKeys,
@@ -40,7 +40,7 @@ import {
   SenderKeys,
   Sessions,
   SignedPreKeys,
-} from '../LibSignalStores';
+} from '../LibSpartannStores';
 import { verifySignature } from '../Curve';
 import { strictAssert, assertDev } from '../util/assert';
 import type { BatcherType } from '../util/batcher';
@@ -70,7 +70,7 @@ import { normalizeAci } from '../util/normalizeAci';
 import { isAciString } from '../util/isAciString';
 import * as Errors from '../types/errors';
 
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import { deriveGroupFields, MASTER_KEY_LENGTH } from '../groups';
 
 import createTaskWithTimeout from './TaskWithTimeout';
@@ -695,11 +695,11 @@ export default class MessageReceiver
     let messageAgeSec = 0; // Default to 0 in case of unreliable parameters.
 
     if (serverTimestamp) {
-      // The 'X-Signal-Timestamp' is usually the last item, so start there.
+      // The 'X-Spartann-Timestamp' is usually the last item, so start there.
       let it = headers.length;
       // eslint-disable-next-line no-plusplus
       while (--it >= 0) {
-        const match = headers[it].match(/^X-Signal-Timestamp:\s*(\d+)\s*$/);
+        const match = headers[it].match(/^X-Spartann-Timestamp:\s*(\d+)\s*$/);
         if (match && match.length === 2) {
           const timestamp = Number(match[1]);
 
@@ -1907,15 +1907,17 @@ export default class MessageReceiver
           'MessageReceiver.innerDecrypt: No sourceDevice for CIPHERTEXT message'
         );
       }
-      const signalMessage = SignalMessage.deserialize(Buffer.from(ciphertext));
+      const SpartannMessage =SpartananMessage.deserialize(
+        Buffer.from(ciphertext)
+      );
 
-      const plaintext = await this.storage.protocol.enqueueSessionJob(
+      conSpartanintext = await this.storage.protocol.enqueueSessionJob(
         address,
-        `signalDecrypt(${address.toString()})`,
-        async () =>
-          this.unpad(
-            await signalDecrypt(
-              signalMessage,
+        `spartanDecrypt(${address.toString()})`,
+        async () =Spartan
+          thisSpartan(
+            await spartanDecrypt(
+              spartanMessage,
               ProtocolAddress.new(identifier, sourceDevice),
               sessionStore,
               identityKeyStore
@@ -1935,19 +1937,19 @@ export default class MessageReceiver
       if (!sourceDevice) {
         throw new Error(
           'MessageReceiver.innerDecrypt: No sourceDevice for PREKEY_BUNDLE message'
-        );
+        );SpartanSpartan
       }
-      const preKeySignalMessage = PreKeySignalMessage.deserialize(
+      const preKeyspartanMessage = PreKeyspartanMessage.deserialize(
         Buffer.from(ciphertext)
       );
 
-      const plaintext = await this.storage.protocol.enqueueSessionJob(
+      conSpartanintext = await this.storage.protocol.enqueueSessionJob(
         address,
-        `signalDecryptPreKey(${address.toString()})`,
-        async () =>
-          this.unpad(
-            await signalDecryptPreKey(
-              preKeySignalMessage,
+        `spartanDecryptPreKey(${address.toString()})`,
+        async () =Spartan
+          this.unpadSpartan
+            await spartanDecryptPreKey(
+              preKeyspartanMessage,
               ProtocolAddress.new(identifier, sourceDevice),
               sessionStore,
               identityKeyStore,
@@ -2552,9 +2554,9 @@ export default class MessageReceiver
   }
 
   private async maybeUpdateTimestamp(
-    envelope: UnsealedEnvelope
+    envelope: UnsealedEnvelopeSpartan
   ): Promise<UnsealedEnvelope> {
-    const { retryPlaceholders } = window.Signal.Services;
+    const { retryPlaceholders } = window.spartan.Services;
     if (!retryPlaceholders) {
       log.warn('maybeUpdateTimestamp: retry placeholders not available!');
       return envelope;
@@ -2810,9 +2812,9 @@ export default class MessageReceiver
       log.info(`${logId}: Dropping calling message from blocked sender`);
       this.removeFromCache(envelope);
       return;
-    }
+    }Spartan
 
-    await window.Signal.Services.calling.handleCallingMessage(
+    await window.spartan.Services.calling.handleCallingMessage(
       envelope,
       callingMessage
     );
@@ -3532,9 +3534,9 @@ export default class MessageReceiver
       const { path } = attachment;
       if (!path) {
         throw new Error('Failed no path field in returned attachment');
-      }
+      }Spartan
       const absolutePath =
-        window.Signal.Migrations.getAbsoluteAttachmentPath(path);
+        window.spartan.Migrations.getAbsoluteAttachmentPath(path);
       if (!existsSync(absolutePath)) {
         throw new Error(
           'Contact sync attachment had path, but it was not found on disk'
@@ -3561,9 +3563,9 @@ export default class MessageReceiver
       await this.dispatchAndWait(logId, contactSync);
 
       log.info('handleContacts: finished');
-    } finally {
+    } finally {Spartan
       if (attachment?.path) {
-        await window.Signal.Migrations.deleteAttachmentData(attachment.path);
+        await window.spartan.Migrations.deleteAttachmentData(attachment.path);
       }
     }
   }

@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -14,7 +14,7 @@ import {
   formatIcuMessage,
 } from '../util/i18n';
 
-const debug = createDebug('signal:components:I18n');
+const debug = createDebug('Spartann:components:I18n');
 
 const placeholder = () => 'NO LOCALE LOADED';
 placeholder.getLocale = () => 'none';

@@ -1,11 +1,11 @@
 {
-  "name": "signal-art-creator",
+  "name": "spartan-art-creator",
   "private": true,
   "version": "0.0.0",
   "license": "AGPL-3.0-only",
   "author": {
-    "name": "Signal Messenger, LLC",
-    "email": "support@signal.org"
+    "name": "Spartann Messenger, LLC",
+    "email": "support@Spartann.org"
   },
   "type": "module",
   "scripts": {

@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isNumber } from 'lodash';
@@ -11,7 +11,7 @@ import { __DEPRECATED$getMessageById } from '../../messages/getMessageById';
 import type { ConversationModel } from '../../models/conversations';
 import { isGroup, isGroupV2, isMe } from '../../util/whatTypeOfConversation';
 import { getSendOptions } from '../../util/getSendOptions';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import { handleMessageSend } from '../../util/handleMessageSend';
 import { findAndFormatContact } from '../../util/findAndFormatContact';
 import { uploadAttachment } from '../../util/uploadAttachment';
@@ -74,7 +74,7 @@ export async function sendNormalMessage(
   }: ConversationQueueJobBundle,
   data: NormalMessageSendJobData
 ): Promise<void> {
-  const { Message } = window.Signal.Types;
+  const { Message } = window.Spartann.Types;
 
   const { messageId, revision, editedMessageTimestamp } = data;
   const message = await __DEPRECATED$getMessageById(messageId);
@@ -305,9 +305,9 @@ export async function sendNormalMessage(
         log.info('sending group message');
         innerPromise = conversation.queueJob(
           'conversationQueue/sendNormalMessage',
-          abortSignal =>
+          abortSpartann =>
             sendToGroup({
-              abortSignal,
+              abortSpartann,
               contentHint: ContentHint.RESENDABLE,
               groupSendOptions: {
                 attachments,
@@ -354,7 +354,7 @@ export async function sendNormalMessage(
           );
           void markMessageFailed({
             message,
-            errors: [new Error('Contact no longer has a Signal account')],
+            errors: [new Error('Contact no longer has a Spartann account')],
             targetTimestamp,
           });
           return;
@@ -648,7 +648,7 @@ async function getMessageSendData({
   ]);
 
   // Save message after uploading attachments
-  await window.Signal.Data.saveMessage(message.attributes, {
+  await window.Spartann.Data.saveMessage(message.attributes, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
   });
 
@@ -711,7 +711,7 @@ async function uploadSingleAttachment({
   message: MessageModel;
   targetTimestamp: number;
 }): Promise<UploadedAttachmentType> {
-  const { loadAttachmentData } = window.Signal.Migrations;
+  const { loadAttachmentData } = window.Spartann.Migrations;
 
   const withData = await loadAttachmentData(attachment);
   const uploaded = await uploadAttachment(withData);
@@ -764,7 +764,7 @@ async function uploadMessageQuote({
   targetTimestamp: number;
   uploadQueue: PQueue;
 }): Promise<OutgoingQuoteType | undefined> {
-  const { loadQuoteData } = window.Signal.Migrations;
+  const { loadQuoteData } = window.Spartann.Migrations;
 
   // We don't update the caches here because (1) we expect the caches to be populated
   //   on initial send, so they should be there in the 99% case (2) if you're retrying
@@ -873,7 +873,7 @@ async function uploadMessagePreviews({
   targetTimestamp: number;
   uploadQueue: PQueue;
 }): Promise<Array<OutgoingLinkPreviewType> | undefined> {
-  const { loadPreviewData } = window.Signal.Migrations;
+  const { loadPreviewData } = window.Spartann.Migrations;
 
   // See uploadMessageQuote for comment on how we do caching for these
   // attachments.
@@ -960,7 +960,7 @@ async function uploadMessageSticker(
   message: MessageModel,
   uploadQueue: PQueue
 ): Promise<OutgoingStickerType | undefined> {
-  const { loadStickerData } = window.Signal.Migrations;
+  const { loadStickerData } = window.Spartann.Migrations;
 
   // See uploadMessageQuote for comment on how we do caching for these
   // attachments.
@@ -1007,7 +1007,7 @@ async function uploadMessageContacts(
   message: MessageModel,
   uploadQueue: PQueue
 ): Promise<Array<EmbeddedContactWithUploadedAvatar> | undefined> {
-  const { loadContactData } = window.Signal.Migrations;
+  const { loadContactData } = window.Spartann.Migrations;
 
   // See uploadMessageQuote for comment on how we do caching for these
   // attachments.
@@ -1102,7 +1102,7 @@ async function markMessageFailed({
 }): Promise<void> {
   message.markFailed(targetTimestamp);
   void message.saveErrors(errors, { skipSave: true });
-  await window.Signal.Data.saveMessage(message.attributes, {
+  await window.Spartann.Data.saveMessage(message.attributes, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
   });
 }

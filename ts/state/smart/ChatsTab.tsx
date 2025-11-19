@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useEffect, useRef } from 'react';
@@ -137,7 +137,7 @@ export function SmartChatsTab(): JSX.Element {
 
   useEffect(() => {
     if (!selectedConversationId) {
-      window.SignalCI?.handleEvent('empty-inbox:rendered', null);
+      window.SpartannCI?.handleEvent('empty-inbox:rendered', null);
     }
   }, [selectedConversationId]);
 

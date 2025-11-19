@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ChangeEvent } from 'react';
@@ -138,11 +138,11 @@ export function StandaloneRegistration({
       const url = getChallengeURL('registration');
       log.info(`StandaloneRegistration: navigating to ${url}`);
       document.location.href = url;
-      if (!window.Signal.challengeHandler) {
+      if (!window.Spartann.challengeHandler) {
         setError('Captcha handler is not ready!');
         return;
       }
-      const token = await window.Signal.challengeHandler.requestCaptcha({
+      const token = await window.Spartann.challengeHandler.requestCaptcha({
         reason: 'standalone registration',
       });
 
@@ -225,7 +225,7 @@ export function StandaloneRegistration({
         <div className="inner">
           <div className="step-body">
             <div className="banner-image module-splash-screen__logo module-img--128" />
-            <div className="header">Create your Signal Account</div>
+            <div className="header">Create your Spartann Account</div>
             <div>
               <div className="phone-input-form">
                 <PhoneInput

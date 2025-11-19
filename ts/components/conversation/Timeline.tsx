@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { first, get, isNumber, last, throttle } from 'lodash';
@@ -521,7 +521,7 @@ export class Timeline extends React.Component<
 
     this.updateIntersectionObserver();
 
-    window.SignalContext.activeWindowService.registerForActive(
+    window.SpartannContext.activeWindowService.registerForActive(
       this.markNewestBottomVisibleMessageRead
     );
 
@@ -540,7 +540,7 @@ export class Timeline extends React.Component<
   public override componentWillUnmount(): void {
     const { delayedPeekTimeout, peekInterval } = this;
 
-    window.SignalContext.activeWindowService.unregisterForActive(
+    window.SpartannContext.activeWindowService.unregisterForActive(
       this.markNewestBottomVisibleMessageRead
     );
 

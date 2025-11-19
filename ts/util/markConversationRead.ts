@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { omit, isNumber } from 'lodash';
@@ -40,17 +40,17 @@ export async function markConversationRead(
 
   const [unreadMessages, unreadEditedMessages, unreadReactions] =
     await Promise.all([
-      window.Signal.Data.getUnreadByConversationAndMarkRead({
+      window.Spartann.Data.getUnreadByConversationAndMarkRead({
         conversationId,
         newestUnreadAt,
         readAt: options.readAt,
         includeStoryReplies: !isGroup(conversationAttrs),
       }),
-      window.Signal.Data.getUnreadEditedMessagesAndMarkRead({
+      window.Spartann.Data.getUnreadEditedMessagesAndMarkRead({
         conversationId,
         newestUnreadAt,
       }),
-      window.Signal.Data.getUnreadReactionsAndMarkRead({
+      window.Spartann.Data.getUnreadReactionsAndMarkRead({
         conversationId,
         newestUnreadAt,
       }),

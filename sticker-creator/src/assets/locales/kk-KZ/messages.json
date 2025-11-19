@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Signal-дағы барлық ақпарат сияқты <linkToBlog>стикерлер де шифрланған</linkToBlog>. Осы құрал көмегімен өзіңіздің қалаған стикерлер жинағыңызды жасаңыз.",
+    "messageformat" : "spartan-дағы барлық ақпарат сияқты <linkToBlog>стикерлер де шифрланған</linkToBlog>. Осы құрал көмегімен өзіңіздің қалаған стикерлер жинағыңызды жасаңыз.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Бастау үшін Signal-дың компьютерлік нұсқасын ашыңыз",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Бастау үшін Spartann-дың компьютерлік нұсқасын ашыңыз",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Кешіріңіз, браузеріңізге қолдау көрсетілмейді. Бұл сілтемені Firefox немесе Chrome браузерінен ашыңыз",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal-дағы өнер туындылары авторы",
+    "message" : "Spartann-дағы өнер туындылары авторы",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal стикерлер жинағының авторы",
+    "message" : "Spartann стикерлер жинағының авторы",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal логотипі",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann логотипі",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Стикерлер жинағының авторына арналған нұсқаулар",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Мен Signal үшін жасаған жаңа стикерлер жинағымды көріңіз. #makeprivacystick",
+    "message" : "Мен Spartann үшін жасаған жаңа стикерлер жинағымды көріңіз. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Жүйеге кіру деректерінің мерзімі өтіп кеткендіктен, суреттер жүктеп салынбады. Signal-дың компьютердегі нұсқасымен веб-сайтты қайта ашыңыз.",
+    "message" : "Жүйеге кіру деректерінің мерзімі өтіп кеткендіктен, суреттер жүктеп салынбады. Spartann-дың компьютердегі нұсқасымен веб-сайтты қайта ашыңыз.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Стикерлер жинағының генераторын пайдалану үшін телефоныңыз бен компьютеріңізге Signal қолданбасын орнатыңыз",
+    "message" : "Стикерлер жинағының генераторын пайдалану үшін телефоныңыз бен компьютеріңізге Spartann қолданбасын орнатыңыз",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

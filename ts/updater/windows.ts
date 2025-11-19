@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { join } from 'path';
@@ -21,7 +21,7 @@ export class WindowsUpdater extends Updater {
   private installing = false;
 
   // This is fixed by our new install mechanisms...
-  //   https://github.com/signalapp/Signal-Desktop/issues/2369
+  //   https://github.com/SpartannappSpartanan-Desktop/issues/2369
   // ...but we should also clean up those old installers.
   protected async deletePreviousInstallers(): Promise<void> {
     const userDataPath = app.getPath('userData');

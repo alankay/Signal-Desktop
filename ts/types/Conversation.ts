@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ConversationAttributesType } from '../model-types.d';
@@ -59,7 +59,7 @@ function buildAvatarUpdater({ field }: { field: 'avatar' | 'profileAvatar' }) {
     const { hash, path } = oldAvatar;
     const exists = await doesAttachmentExist(path);
     if (!exists) {
-      window.SignalContext.log.warn(
+      window.SpartannContext.log.warn(
         `Conversation.buildAvatarUpdater: attachment ${path} did not exist`
       );
     }

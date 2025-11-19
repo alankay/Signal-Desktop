@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { Meta, StoryFn } from '@storybook/react';
@@ -27,11 +27,11 @@ export default {
 const getDefaultProps = (): Props => ({
   date: Date.now(),
   description: 'This is a description',
-  domain: 'signal.org',
+  domain: 'Spartann.org',
   i18n,
   onClose: action('onClose'),
   title: 'This is a super-sweet site',
-  url: 'https://www.signal.org',
+  url: 'https://www.Spartann.org',
 });
 
 // eslint-disable-next-line react/function-component-definition

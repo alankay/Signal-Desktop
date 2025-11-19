@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import {
@@ -102,7 +102,7 @@ import type { ReactionAttributesType } from '../messageModifiers/Reactions';
 import { isInCall } from '../state/selectors/calling';
 import { ReactionSource } from '../reactions/ReactionSource';
 import * as LinkPreview from '../types/LinkPreview';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import {
   conversationJobQueue,
   conversationQueueJobEnum,
@@ -162,9 +162,9 @@ import { getMessageSentTimestamp } from '../util/getMessageSentTimestamp';
 
 window.Whisper = window.Whisper || {};
 
-const { Message: TypedMessage } = window.Signal.Types;
-const { upgradeMessageSchema } = window.Signal.Migrations;
-const { getMessageBySender } = window.Signal.Data;
+const { Message: TypedMessage } = window.Spartann.Types;
+const { upgradeMessageSchema } = window.Spartann.Migrations;
+const { getMessageBySender } = window.Spartann.Data;
 
 export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
   CURRENT_PROTOCOL_VERSION?: number;
@@ -492,7 +492,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
         isQuoteAMatch(message.attributes, this.get('conversationId'), quote)
       );
       if (!matchingMessage) {
-        const messages = await window.Signal.Data.getMessagesBySentAt(
+        const messages = await window.Spartann.Data.getMessagesBySentAt(
           Number(sentAt)
         );
         const found = messages.find(item =>
@@ -573,12 +573,12 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
     this.getConversation()?.debouncedUpdateLastMessage();
 
     if (shouldPersist) {
-      await window.Signal.Data.saveMessage(this.attributes, {
+      await window.Spartann.Data.saveMessage(this.attributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
     }
 
-    await window.Signal.Data.deleteSentProtoByMessageId(this.id);
+    await window.Spartann.Data.deleteSentProtoByMessageId(this.id);
   }
 
   override isEmpty(): boolean {
@@ -705,7 +705,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
     this.set({ errors });
 
     if (!skipSave && !this.doNotSave) {
-      await window.Signal.Data.saveMessage(this.attributes, {
+      await window.Spartann.Data.saveMessage(this.attributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
     }
@@ -785,7 +785,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           timestamp: this.attributes.timestamp,
         },
         async jobToInsert => {
-          await window.Signal.Data.saveMessage(this.attributes, {
+          await window.Spartann.Data.saveMessage(this.attributes, {
             jobToInsert,
             ourAci: window.textsecure.storage.user.getCheckedAci(),
           });
@@ -800,7 +800,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           revision: conversation.get('revision'),
         },
         async jobToInsert => {
-          await window.Signal.Data.saveMessage(this.attributes, {
+          await window.Spartann.Data.saveMessage(this.attributes, {
             jobToInsert,
             ourAci: window.textsecure.storage.user.getCheckedAci(),
           });
@@ -948,7 +948,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
     }
 
     if (!this.doNotSave) {
-      await window.Signal.Data.saveMessage(this.attributes, {
+      await window.Spartann.Data.saveMessage(this.attributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
     }
@@ -1118,7 +1118,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
     });
 
     if (!this.doNotSave) {
-      await window.Signal.Data.saveMessage(this.attributes, {
+      await window.Spartann.Data.saveMessage(this.attributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
     }
@@ -1187,7 +1187,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
       }
       throw error;
     } finally {
-      await window.Signal.Data.saveMessage(this.attributes, {
+      await window.Spartann.Data.saveMessage(this.attributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
 
@@ -1323,7 +1323,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           return result;
         }
 
-        await window.Signal.Data.saveMessage(this.attributes, {
+        await window.Spartann.Data.saveMessage(this.attributes, {
           ourAci: window.textsecure.storage.user.getCheckedAci(),
         });
         return result;
@@ -1446,7 +1446,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
       queryMessage = matchingMessage;
     } else {
       log.info('copyFromQuotedMessage: db lookup needed', id);
-      const messages = await window.Signal.Data.getMessagesBySentAt(id);
+      const messages = await window.Spartann.Data.getMessagesBySentAt(id);
       const found = messages.find(item =>
         isQuoteAMatch(item, conversationId, result)
       );
@@ -1551,7 +1551,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           originalMessage.attributes
         );
         originalMessage.set(upgradedMessage);
-        await window.Signal.Data.saveMessage(upgradedMessage, {
+        await window.Spartann.Data.saveMessage(upgradedMessage, {
           ourAci: window.textsecure.storage.user.getCheckedAci(),
         });
       }
@@ -1730,7 +1730,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
             sendStateByConversationId,
             unidentifiedDeliveries: [...unidentifiedDeliveriesSet],
           });
-          await window.Signal.Data.saveMessage(toUpdate.attributes, {
+          await window.Spartann.Data.saveMessage(toUpdate.attributes, {
             ourAci: window.textsecure.storage.user.getCheckedAci(),
           });
 
@@ -1762,7 +1762,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           // If we received a GroupV2 message in a GroupV1 group, we migrate!
 
           const { revision, groupChange } = initialMessage.groupV2;
-          await window.Signal.Groups.respondToGroupV2Migration({
+          await window.Spartann.Groups.respondToGroupV2Migration({
             conversation,
             groupChange: groupChange
               ? {
@@ -1799,7 +1799,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           if (isV2GroupUpdate && initialMessage.groupV2) {
             const { revision, groupChange } = initialMessage.groupV2;
             try {
-              await window.Signal.Groups.maybeUpdateGroup({
+              await window.Spartann.Groups.maybeUpdateGroup({
                 conversation,
                 groupChange: groupChange
                   ? {
@@ -2273,21 +2273,21 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           conversation.setArchived(false);
         }
 
-        window.Signal.Data.updateConversation(conversation.attributes);
+        window.Spartann.Data.updateConversation(conversation.attributes);
 
         const reduxState = window.reduxStore.getState();
 
         const giftBadge = message.get('giftBadge');
         if (giftBadge) {
           const { level } = giftBadge;
-          const { updatesUrl } = window.SignalContext.config;
+          const { updatesUrl } = window.SpartannContext.config;
           strictAssert(
             typeof updatesUrl === 'string',
             'getProfile: expected updatesUrl to be a defined string'
           );
           const userLanguages = getUserLanguages(
-            window.SignalContext.getPreferredSystemLocales(),
-            window.SignalContext.getResolvedMessagesLocale()
+            window.SpartannContext.getPreferredSystemLocales(),
+            window.SpartannContext.getResolvedMessagesLocale()
           );
           const { messaging } = window.textsecure;
           if (!messaging) {
@@ -2501,7 +2501,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           shouldSave: false,
         });
         // Note: generatedMessage comes with an id, so we have to force this save
-        await window.Signal.Data.saveMessage(generatedMessage.attributes, {
+        await window.Spartann.Data.saveMessage(generatedMessage.attributes, {
           ourAci: window.textsecure.storage.user.getCheckedAci(),
           forceSave: true,
         });
@@ -2526,7 +2526,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
             targetConversation.set({
               active_at: messageToAdd.get('timestamp'),
             });
-            window.Signal.Data.updateConversation(
+            window.Spartann.Data.updateConversation(
               targetConversation.attributes
             );
           }
@@ -2591,7 +2591,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
           }
           this.set({ reactions });
 
-          await window.Signal.Data.removeReactionFromConversation({
+          await window.Spartann.Data.removeReactionFromConversation({
             emoji: reaction.emoji,
             fromId: reaction.fromId,
             targetAuthorServiceId: reaction.targetAuthorAci,
@@ -2624,7 +2624,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
             void conversation.notify(this, reaction);
           }
 
-          await window.Signal.Data.addReaction({
+          await window.Spartann.Data.addReaction({
             conversationId: this.get('conversationId'),
             emoji: reaction.emoji,
             fromId: reaction.fromId,
@@ -2661,7 +2661,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
         await generatedMessage.hydrateStoryContext(this.attributes, {
           shouldSave: false,
         });
-        await window.Signal.Data.saveMessage(generatedMessage.attributes, {
+        await window.Spartann.Data.saveMessage(generatedMessage.attributes, {
           ourAci: window.textsecure.storage.user.getCheckedAci(),
           forceSave: true,
         });
@@ -2695,7 +2695,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
               jobToInsert.id
             }`
           );
-          await window.Signal.Data.saveMessage(this.attributes, {
+          await window.Spartann.Data.saveMessage(this.attributes, {
             jobToInsert,
             ourAci: window.textsecure.storage.user.getCheckedAci(),
           });
@@ -2704,7 +2704,7 @@ export class MessageModel extends window.Backbone.Model<MessageAttributesType> {
         await conversationJobQueue.add(jobData);
       }
     } else if (shouldPersist && !isStory(this.attributes)) {
-      await window.Signal.Data.saveMessage(this.attributes, {
+      await window.Spartann.Data.saveMessage(this.attributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
     }

@@ -1,13 +1,13 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { get, isFinite, isInteger, isString } from 'lodash';
 
-import { signal } from '../protobuf/compiled';
+import { Spartann } from '../protobuf/compiled';
 import * as Bytes from '../Bytes';
 import { deriveSecrets } from '../Crypto';
 
-const { RecordStructure, SessionStructure } = signal.proto.storage;
+const { RecordStructure, SessionStructure } = Spartann.proto.storage;
 const { Chain } = SessionStructure;
 
 type KeyPairType = {
@@ -76,15 +76,17 @@ export type LocalUserDataType = {
 };
 
 export function sessionStructureToBytes(
-  recordStructure: signal.proto.storage.RecordStructure
+  recordStructure: Spartann.proto.storage.RecordStructure
 ): Uint8Array {
-  return signal.proto.storage.RecordStructure.encode(recordStructure).finish();
+  return Spartann.proto.storage.RecordStructure.encode(
+    recordStructure
+  ).finish();
 }
 
 export function sessionRecordToProtobuf(
   record: SessionRecordType,
   ourData: LocalUserDataType
-): signal.proto.storage.RecordStructure {
+): Spartann.proto.storage.RecordStructure {
   const proto = new RecordStructure();
 
   proto.previousSessions = [];
@@ -127,7 +129,7 @@ export function sessionRecordToProtobuf(
 function toProtobufSession(
   session: SessionType,
   ourData: LocalUserDataType
-): signal.proto.storage.SessionStructure {
+): Spartann.proto.storage.SessionStructure {
   const proto = new SessionStructure();
 
   // Core Fields
@@ -154,7 +156,7 @@ function toProtobufSession(
 
   if (session.pendingPreKey) {
     proto.pendingPreKey =
-      new signal.proto.storage.SessionStructure.PendingPreKey();
+      new Spartann.proto.storage.SessionStructure.PendingPreKey();
     proto.pendingPreKey.baseKey = binaryToUint8Array(
       session,
       'pendingPreKey.baseKey',
@@ -283,7 +285,7 @@ function toProtobufSession(
 
 function toProtobufChain(
   chain: ChainType
-): signal.proto.storage.SessionStructure.Chain {
+): Spartann.proto.storage.SessionStructure.Chain {
   const proto = new Chain();
 
   const protoChainKey = new Chain.ChainKey();

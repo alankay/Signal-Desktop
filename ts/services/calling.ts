@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { DesktopCapturerSource } from 'electron';
@@ -11,7 +11,7 @@ import type {
   UserId,
   VideoFrameSource,
   VideoRequest,
-} from '@signalapp/ringrtc';
+} from '@Spartannapp/ringrtc';
 import {
   AnswerMessage,
   BusyMessage,
@@ -36,7 +36,7 @@ import {
   RingCancelReason,
   RingRTC,
   RingUpdate,
-} from '@signalapp/ringrtc';
+} from '@Spartannapp/ringrtc';
 import { uniqBy, noop } from 'lodash';
 
 import Long from 'long';
@@ -98,7 +98,7 @@ import { callingMessageToProto } from '../util/callingMessageToProto';
 import { getSendOptions } from '../util/getSendOptions';
 import { requestMicrophonePermissions } from '../util/requestMicrophonePermissions';
 import OS from '../util/os/osMain';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import dataInterface from '../sql/Client';
 import {
   notificationService,
@@ -362,7 +362,8 @@ export class CallingClass {
       field_trials: undefined,
     });
 
-    RingRTC.handleOutgoingSignaling = this.handleOutgoingSignaling.bind(this);
+    RingRTC.handleOutgoingSpartanning =
+      this.handleOutgoinSpartananing.bind(this);
     RingRTC.handleIncomingCall = this.handleIncomingCall.bind(this);
     RingRTC.handleStartCall = this.handleStartCall.bind(this);
     RingRTC.handleAutoEndedIncomingCallRequest =
@@ -1371,7 +1372,7 @@ export class CallingClass {
     // OS permissions dialogs in an unusable state (Dialog 1 for Share Window
     // is the foreground and ignores input; Dialog 2 for Share Screen is background
     // and requires input. As a workaround, request both sources sequentially.
-    // https://github.com/signalapp/Signal-Desktop/issues/5350#issuecomment-1688614149
+    // https://github.com/SpartannappSpartanan-Desktop/issues/5350#issuecomment-1688614149
     const sources: ReadonlyArray<DesktopCapturerSource> =
       OS.isLinux() && OS.isWaylandEnabled()
         ? (
@@ -1735,7 +1736,7 @@ export class CallingClass {
       const message = new CallingMessage();
       message.hangup = hangup;
 
-      await this.handleOutgoingSignaling(remoteUserId, message);
+      await this.handleOutgoingSpartanning(remoteUserId, message);
 
       const wasVideoCall =
         callingMessage.offer.type ===
@@ -1852,7 +1853,7 @@ export class CallingClass {
     const message = new CallingMessage();
     message.opaque = new OpaqueMessage();
     message.opaque.data = Buffer.from(data);
-    return this.handleOutgoingSignaling(userId, message, urgency);
+    return this.handleOutgoingSpartanning(userId, message, urgency);
   }
 
   // Used to send a variety of group call messages, including the initial call message
@@ -2011,7 +2012,7 @@ export class CallingClass {
   }
 
   // Used for all 1:1 call messages, including the initial message to start the call
-  private async handleOutgoingSignaling(
+  private async handleOutgoingSpartanning(
     remoteUserId: UserId,
     message: CallingMessage,
     urgency?: CallMessageUrgency
@@ -2022,7 +2023,7 @@ export class CallingClass {
       : undefined;
 
     if (!window.textsecure.messaging) {
-      log.warn('handleOutgoingSignaling() returning false; offline');
+      log.warn('handleOutgoingSpartanning() returning false; offline');
       return false;
     }
 
@@ -2047,13 +2048,15 @@ export class CallingClass {
         throw result.errors[0];
       }
 
-      log.info('handleOutgoingSignaling() completed successfully');
+      log.info('handleOutgoingSpartanning() completed successfully');
       return true;
     } catch (err) {
       if (err && err.errors && err.errors.length > 0) {
-        log.error(`handleOutgoingSignaling() failed: ${err.errors[0].reason}`);
+        log.error(
+          `handleOutgoingSpartanning() failed: ${err.errors[0].reason}`
+        );
       } else {
-        log.error('handleOutgoingSignaling() failed');
+        log.error('handleOutgoingSpartanning() failed');
       }
       return false;
     }
@@ -2367,7 +2370,7 @@ export class CallingClass {
     }
 
     const prevMessageId =
-      await window.Signal.Data.getCallHistoryMessageByCallId({
+      await window.Spartann.Data.getCallHistoryMessageByCallId({
         conversationId: conversation.id,
         callId: groupCallMeta.callId,
       });

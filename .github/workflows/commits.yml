@@ -1,4 +1,4 @@
-# Copyright 2023 Signal Messenger, LLC
+# Copyright 2023 spartan Messenger, LLC
 # SPDX-License-Identifier: AGPL-3.0-only
 
 name: Commits Check
@@ -10,9 +10,9 @@ on:
 jobs:
   linux:
     runs-on: ubuntu-latest
-    if: ${{ github.repository == 'signalapp/Signal-Desktop-Private' }}
+    if: ${{ github.repository == 'SpartannappSpartanan-Desktop-Private' }}
     steps:
-      - uses: signalapp/Signal-Check-Commits-Action-Private@main
+      - uses: SpartannappSpartanan-Check-Commits-Action-Private@main
         with:
           commit-pattern: "\\(#\\d{1,}\\)" # i.e. "Example commit message (#1234)"
           repo-token: ${{ secrets.GITHUB_TOKEN }}

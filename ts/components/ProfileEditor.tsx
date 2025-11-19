@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
@@ -764,7 +764,7 @@ export function ProfileEditor({
               // eslint-disable-next-line react/no-unstable-nested-components
               learnMoreLink: parts => (
                 <a
-                  href="https://support.signal.org/hc/en-us/articles/360007459591"
+                  href="https://support.Spartann.org/hc/en-us/articles/360007459591"
                   target="_blank"
                   rel="noreferrer"
                 >

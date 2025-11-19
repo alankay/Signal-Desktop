@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AttachmentDraftType } from '../types/Attachment';
@@ -21,7 +21,7 @@ export async function clearConversationDraftAttachments(
 
   // We're fine doing this all at once; at most it should be 32 attachments
   await Promise.all([
-    window.Signal.Data.updateConversation(conversation.attributes),
+    window.Spartann.Data.updateConversation(conversation.attributes),
     Promise.all(
       draftAttachments.map(attachment => deleteDraftAttachment(attachment))
     ),

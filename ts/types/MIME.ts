@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 export type MIMEType = string & { _mimeTypeBrand: never };
@@ -24,8 +24,8 @@ export const IMAGE_ICO = stringToMIMEType('image/x-icon');
 export const IMAGE_BMP = stringToMIMEType('image/bmp');
 export const VIDEO_MP4 = stringToMIMEType('video/mp4');
 export const VIDEO_QUICKTIME = stringToMIMEType('video/quicktime');
-export const LONG_MESSAGE = stringToMIMEType('text/x-signal-plain');
-export const TEXT_ATTACHMENT = stringToMIMEType('text/x-signal-story');
+export const LONG_MESSAGE = stringToMIMEType('text/x-Spartann-plain');
+export const TEXT_ATTACHMENT = stringToMIMEType('text/x-Spartann-story');
 
 export const isHeic = (value: string, fileName: string): boolean =>
   value === 'image/heic' ||

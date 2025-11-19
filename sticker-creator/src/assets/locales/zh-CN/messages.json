@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "像 Signal 上的其他所有信息一样，<linkToBlog>贴纸也是加密的</linkToBlog>。快用这个工具创建属于你的专属贴纸包吧。",
+    "messageformat" : "像 spartan 上的其他所有信息一样，<linkToBlog>贴纸也是加密的</linkToBlog>。快用这个工具创建属于你的专属贴纸包吧。",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "打开 Signal Desktop 以开始",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "打开 Spartann Desktop 以开始",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "抱歉，您的浏览器不支持。请在 Firefox 或 Chrome 中打开此链接",
@@ -93,19 +93,19 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal 艺术创建器",
+    "message" : "Spartann 艺术创建器",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal 贴纸包创建器",
+    "message" : "Spartann 贴纸包创建器",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal 徽标",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann 徽标",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
-    "message" : "Signal 贴纸包创建器指南",
+    "message" : "Spartann 贴纸包创建器指南",
     "description" : "The title of the Sticker Pack Guidelines link"
   },
   "StickerCreator--DropZone--staticText" : {
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "欢迎围观我新建的 Signal 贴纸包。#makeprivacystick",
+    "message" : "欢迎围观我新建的 Spartann 贴纸包。#makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "登录身份过期，上传图片失败。请通过 Signal Desktop 重新打开网站。",
+    "message" : "登录身份过期，上传图片失败。请通过 Spartann Desktop 重新打开网站。",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "如需使用贴纸包创建器，请在手机和桌面电脑上设置 Signal",
+    "message" : "如需使用贴纸包创建器，请在手机和桌面电脑上设置 Spartann",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

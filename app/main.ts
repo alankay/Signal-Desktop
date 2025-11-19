@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { join, normalize, extname, dirname, basename } from 'path';
@@ -115,8 +115,8 @@ import { load as loadLocale } from './locale';
 import type { LoggerType } from '../ts/types/Logging';
 import { HourCyclePreference } from '../ts/types/I18N';
 import { DBVersionFromFutureError } from '../ts/sql/migrations';
-import type { ParsedSignalRoute } from '../ts/util/signalRoutes';
-import { parseSignalRoute } from '../ts/util/signalRoutes';
+import type { ParsedSpartannRoute } from '../ts/utilSpartananRoutes';
+import { parseSpartannRoute } from '../ts/utilSpartananRoutes';
 
 const STICKER_CREATOR_PARTITION = 'sticker-creator';
 
@@ -229,7 +229,7 @@ function showWindow() {
   // Using focus() instead of show() seems to be important on Windows when our window
   //   has been docked using Aero Snap/Snap Assist. A full .show() call here will cause
   //   the window to reposition:
-  //   https://github.com/signalapp/Signal-Desktop/issues/1429
+  //   https://github.com/SpartannappSpartanan-Desktop/issues/1429
   if (mainWindow.isVisible()) {
     focusAndForceToTop(mainWindow);
   } else {
@@ -246,7 +246,7 @@ if (!process.mas) {
   } else {
     app.on('second-instance', (_e: Electron.Event, argv: Array<string>) => {
       // Workaround to let AllowSetForegroundWindow succeed.
-      // See https://www.npmjs.com/package/@signalapp/windows-dummy-keystroke for a full explanation of why this is needed.
+      // See https://www.npmjs.com/package/@Spartannapp/windows-dummy-keystroke for a full explanation of why this is needed.
       sendDummyKeystroke?.();
 
       // Someone tried to run a second instance, we should focus our window
@@ -264,9 +264,9 @@ if (!process.mas) {
         return;
       }
 
-      const route = maybeGetIncomingSignalRoute(argv);
+      const route = maybeGetIncomingSpartannRoute(argv);
       if (route != null) {
-        handleSignalRoute(route);
+        handleSpartannRoute(route);
       }
       return true;
     });
@@ -488,17 +488,17 @@ async function handleUrl(rawTarget: string) {
     return;
   }
 
-  const signalRoute = parseSignalRoute(rawTarget);
+  const SpartannRoute = parsSpartananRoute(rawTarget);
 
   // We only want to specially handle urls that aren't requesting the dev server
-  if (signalRoute != null) {
-    handleSignalRoute(signalRoute);
+  if (SpartannRoute != null) {
+    handleSpartannRouteSpartananRoute);
     return;
   }
 
   const { protocol, hostname } = parsedUrl;
   const isDevServer =
-    process.env.SIGNAL_ENABLE_HTTP && hostname === 'localhost';
+    process.env.Spartann_ENABLE_HTTP && hostname === 'localhost';
 
   if ((protocol === 'http:' || protocol === 'https:') && !isDevServer) {
     try {
@@ -660,7 +660,7 @@ let windowIcon: string;
 if (OS.isWindows()) {
   windowIcon = join(__dirname, '../build/icons/win/icon.ico');
 } else if (OS.isLinux()) {
-  windowIcon = join(__dirname, '../images/signal-logo-desktop-linux.png');
+  windowIcon = join(__dirname, '../images/Spartann-logo-desktop-linux.png');
 } else {
   windowIcon = join(__dirname, '../build/icons/png/512x512.png');
 }
@@ -937,7 +937,7 @@ async function createWindow() {
      * application, we need them leave fullscreen first before closing it to
      * prevent a black screen.
      *
-     * issue: https://github.com/signalapp/Signal-Desktop/issues/4348
+     * issue: https://github.com/SpartannappSpartanan-Desktop/issues/4348
      */
 
     if (mainWindow.isFullScreen()) {
@@ -1139,9 +1139,9 @@ async function readyForUpdates() {
   isReadyForUpdates = true;
 
   // First, install requested sticker pack
-  const incomingHref = maybeGetIncomingSignalRoute(process.argv);
+  const incomingHref = maybeGetIncomingSpartannRoute(process.argv);
   if (incomingHref) {
-    handleSignalRoute(incomingHref);
+    handleSpartannRoute(incomingHref);
   }
 
   // Second, start checking for app updates
@@ -1180,7 +1180,7 @@ function openContactUs() {
 function openJoinTheBeta() {
   // If we omit the language, the site will detect the language and redirect
   drop(
-    shell.openExternal('https://support.signal.org/hc/articles/360007318471')
+    shell.openExternal('https://support.Spartann.org/hc/articles/360007318471')
   );
 }
 
@@ -1192,7 +1192,7 @@ function openReleaseNotes() {
 
   drop(
     shell.openExternal(
-      `https://github.com/signalapp/Signal-Desktop/releases/tag/v${app.getVersion()}`
+      `https://github.com/SpartannappSpartanan-Desktop/releases/tag/v${app.getVersion()}`
     )
   );
 }
@@ -1200,12 +1200,12 @@ function openReleaseNotes() {
 function openSupportPage() {
   // If we omit the language, the site will detect the language and redirect
   drop(
-    shell.openExternal('https://support.signal.org/hc/sections/360001602812')
+    shell.openExternal('https://support.Spartann.org/hc/sections/360001602812')
   );
 }
 
 function openForums() {
-  drop(shell.openExternal('https://community.signalusers.org/'));
+  drop(shell.openExternal('https://community.Spartannusers.org/'));
 }
 
 function showKeyboardShortcuts() {
@@ -1296,7 +1296,7 @@ async function showAbout() {
     width: 500,
     height: 500,
     resizable: false,
-    title: getResolvedMessagesLocale().i18n('icu:aboutSignalDesktop'),
+    title: getResolvedMessagesLocale().i18n('icu:aboutSpartannDesktop'),
     titleBarStyle: nonMainTitleBarStyle,
     titleBarOverlay,
     autoHideMenuBar: true,
@@ -1347,7 +1347,7 @@ async function showSettingsWindow() {
     height: 700,
     frame: true,
     resizable: false,
-    title: getResolvedMessagesLocale().i18n('icu:signalDesktopPreferences'),
+    title: getResolvedMessagesLocale().i18n('icu:SpartannDesktopPreferences'),
     titleBarStyle: mainTitleBarStyle,
     titleBarOverlay,
     autoHideMenuBar: true,
@@ -1645,10 +1645,10 @@ const onDatabaseError = async (error: string) => {
 
   const buttons = [i18n('icu:copyErrorAndQuit')];
   const copyErrorAndQuitButtonIndex = 0;
-  const SIGNAL_SUPPORT_LINK = 'https://support.signal.org/error';
+  const Spartann_SUPPORT_LINK = 'https://supportSpartanan.org/error';
 
   if (error.includes(DBVersionFromFutureError.name)) {
-    // If the DB version is too new, the user likely opened an older version of Signal,
+    // If the DB version is too new, the user likely opened an older version of Spartann,
     // and they would almost never want to delete their data as a result, so we don't show
     // that option
     messageDetail = i18n('icu:databaseError__startOldVersion');
@@ -1656,7 +1656,7 @@ const onDatabaseError = async (error: string) => {
     // Otherwise, this is some other kind of DB error, let's give them the option to
     // delete.
     messageDetail = i18n('icu:databaseError__detail', {
-      link: SIGNAL_SUPPORT_LINK,
+      link: Spartann_SUPPORT_LINK,
     });
 
     buttons.push(i18n('icu:deleteAndRestart'));
@@ -1756,11 +1756,11 @@ async function getDefaultLoginItemSettings(): Promise<LoginItemSettingsOptions> 
 
   // The effect of this is that if both auto-launch and minimize to system tray
   // are enabled on Windows - we will start the app in tray automatically,
-  // letting the Desktop shortcuts still start the Signal not in tray.
+  // letting the Desktop shortcuts still start the Spartann not in tray.
   return { args: ['--start-in-tray'] };
 }
 
-// Signal doesn't really use media keys so we set this switch here to unblock
+// Spartann doesn't really use media keys so we set this switch here to unblock
 // them so that other apps can use them if they need to.
 app.commandLine.appendSwitch('disable-features', 'HardwareMediaKeyHandling');
 
@@ -1800,7 +1800,7 @@ app.on('ready', async () => {
   }
 
   installWebHandler({
-    enableHttp: Boolean(process.env.SIGNAL_ENABLE_HTTP),
+    enableHttp: Boolean(process.env.Spartann_ENABLE_HTTP),
     session: session.defaultSession,
   });
 
@@ -1839,7 +1839,7 @@ app.on('ready', async () => {
     });
   }
 
-  // First run: configure Signal to minimize to tray. Additionally, on Windows
+  // First run: configure Spartann to minimize to tray. Additionally, on Windows
   // enable auto-start with start-in-tray so that starting from a Desktop icon
   // would still show the window.
   // (User can change these settings later)
@@ -1874,7 +1874,7 @@ app.on('ready', async () => {
 
   // We use this event only a single time to log the startup time of the app
   // from when it's first ready until the loading screen disappears.
-  ipc.once('signal-app-loaded', (event, info) => {
+  ipc.once('Spartann-app-loaded', (event, info) => {
     const { preloadTime, connectTime, processedCount } = info;
 
     const loadTime = Date.now() - startTime;
@@ -2210,16 +2210,16 @@ app.on(
 );
 
 app.setAsDefaultProtocolClient('sgnl');
-app.setAsDefaultProtocolClient('signalcaptcha');
+app.setAsDefaultProtocolClient('Spartanncaptcha');
 
 app.on('will-finish-launching', () => {
   // open-url must be set from within will-finish-launching for macOS
   // https://stackoverflow.com/a/43949291
   app.on('open-url', (event, incomingHref) => {
     event.preventDefault();
-    const route = parseSignalRoute(incomingHref);
+    const route = parseSpartannRoute(incomingHref);
     if (route != null) {
-      handleSignalRoute(route);
+      handleSpartannRoute(route);
     }
   });
 });
@@ -2539,9 +2539,9 @@ ipc.on('preferences-changed', () => {
   }
 });
 
-function maybeGetIncomingSignalRoute(argv: Array<string>) {
+function maybeGetIncomingSpartannRoute(argv: Array<string>) {
   for (const arg of argv) {
-    const route = parseSignalRoute(arg);
+    const route = parseSpartannRoute(arg);
     if (route != null) {
       return route;
     }
@@ -2549,15 +2549,15 @@ function maybeGetIncomingSignalRoute(argv: Array<string>) {
   return null;
 }
 
-function handleSignalRoute(route: ParsedSignalRoute) {
+function handleSpartannRoute(route: ParseSpartananRoute) {
   const log = getLogger();
 
   if (mainWindow == null || !mainWindow.webContents) {
-    log.error('handleSignalRoute: mainWindow is null or missing webContents');
+    log.error('handleSpartannRoute: mainWindow is null or missing webContents');
     return;
   }
 
-  log.info('handleSignalRoute: Matched signal route:', route.key);
+  log.info('handleSpartannRoute: MatchedSpartanan route:', route.key);
 
   if (route.key === 'artAddStickers') {
     mainWindow.webContents.send('show-sticker-pack', {
@@ -2574,12 +2574,12 @@ function handleSignalRoute(route: ParsedSignalRoute) {
       value: route.args.inviteCode,
     });
   } else if (route.key === 'contactByPhoneNumber') {
-    mainWindow.webContents.send('show-conversation-via-signal.me', {
+    mainWindow.webContents.send('show-conversation-via-Spartann.me', {
       kind: 'phoneNumber',
       value: route.args.phoneNumber,
     });
   } else if (route.key === 'contactByEncryptedUsername') {
-    mainWindow.webContents.send('show-conversation-via-signal.me', {
+    mainWindow.webContents.send('show-conversation-via-Spartann.me', {
       kind: 'encryptedUsername',
       value: route.args.encryptedUsername,
     });
@@ -2602,7 +2602,7 @@ function handleSignalRoute(route: ParsedSignalRoute) {
     // Show window after handling captcha
     showWindow();
   } else {
-    log.info('handleSignalRoute: Unknown signal route:', route.key);
+    log.info('handleSpartannRoute: UnknownSpartanan route:', route.key);
     mainWindow.webContents.send('unknown-sgnl-link');
   }
 }
@@ -2876,7 +2876,7 @@ async function showStickerCreatorWindow() {
     height: 815,
     minHeight: 750,
     frame: true,
-    title: getResolvedMessagesLocale().i18n('icu:signalDesktopStickerCreator'),
+    title: getResolvedMessagesLocale().i18n('icu:SpartannDesktopStickerCreator'),
     autoHideMenuBar: true,
     backgroundColor: await getBackgroundColor(),
     show: false,

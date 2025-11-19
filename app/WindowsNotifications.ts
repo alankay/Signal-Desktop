@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { ipcMain as ipc } from 'electron';
@@ -22,7 +22,7 @@ import { AUMID } from './startup_config';
 import type { WindowsNotificationData } from '../ts/services/notifications';
 import { renderWindowsToast } from './renderWindowsToast';
 
-export { sendDummyKeystroke } from '@signalapp/windows-dummy-keystroke';
+export { sendDummyKeystroke } from '@Spartannapp/windows-dummy-keystroke';
 
 const NOTIFICATION_GROUP = 'group';
 const NOTIFICATION_TAG = 'tag';

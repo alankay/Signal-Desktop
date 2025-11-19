@@ -1,9 +1,9 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MessageAttributesType } from '../model-types.d';
 import type { MessageModel } from '../models/messages';
-import type { SignalService as Proto } from '../protobuf';
+import type { SpartannService as Proto } from '../protobuf';
 import type { AciString } from '../types/ServiceId';
 import * as log from '../logging/log';
 import { normalizeAci } from './normalizeAci';
@@ -50,7 +50,7 @@ export async function findStoryMessages(
   }
 
   log.info('findStoryMessages: db lookup needed', sentAt);
-  const messages = await window.Signal.Data.getMessagesBySentAt(sentAt);
+  const messages = await window.Spartann.Data.getMessagesBySentAt(sentAt);
   const found = messages.filter(item =>
     isStoryAMatch(item, conversationId, ourConversationId, authorAci, sentAt)
   );

@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MessageAttributesType } from '../model-types.d';
@@ -75,7 +75,7 @@ export async function flushAttachmentDownloadQueue(): Promise<void> {
       messagesToSave.push(message.attributes);
     }
   });
-  await window.Signal.Data.saveMessages(messagesToSave, {
+  await window.Spartann.Data.saveMessages(messagesToSave, {
     ourAci: window.storage.user.getCheckedAci(),
   });
 

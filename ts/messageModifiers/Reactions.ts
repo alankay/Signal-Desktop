@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AciString } from '../types/ServiceId';
@@ -87,7 +87,7 @@ async function findMessage(
   targetTimestamp: number,
   targetConversationId: string
 ): Promise<MessageAttributesType | undefined> {
-  const messages = await window.Signal.Data.getMessagesBySentAt(
+  const messages = await window.Spartann.Data.getMessagesBySentAt(
     targetTimestamp
   );
 

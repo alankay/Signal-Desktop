@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable max-classes-per-file */
@@ -73,7 +73,7 @@ export async function encryptAttachmentV2({
   // Create random output file
   const relativeTargetPath = getRelativePath(createName());
   const absoluteTargetPath =
-    window.Signal.Migrations.getAbsoluteAttachmentPath(relativeTargetPath);
+    window.Spartann.Migrations.getAbsoluteAttachmentPath(relativeTargetPath);
   await ensureFile(absoluteTargetPath);
 
   // Create start and end streams
@@ -168,7 +168,7 @@ export async function decryptAttachmentV2({
   // Create random output file
   const relativeTargetPath = getRelativePath(createName());
   const absoluteTargetPath =
-    window.Signal.Migrations.getAbsoluteAttachmentPath(relativeTargetPath);
+    window.Spartann.Migrations.getAbsoluteAttachmentPath(relativeTargetPath);
   await ensureFile(absoluteTargetPath);
 
   // Create start and end streams

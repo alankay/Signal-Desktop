@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as log from '../logging/log';
@@ -23,7 +23,7 @@ export async function getMessagesById(
 
   let rawMessagesFromDatabase: Array<MessageAttributesType>;
   try {
-    rawMessagesFromDatabase = await window.Signal.Data.getMessagesById(
+    rawMessagesFromDatabase = await window.Spartann.Data.getMessagesById(
       messageIdsToLookUpInDatabase
     );
   } catch (err: unknown) {

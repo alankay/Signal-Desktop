@@ -1,4 +1,4 @@
-// Copyright 2015 Signal Messenger, LLC
+// Copyright 2015 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable
@@ -14,7 +14,7 @@ import type { connection as WebSocket } from 'websocket';
 import Long from 'long';
 
 import { dropNull } from '../util/dropNull';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 
 import WebSocketResource from '../textsecure/WebsocketResources';
 
@@ -35,10 +35,10 @@ describe('WebSocket-Resource', () => {
       now: NOW,
     });
     this.sandbox
-      .stub(window.SignalContext.timers, 'setTimeout')
+      .stub(window.SpartannContext.timers, 'setTimeout')
       .callsFake(setTimeout);
     this.sandbox
-      .stub(window.SignalContext.timers, 'clearTimeout')
+      .stub(window.SpartannContext.timers, 'clearTimeout')
       .callsFake(clearTimeout);
   });
 

@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AvatarColorType } from '../types/Colors';
@@ -93,8 +93,8 @@ export async function avatarDataToBytes(
 
   if (imagePath) {
     await drawImage(
-      window.Signal?.Migrations
-        ? window.Signal.Migrations.getAbsoluteAvatarPath(imagePath)
+      window.Spartann?.Migrations
+        ? window.Spartann.Migrations.getAbsoluteAvatarPath(imagePath)
         : imagePath,
       context,
       canvas

@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { join } from 'path';
@@ -33,8 +33,8 @@ if (getEnvironment() === Environment.Production) {
   process.env.ALLOW_CONFIG_MUTATIONS = '';
   process.env.SUPPRESS_NO_CONFIG_WARNING = '';
   process.env.NODE_TLS_REJECT_UNAUTHORIZED = '';
-  process.env.SIGNAL_ENABLE_HTTP = '';
-  process.env.SIGNAL_CI_CONFIG = '';
+  process.env.Spartann_ENABLE_HTTP = '';
+  process.env.Spartann_CI_CONFIG = '';
   process.env.CUSTOM_TITLEBAR = '';
 }
 
@@ -54,7 +54,7 @@ const config: IConfig = require('config');
   'HOSTNAME',
   'NODE_APP_INSTANCE',
   'SUPPRESS_NO_CONFIG_WARNING',
-  'SIGNAL_ENABLE_HTTP',
+  'Spartann_ENABLE_HTTP',
 ].forEach(s => {
   console.log(`${s} ${config.util.getEnv(s)}`);
 });

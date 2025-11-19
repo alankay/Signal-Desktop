@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -28,7 +28,7 @@ const createConversation = (): ConversationType =>
     type: 'group',
     lastUpdated: 0,
     title: 'Some Conversation',
-    groupDescription: 'This is a group description. https://www.signal.org',
+    groupDescription: 'This is a group description. https://www.Spartann.org',
   });
 
 function Wrapper(overrideProps: Partial<Props>) {

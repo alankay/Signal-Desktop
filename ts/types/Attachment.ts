@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import moment from 'moment';
@@ -17,7 +17,7 @@ import type { LinkPreviewType } from './message/LinkPreviews';
 import type { LoggerType } from './Logging';
 import * as MIME from './MIME';
 import { toLogFormat } from './errors';
-import { SignalService } from '../protobuf';
+import { SpartannService } from '../protobuf';
 import {
   isImageTypeSupported,
   isVideoTypeSupported,
@@ -28,7 +28,7 @@ import * as GoogleChrome from '../util/GoogleChrome';
 import { ReadStatus } from '../messages/MessageReadStatus';
 import type { MessageStatusType } from '../components/conversation/Message';
 import { strictAssert } from '../util/assert';
-import type { SignalService as Proto } from '../protobuf';
+import type { SpartannService as Proto } from '../protobuf';
 
 const MAX_WIDTH = 300;
 const MAX_HEIGHT = MAX_WIDTH * 1.5;
@@ -702,7 +702,7 @@ export function isGIF(attachments?: ReadonlyArray<AttachmentType>): boolean {
 
   const [attachment] = attachments;
 
-  const flag = SignalService.AttachmentPointer.Flags.GIF;
+  const flag = SpartannService.AttachmentPointer.Flags.GIF;
   const hasFlag =
     // eslint-disable-next-line no-bitwise
     !isUndefined(attachment.flags) && (attachment.flags & flag) === flag;
@@ -902,7 +902,7 @@ export const isFile = (attachment: AttachmentType): boolean => {
 };
 
 export const isVoiceMessage = (attachment: AttachmentType): boolean => {
-  const flag = SignalService.AttachmentPointer.Flags.VOICE_MESSAGE;
+  const flag = SpartannService.AttachmentPointer.Flags.VOICE_MESSAGE;
   const hasFlag =
     // eslint-disable-next-line no-bitwise
     !isUndefined(attachment.flags) && (attachment.flags & flag) === flag;
@@ -974,7 +974,7 @@ export const getSuggestedFilename = ({
     return fileName;
   }
 
-  const prefix = 'signal';
+  const prefix = 'Spartann';
   const suffix = timestamp
     ? moment(timestamp).format('-YYYY-MM-DD-HHmmss')
     : '';

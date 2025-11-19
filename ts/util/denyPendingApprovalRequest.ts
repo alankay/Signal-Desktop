@@ -1,8 +1,8 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ConversationAttributesType } from '../model-types.d';
-import type { SignalService as Proto } from '../protobuf';
+import type { SpartannService as Proto } from '../protobuf';
 import type { AciString } from '../types/ServiceId';
 import * as log from '../logging/log';
 import { getConversationIdForLogging } from './idForLogging';
@@ -27,7 +27,7 @@ export async function denyPendingApprovalRequest(
 
   const ourAci = window.textsecure.storage.user.getCheckedAci();
 
-  return window.Signal.Groups.buildDeletePendingAdminApprovalMemberChange({
+  return window.Spartann.Groups.buildDeletePendingAdminApprovalMemberChange({
     group: conversationAttributes,
     ourAci,
     aci,

@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MessageAttributesType } from '../model-types.d';
@@ -43,7 +43,7 @@ async function cleanupStoryReplies(
     parentConversation && !isDirectConversation(parentConversation.attributes)
   );
 
-  const replies = await window.Signal.Data.getRecentStoryReplies(
+  const replies = await window.Spartann.Data.getRecentStoryReplies(
     storyId,
     pagination
   );
@@ -104,7 +104,7 @@ async function cleanupStoryReplies(
 export async function deleteMessageData(
   message: MessageAttributesType
 ): Promise<void> {
-  await window.Signal.Migrations.deleteExternalMessageFiles(message);
+  await window.Spartann.Migrations.deleteExternalMessageFiles(message);
 
   if (isStory(message)) {
     // Attachments have been deleted from disk; remove from memory before replies update

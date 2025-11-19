@@ -1,4 +1,4 @@
-// Copyright 2015 Signal Messenger, LLC
+// Copyright 2015 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MouseEvent } from 'react';
@@ -137,7 +137,7 @@ export function DebugLogWindow({
     };
 
     const supportURL = createSupportUrl({
-      locale: window.SignalContext.getI18nLocale(),
+      locale: window.SpartannContext.getI18nLocale(),
       query: {
         debugLog: publicLogURL,
       },

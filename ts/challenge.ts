@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 // `ChallengeHandler` is responsible for:
@@ -111,10 +111,10 @@ function shouldStartQueue(registered: RegisteredChallengeType): boolean {
 
 export function getChallengeURL(type: 'chat' | 'registration'): string {
   if (type === 'chat') {
-    return window.SignalContext.config.challengeUrl;
+    return window.SpartannContext.config.challengeUrl;
   }
   if (type === 'registration') {
-    return window.SignalContext.config.registrationChallengeUrl;
+    return window.SpartannContext.config.registrationChallengeUrl;
   }
   throw missingCaseError(type);
 }

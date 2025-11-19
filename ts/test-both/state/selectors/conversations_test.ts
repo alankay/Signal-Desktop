@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -993,14 +993,14 @@ describe('both/state/selectors/conversations-extra', () => {
             },
             'convo-6': {
               ...makeGroup('convo-6'),
-              name: 'Signal',
-              title: 'Signal',
+              name: 'Spartann',
+              title: 'Spartann',
             },
             'convo-7': {
               ...makeGroup('convo-7'),
               profileSharing: false,
-              name: 'Signal Fake',
-              title: 'Signal Fake',
+              name: 'Spartann Fake',
+              title: 'Spartann Fake',
             },
           },
           composer: {

@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { debounce, isNumber, chunk } from 'lodash';
@@ -46,7 +46,7 @@ import {
   isDirectConversation,
   typeofConversation,
 } from '../util/whatTypeOfConversation';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as log from '../logging/log';
 import { singleProtoJobQueue } from '../jobs/singleProtoJobQueue';
 import * as Errors from '../types/errors';
@@ -64,7 +64,7 @@ import type {
 } from '../sql/Interface';
 import { MY_STORY_ID } from '../types/Stories';
 import { isNotNil } from '../util/isNotNil';
-import { isSignalConversation } from '../util/isSignalConversation';
+import { isSpartannConversation } from '../util/iSpartananConversation';
 
 type IManifestRecordIdentifier = Proto.ManifestRecord.IIdentifier;
 
@@ -242,7 +242,7 @@ async function generateManifest(
     let identifierType;
     let storageRecord;
 
-    if (isSignalConversation(conversation.attributes)) {
+    if (isSpartannConversation(conversation.attributes)) {
       continue;
     }
 
@@ -1781,8 +1781,8 @@ async function sync(
     // We now know that we've successfully completed a storage service fetch
     await window.storage.put('storageFetchComplete', true);
 
-    if (window.SignalCI) {
-      window.SignalCI.handleEvent('storageServiceComplete', {
+    if (window.SpartannCI) {
+      window.SpartannCI.handleEvent('storageServiceComplete', {
         manifestVersion: version,
       });
     }

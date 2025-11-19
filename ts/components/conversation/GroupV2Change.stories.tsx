@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -9,7 +9,7 @@ import { generateAci, generatePni } from '../../types/ServiceId';
 import type { ServiceIdString, AciString } from '../../types/ServiceId';
 import enMessages from '../../../_locales/en/messages.json';
 import type { GroupV2ChangeType } from '../../groups';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import type { SmartContactRendererType } from '../../groupChange';
 import type { PropsType } from './GroupV2Change';
 import { GroupV2Change } from './GroupV2Change';

@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type {
@@ -26,7 +26,7 @@ import { getBadgeImageFileLocalPath } from '../badges/getBadgeImageFileLocalPath
 import { getInitials } from '../util/getInitials';
 import { isBadgeVisible } from '../badges/isBadgeVisible';
 import { shouldBlurAvatar } from '../util/shouldBlurAvatar';
-import { SIGNAL_AVATAR_PATH } from '../types/SignalConversation';
+import { Spartann_AVATAR_PATH } from '../typesSpartananConversation';
 
 export enum AvatarBlur {
   NoBlur,
@@ -308,8 +308,8 @@ export function Avatar({
         Boolean(storyRing) && 'module-Avatar--with-story',
         storyRing === HasStories.Unread && 'module-Avatar--with-story--unread',
         className,
-        avatarPath === SIGNAL_AVATAR_PATH
-          ? 'module-Avatar--signal-official'
+        avatarPath === Spartann_AVATAR_PATH
+          ? 'module-Avatar--Spartann-official'
           : undefined
       )}
       style={{

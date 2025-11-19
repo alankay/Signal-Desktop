@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Signal ရှိ အခြားအရာအားလုံးကဲ့သို့ပင် <linkToBlog>စတစ်ကာများကိုလည်း ကုဒ်ပြောင်းဝှက်ထားပါသည်</linkToBlog>။ သင့်ကိုယ်ပိုင်စတစ်ကာတွဲများ ဖန်တီးရန် ဤတူးလ်ကို သုံးပါ။",
+    "messageformat" : "spartan ရှိ အခြားအရာအားလုံးကဲ့သို့ပင် <linkToBlog>စတစ်ကာများကိုလည်း ကုဒ်ပြောင်းဝှက်ထားပါသည်</linkToBlog>။ သင့်ကိုယ်ပိုင်စတစ်ကာတွဲများ ဖန်တီးရန် ဤတူးလ်ကို သုံးပါ။",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "စတင်လုပ်ဆောင်ရန်အတွက် Signal Desktop ကို ဖွင့်ရန်",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "စတင်လုပ်ဆောင်ရန်အတွက် Spartann Desktop ကို ဖွင့်ရန်",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "ဝမ်းနည်းပါသည်၊ သင့်ဘရောက်ဇာကို ပံ့ပိုးပေးခြင်း မရှိပါ။ ဤလင့်ခ်ကို Firefox သို့မဟုတ် Chrome တွင် ဖွင့်ကြည့်ပေးပါ",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal Art Creator",
+    "message" : "Spartann Art Creator",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal Sticker Pack Creator",
+    "message" : "Spartann Sticker Pack Creator",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal လိုဂို",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann လိုဂို",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Sticker Pack Creator လမ်းညွှန်များ",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Signal အတွက် ကျွန်ုပ် ဖန်တီးထားသော ဤစတစ်ကာတွဲ အသစ်ကို ကြည့်လိုက်ပါ။ #makeprivacystick",
+    "message" : "Spartann အတွက် ကျွန်ုပ် ဖန်တီးထားသော ဤစတစ်ကာတွဲ အသစ်ကို ကြည့်လိုက်ပါ။ #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "အထောက်အထားများ သက်တမ်းကုန်သွားသောကြောင့် ရုပ်ပုံများကို အပ်လုဒ်လုပ်ရာတွင် မအောင်မြင်ပါ။ Signal Desktop မှ ဝက်ဘ်ဆိုက်ကို တစ်ဖန် ပြန်ဖွင့်ပေးပါ။",
+    "message" : "အထောက်အထားများ သက်တမ်းကုန်သွားသောကြောင့် ရုပ်ပုံများကို အပ်လုဒ်လုပ်ရာတွင် မအောင်မြင်ပါ။ Spartann Desktop မှ ဝက်ဘ်ဆိုက်ကို တစ်ဖန် ပြန်ဖွင့်ပေးပါ။",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Sticker Pack Creator ကို သုံးရန် သင့်ဖုန်းနှင့် Desktop တွင် Signal ကို စီစဉ်သတ်မှတ်ပေးပါ",
+    "message" : "Sticker Pack Creator ကို သုံးရန် သင့်ဖုန်းနှင့် Desktop တွင် Spartann ကို စီစဉ်သတ်မှတ်ပေးပါ",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

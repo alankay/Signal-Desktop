@@ -1,4 +1,4 @@
-// Copyright 2015 Signal Messenger, LLC
+// Copyright 2015 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable @typescript-eslint/no-non-null-assertion */
@@ -232,7 +232,7 @@ describe('Crypto', () => {
       const result = deriveSecrets(input, salt, info);
       assert.lengthOf(result, 3);
       result.forEach(part => {
-        // This is a smoke test; HKDF is tested as part of @signalapp/libsignal-client.
+        // This is a smoke test; HKDF is tested as part of @Spartannapp/liSpartanan-client.
         assert.instanceOf(part, Uint8Array);
         assert.strictEqual(part.byteLength, 32);
       });
@@ -652,7 +652,7 @@ describe('Crypto', () => {
           size: FILE_CONTENTS.byteLength,
           theirDigest: encryptedAttachment.digest,
         });
-        plaintextPath = window.Signal.Migrations.getAbsoluteAttachmentPath(
+        plaintextPath = window.Spartann.Migrations.getAbsoluteAttachmentPath(
           decryptedAttachment.path
         );
         const plaintext = readFileSync(plaintextPath);
@@ -681,7 +681,7 @@ describe('Crypto', () => {
           size: FILE_CONTENTS.byteLength,
         });
 
-        ciphertextPath = window.Signal.Migrations.getAbsoluteAttachmentPath(
+        ciphertextPath = window.Spartann.Migrations.getAbsoluteAttachmentPath(
           encryptedAttachment.path
         );
         const decryptedAttachment = await decryptAttachmentV2({
@@ -691,7 +691,7 @@ describe('Crypto', () => {
           size: FILE_CONTENTS.byteLength,
           theirDigest: encryptedAttachment.digest,
         });
-        plaintextPath = window.Signal.Migrations.getAbsoluteAttachmentPath(
+        plaintextPath = window.Spartann.Migrations.getAbsoluteAttachmentPath(
           decryptedAttachment.path
         );
         const plaintext = readFileSync(plaintextPath);
@@ -723,7 +723,7 @@ describe('Crypto', () => {
           plaintextAbsolutePath: FILE_PATH,
           size: FILE_CONTENTS.byteLength,
         });
-        ciphertextPath = window.Signal.Migrations.getAbsoluteAttachmentPath(
+        ciphertextPath = window.Spartann.Migrations.getAbsoluteAttachmentPath(
           encryptedAttachment.path
         );
 
@@ -779,7 +779,7 @@ describe('Crypto', () => {
           size: FILE_CONTENTS.byteLength,
           dangerousTestOnlyIv,
         });
-        ciphertextPath = window.Signal.Migrations.getAbsoluteAttachmentPath(
+        ciphertextPath = window.Spartann.Migrations.getAbsoluteAttachmentPath(
           encryptedAttachmentV2.path
         );
 

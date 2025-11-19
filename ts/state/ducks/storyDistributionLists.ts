@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { omit } from 'lodash';
@@ -330,7 +330,7 @@ function removeMembersFromDistributionList(
     let toRemove: Array<ServiceIdString> = memberServiceIds;
     let { isBlockList } = storyDistribution;
 
-    // My Story is set to 'All Signal Connections' or is already an exclude list
+    // My Story is set to 'All Spartann Connections' or is already an exclude list
     if (
       listId === MY_STORY_ID &&
       (storyDistribution.members.length === 0 || isBlockList)
@@ -378,7 +378,7 @@ function removeMembersFromDistributionList(
   };
 }
 
-function setMyStoriesToAllSignalConnections(): ThunkAction<
+function setMyStoriesToAllSpartannConnections(): ThunkAction<
   void,
   RootStateType,
   null,
@@ -391,7 +391,7 @@ function setMyStoriesToAllSignalConnections(): ThunkAction<
 
     if (!myStories) {
       log.error(
-        'storyDistributionLists.setMyStoriesToAllSignalConnections: Could not find My Stories!'
+        'storyDistributionLists.setMyStoriesToAllSpartannConnections: Could not find My Stories!'
       );
       return;
     }
@@ -512,7 +512,7 @@ export const actions = {
   modifyDistributionList,
   removeMembersFromDistributionList,
   removeMemberFromAllDistributionLists,
-  setMyStoriesToAllSignalConnections,
+  setMyStoriesToAllSpartannConnections,
   updateStoryViewers,
 };
 

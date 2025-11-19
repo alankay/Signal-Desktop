@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isEqual } from 'lodash';
@@ -24,7 +24,7 @@ import type { StoryDistributionIdString } from '../../types/StoryDistributionId'
 import * as Errors from '../../types/errors';
 import type { StoryMessageRecipientsType } from '../../types/Stories';
 import dataInterface from '../../sql/Client';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import { getMessagesById } from '../../messages/getMessagesById';
 import {
   getSendOptions,
@@ -151,7 +151,7 @@ export async function sendStory(
         };
       } else {
         const hydratedPreview = (
-          await window.Signal.Migrations.loadPreviewData([
+          await window.Spartann.Migrations.loadPreviewData([
             localAttachment.preview,
           ])
         )[0];
@@ -168,7 +168,7 @@ export async function sendStory(
       }
     } else {
       const hydratedAttachment =
-        await window.Signal.Migrations.loadAttachmentData(attachment);
+        await window.Spartann.Migrations.loadAttachmentData(attachment);
 
       fileAttachment = await uploadAttachment(hydratedAttachment);
     }
@@ -436,7 +436,7 @@ export async function sendStory(
         //   conversationJobQueue.
         errors.forEach(error => {
           if (error instanceof SendMessageChallengeError) {
-            void window.Signal.challengeHandler?.register(
+            void window.Spartann.challengeHandler?.register(
               {
                 conversationId: conversation.id,
                 createdAt: Date.now(),
@@ -541,7 +541,7 @@ export async function sendStory(
       }
 
       message.set('sendStateByConversationId', newSendStateByConversationId);
-      return window.Signal.Data.saveMessage(message.attributes, {
+      return window.Spartann.Data.saveMessage(message.attributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
     })
@@ -688,7 +688,7 @@ async function markMessageFailed(
 ): Promise<void> {
   message.markFailed();
   void message.saveErrors(errors, { skipSave: true });
-  await window.Signal.Data.saveMessage(message.attributes, {
+  await window.Spartann.Data.saveMessage(message.attributes, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
   });
 }

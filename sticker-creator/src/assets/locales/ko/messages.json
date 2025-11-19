@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Signal의 다른 모든 것들과 마찬가지로 <linkToBlog>스티커도 암호화됩니다</linkToBlog>. 이 도구를 사용하여 나만의 맞춤 스티커 팩을 만들어보세요.",
+    "messageformat" : "spartan의 다른 모든 것들과 마찬가지로 <linkToBlog>스티커도 암호화됩니다</linkToBlog>. 이 도구를 사용하여 나만의 맞춤 스티커 팩을 만들어보세요.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Signal 데스크톱 열어서 시작",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Spartann 데스크톱 열어서 시작",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "죄송하지만 지원되지 않는 브라우저입니다. Firefox나 Chrome에서 이 링크를 열어주세요.",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal 아트 생성기",
+    "message" : "Spartann 아트 생성기",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal 스티커 팩 생성기",
+    "message" : "Spartann 스티커 팩 생성기",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal 로고",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann 로고",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "스티커 팩 생성기 안내",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "내가 만든 새 Signal 스티커 팩을 구경하세요. #makeprivacystick",
+    "message" : "내가 만든 새 Spartann 스티커 팩을 구경하세요. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "만료된 자격 증명으로 인해 이미지를 업로드하지 못했습니다. Signal 데스크톱에서 웹사이트를 다시 열어주세요.",
+    "message" : "만료된 자격 증명으로 인해 이미지를 업로드하지 못했습니다. Spartann 데스크톱에서 웹사이트를 다시 열어주세요.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "스티커 팩 생성기를 사용하려면 휴대전화와 데스크톱에서 Signal을 설정하세요.",
+    "message" : "스티커 팩 생성기를 사용하려면 휴대전화와 데스크톱에서 Spartann을 설정하세요.",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

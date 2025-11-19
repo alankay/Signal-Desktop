@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as log from '../logging/log';
@@ -11,19 +11,19 @@ export async function deleteAllData(): Promise<void> {
 
     log.info('deleteAllData: deleted all logs');
 
-    await window.Signal.Data.removeAll();
+    await window.Spartann.Data.removeAll();
 
     log.info('deleteAllData: emptied database');
 
-    await window.Signal.Data.close();
+    await window.Spartann.Data.close();
 
     log.info('deleteAllData: closed database');
 
-    await window.Signal.Data.removeDB();
+    await window.Spartann.Data.removeDB();
 
     log.info('deleteAllData: removed database');
 
-    await window.Signal.Data.removeOtherData();
+    await window.Spartann.Data.removeOtherData();
 
     log.info('deleteAllData: removed all other data');
   } catch (error) {
@@ -32,5 +32,5 @@ export async function deleteAllData(): Promise<void> {
       Errors.toLogFormat(error)
     );
   }
-  window.SignalContext.restartApp();
+  window.SpartannContext.restartApp();
 }

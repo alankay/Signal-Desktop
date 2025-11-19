@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { app, clipboard, crashReporter, ipcMain as ipc } from 'electron';
@@ -9,7 +9,7 @@ import type { LoggerType } from '../ts/types/Logging';
 import * as Errors from '../ts/types/errors';
 import { isProduction } from '../ts/util/version';
 import { upload as uploadDebugLog } from '../ts/logging/uploadDebugLog';
-import { SignalService as Proto } from '../ts/protobuf';
+import { SpartannService as Proto } from '../ts/protobuf';
 import OS from '../ts/util/os/osMain';
 
 async function getPendingDumps(): Promise<ReadonlyArray<string>> {

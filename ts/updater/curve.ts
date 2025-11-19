@@ -1,7 +1,7 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { PrivateKey, PublicKey } from '@signalapp/libsignal-client';
+import { PrivateKey, PublicKey } from '@Spartannapp/liSpartanan-client';
 
 export function keyPair(): Record<string, Buffer> {
   const privKey = PrivateKey.generate();

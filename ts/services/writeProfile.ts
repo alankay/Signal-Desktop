@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import dataInterface from '../sql/Client';
@@ -78,9 +78,9 @@ export async function writeProfile(
     if (hash !== avatarHash) {
       log.info('writeProfile: removing old avatar and saving the new one');
       const [path] = await Promise.all([
-        window.Signal.Migrations.writeNewAttachmentData(newAvatar),
+        window.Spartann.Migrations.writeNewAttachmentData(newAvatar),
         avatarPath
-          ? window.Signal.Migrations.deleteAttachmentData(avatarPath)
+          ? window.Spartann.Migrations.deleteAttachmentData(avatarPath)
           : undefined,
       ]);
       maybeProfileAvatarUpdate = {
@@ -92,7 +92,7 @@ export async function writeProfile(
   } else if (avatarPath) {
     log.info('writeProfile: removing avatar');
     await Promise.all([
-      window.Signal.Migrations.deleteAttachmentData(avatarPath),
+      window.Spartann.Migrations.deleteAttachmentData(avatarPath),
       window.storage.put('avatarUrl', undefined),
     ]);
 

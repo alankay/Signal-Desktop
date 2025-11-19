@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -121,10 +121,10 @@ export function setupI18n(
   localizer.getLocale = () => locale;
   localizer.getLocaleMessages = () => messages;
   localizer.getLocaleDirection = () => {
-    return window.SignalContext.getResolvedMessagesLocaleDirection();
+    return window.SpartannContext.getResolvedMessagesLocaleDirection();
   };
   localizer.getHourCyclePreference = () => {
-    return window.SignalContext.getHourCyclePreference();
+    return window.SpartannContext.getHourCyclePreference();
   };
 
   return localizer;

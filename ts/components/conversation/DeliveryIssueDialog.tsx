@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -32,7 +32,7 @@ export function DeliveryIssueDialog(props: PropsType): React.ReactElement {
       <Button
         onClick={() =>
           openLinkInWebBrowser(
-            'https://support.signal.org/hc/articles/4404859745690'
+            'https://support.Spartann.org/hc/articles/4404859745690'
           )
         }
         size={ButtonSize.Medium}

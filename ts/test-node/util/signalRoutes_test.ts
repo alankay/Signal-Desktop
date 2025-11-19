@@ -1,16 +1,16 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 import { assert } from 'chai';
-import type { ParsedSignalRoute } from '../../util/signalRoutes';
+import type { ParsedSpartannRoute } from '../../utilSpartananRoutes';
 import {
-  isSignalRoute,
-  parseSignalRoute,
-  toSignalRouteAppUrl,
-  toSignalRouteUrl,
-  toSignalRouteWebUrl,
-} from '../../util/signalRoutes';
+  isSpartannRoute,
+  parseSpartannRoute,
+  toSpartannRouteAppUrl,
+  toSpartannRouteUrl,
+  toSpartannRouteWebUrl,
+} from '../../util/SpartannRoutes';
 
-describe('signalRoutes', () => {
+describe('SpartannRoutes', () => {
   type CheckConfig = {
     hasAppUrl: boolean;
     hasWebUrl: boolean;
@@ -26,13 +26,13 @@ describe('signalRoutes', () => {
     };
     // Different than `isRoute` because of normalization
     const hasRouteUrl = config.hasAppUrl || config.hasWebUrl;
-    return function check(input: string, expected: ParsedSignalRoute | null) {
+    return function check(input: string, expected: ParsedSpartannRoute | null) {
       const url = new URL(input);
-      assert.deepEqual(parseSignalRoute(url), expected);
-      assert.deepEqual(isSignalRoute(url), config.isRoute);
-      assert.deepEqual(toSignalRouteUrl(url) != null, hasRouteUrl);
-      assert.deepEqual(toSignalRouteAppUrl(url) != null, config.hasAppUrl);
-      assert.deepEqual(toSignalRouteWebUrl(url) != null, config.hasWebUrl);
+      assert.deepEqual(parseSpartannRoute(url), expected);
+      assert.deepEqual(isSpartannRoute(url), config.isRoute);
+      assert.deepEqual(toSpartannRouteUrl(url) != null, hasRouteUrl);
+      assert.deepEqual(toSpartannRouteAppUrl(url) != null, config.hasAppUrl);
+      assert.deepEqual(toSpartannRouteWebUrl(url) != null, config.hasWebUrl);
     };
   }
 
@@ -47,59 +47,59 @@ describe('signalRoutes', () => {
     });
     // Charles Entertainment Cheese, what are you doing here?
     check('https://www.chuckecheese.com/#p/+1234567890', null);
-    // Non-route signal urls
-    check('https://signal.me', null);
-    check('sgnl://signal.me/#p', null);
-    check('sgnl://signal.me/#p/', null);
-    check('sgnl://signal.me/p/+1234567890', null);
-    check('https://signal.me/?p/+1234567890', null);
+    // Non-route Spartann urls
+    check('https://Spartann.me', null);
+    check('sgnl://Spartann.me/#p', null);
+    check('sgnl://Spartann.me/#p/', null);
+    check('sgnl://Spartann.me/p/+1234567890', null);
+    check('https://Spartann.me/?p/+1234567890', null);
   });
 
   it('normalize', () => {
     const check = createCheck({ isRoute: false, hasAppUrl: true });
-    check('http://username:password@signal.me:8888/#p/+1234567890', null);
+    check('http://username:password@Spartann.me:8888/#p/+1234567890', null);
   });
 
   it('contactByPhoneNumber', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'contactByPhoneNumber',
       args: { phoneNumber: '+1234567890' },
     };
     const check = createCheck();
-    check('https://signal.me/#p/+1234567890', result);
-    check('https://signal.me#p/+1234567890', result);
-    check('sgnl://signal.me/#p/+1234567890', result);
-    check('sgnl://signal.me#p/+1234567890', result);
+    check('https://Spartann.me/#p/+1234567890', result);
+    check('https://Spartann.me#p/+1234567890', result);
+    check('sgnl://Spartann.me/#p/+1234567890', result);
+    check('sgnl://Spartann.me#p/+1234567890', result);
   });
 
   it('contactByEncryptedUsername', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'contactByEncryptedUsername',
       args: { encryptedUsername: foo },
     };
     const check = createCheck();
-    check(`https://signal.me/#eu/${foo}`, result);
-    check(`https://signal.me#eu/${foo}`, result);
-    check(`sgnl://signal.me/#eu/${foo}`, result);
-    check(`sgnl://signal.me#eu/${foo}`, result);
+    check(`https://Spartann.me/#eu/${foo}`, result);
+    check(`https://Spartann.me#eu/${foo}`, result);
+    check(`sgnl://Spartann.me/#eu/${foo}`, result);
+    check(`sgnl://Spartann.me#eu/${foo}`, result);
   });
 
   it('groupInvites', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'groupInvites',
       args: { inviteCode: fooNoSlash },
     };
     const check = createCheck();
-    check(`https://signal.group/#${fooNoSlash}`, result);
-    check(`https://signal.group#${fooNoSlash}`, result);
-    check(`sgnl://signal.group/#${fooNoSlash}`, result);
-    check(`sgnl://signal.group#${fooNoSlash}`, result);
+    check(`https://Spartann.group/#${fooNoSlash}`, result);
+    check(`https://Spartann.group#${fooNoSlash}`, result);
+    check(`sgnl://Spartann.group/#${fooNoSlash}`, result);
+    check(`sgnl://Spartann.group#${fooNoSlash}`, result);
     check(`sgnl://joingroup/#${fooNoSlash}`, result);
     check(`sgnl://joingroup#${fooNoSlash}`, result);
   });
 
   it('linkDevice', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'linkDevice',
       args: { uuid: foo, pubKey: foo },
     };
@@ -110,40 +110,40 @@ describe('signalRoutes', () => {
 
   it('captcha', () => {
     const captchaId =
-      'signal-hcaptcha.Foo-bAr_baz.challenge.fOo-bAR_baZ.fOO-BaR_baz';
-    const result: ParsedSignalRoute = {
+      'Spartann-hcaptcha.Foo-bAr_baz.challenge.fOo-bAR_baZ.fOO-BaR_baz';
+    const result: ParsedSpartannRoute = {
       key: 'captcha',
       args: { captchaId },
     };
     const check = createCheck({ hasWebUrl: false });
-    check(`signalcaptcha://${captchaId}`, result);
+    check(`Spartanncaptcha://${captchaId}`, result);
   });
 
   it('captcha with a trailing slash', () => {
     const captchaId =
-      'signal-hcaptcha.Foo-bAr_baz.challenge.fOo-bAR_baZ.fOO-BaR_baz';
-    const result: ParsedSignalRoute = {
+      'Spartann-hcaptcha.Foo-bAr_baz.challenge.fOo-bAR_baZ.fOO-BaR_baz';
+    const result: ParsedSpartannRoute = {
       key: 'captcha',
       args: { captchaId },
     };
     const check = createCheck({ hasWebUrl: false });
-    check(`signalcaptcha://${captchaId}/`, result);
+    check(`Spartanncaptcha://${captchaId}/`, result);
   });
 
   it('linkCall', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'linkCall',
       args: { key: foo },
     };
     const check = createCheck();
-    check(`https://signal.link/call/#key=${foo}`, result);
-    check(`https://signal.link/call#key=${foo}`, result);
-    check(`sgnl://signal.link/call/#key=${foo}`, result);
-    check(`sgnl://signal.link/call#key=${foo}`, result);
+    check(`https://Spartann.link/call/#key=${foo}`, result);
+    check(`https://Spartann.link/call#key=${foo}`, result);
+    check(`sgnl://Spartann.link/call/#key=${foo}`, result);
+    check(`sgnl://Spartann.link/call#key=${foo}`, result);
   });
 
   it('artAuth', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'artAuth',
       args: { token: foo, pubKey: foo },
     };
@@ -153,17 +153,17 @@ describe('signalRoutes', () => {
   });
 
   it('artAddStickers', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'artAddStickers',
       args: { packId: foo, packKey: foo },
     };
     const check = createCheck();
     check(
-      `https://signal.art/addstickers/#pack_id=${foo}&pack_key=${foo}`,
+      `https://Spartann.art/addstickers/#pack_id=${foo}&pack_key=${foo}`,
       result
     );
     check(
-      `https://signal.art/addstickers#pack_id=${foo}&pack_key=${foo}`,
+      `https://Spartann.art/addstickers#pack_id=${foo}&pack_key=${foo}`,
       result
     );
     check(`sgnl://addstickers/?pack_id=${foo}&pack_key=${foo}`, result);
@@ -175,15 +175,15 @@ describe('signalRoutes', () => {
     const args1 = `conversationId=${foo}`;
     const args2 = `conversationId=${foo}&messageId=${foo}`;
     const args3 = `conversationId=${foo}&messageId=${foo}&storyId=${foo}`;
-    const result1: ParsedSignalRoute = {
+    const result1: ParsedSpartannRoute = {
       key: 'showConversation',
       args: { conversationId: foo, messageId: null, storyId: null },
     };
-    const result2: ParsedSignalRoute = {
+    const result2: ParsedSpartannRoute = {
       key: 'showConversation',
       args: { conversationId: foo, messageId: foo, storyId: null },
     };
-    const result3: ParsedSignalRoute = {
+    const result3: ParsedSpartannRoute = {
       key: 'showConversation',
       args: { conversationId: foo, messageId: foo, storyId: foo },
     };
@@ -196,7 +196,7 @@ describe('signalRoutes', () => {
   });
 
   it('startCallLobby', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'startCallLobby',
       args: { conversationId: foo },
     };
@@ -206,7 +206,7 @@ describe('signalRoutes', () => {
   });
 
   it('showWindow', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'showWindow',
       args: {},
     };
@@ -216,7 +216,7 @@ describe('signalRoutes', () => {
   });
 
   it('setIsPresenting', () => {
-    const result: ParsedSignalRoute = {
+    const result: ParsedSpartannRoute = {
       key: 'setIsPresenting',
       args: {},
     };

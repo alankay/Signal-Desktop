@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -21,7 +21,7 @@ import { ButtonVariant } from './Button';
 import { ConfirmationDialog } from './ConfirmationDialog';
 import { FormattingWarningModal } from './FormattingWarningModal';
 import { SendEditWarningModal } from './SendEditWarningModal';
-import { SignalConnectionsModal } from './SignalConnectionsModal';
+import { SpartannConnectionsModal } from '.SpartananConnectionsModal';
 import { WhatsNewModal } from './WhatsNewModal';
 
 // NOTE: All types should be required for this component so that the smart
@@ -69,9 +69,9 @@ export type PropsType = {
   // ShortcutGuideModal
   isShortcutGuideModalVisible: boolean;
   renderShortcutGuideModal: () => JSX.Element;
-  // SignalConnectionsModal
-  isSignalConnectionsVisible: boolean;
-  toggleSignalConnectionsModal: () => unknown;
+  // SpartannConnectionsModal
+  isSpartannConnectionsVisible: boolean;
+  toggleSpartannConnectionsModal: () => unknown;
   // StickerPackPreviewModal
   stickerPackPreviewId: string | undefined;
   renderStickerPreviewModal: () => JSX.Element | null;
@@ -132,9 +132,9 @@ export function GlobalModalContainer({
   // ShortcutGuideModal
   isShortcutGuideModalVisible,
   renderShortcutGuideModal,
-  // SignalConnectionsModal
-  isSignalConnectionsVisible,
-  toggleSignalConnectionsModal,
+  // SpartannConnectionsModal
+  isSpartannConnectionsVisible,
+  toggleSpartannConnectionsModal,
   // StickerPackPreviewModal
   stickerPackPreviewId,
   renderStickerPreviewModal,
@@ -236,11 +236,11 @@ export function GlobalModalContainer({
     return renderShortcutGuideModal();
   }
 
-  if (isSignalConnectionsVisible) {
+  if (isSpartannConnectionsVisible) {
     return (
-      <SignalConnectionsModal
+      <SpartannConnectionsModal
         i18n={i18n}
-        onClose={toggleSignalConnectionsModal}
+        onClose={toggleSpartannConnectionsModal}
       />
     );
   }

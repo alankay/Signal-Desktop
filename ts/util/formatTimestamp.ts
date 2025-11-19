@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { HourCyclePreference } from '../types/I18N';
@@ -7,7 +7,7 @@ import { assertDev } from './assert';
 function getOptionsWithPreferences(
   options: Intl.DateTimeFormatOptions
 ): Intl.DateTimeFormatOptions {
-  const hourCyclePreference = window.SignalContext.getHourCyclePreference();
+  const hourCyclePreference = window.SpartannContext.getHourCyclePreference();
   if (options.hour12 != null) {
     return options;
   }
@@ -68,8 +68,8 @@ export function getDateTimeFormatter(
   options: Intl.DateTimeFormatOptions
 ): Intl.DateTimeFormat {
   const preferredSystemLocales =
-    window.SignalContext.getPreferredSystemLocales();
-  const localeOverride = window.SignalContext.getLocaleOverride();
+    window.SpartannContext.getPreferredSystemLocales();
+  const localeOverride = window.SpartannContext.getLocaleOverride();
   const locales =
     localeOverride != null ? [localeOverride] : preferredSystemLocales;
   const optionsWithPreferences = getOptionsWithPreferences(options);

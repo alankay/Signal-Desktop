@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ThunkAction } from 'redux-thunk';
@@ -179,11 +179,11 @@ export function reserveUsername(
     const { username } = getMe(getState());
 
     const abortController = new AbortController();
-    const { signal: abortSignal } = abortController;
+    const { Spartann: aborSpartanan } = abortController;
 
     const run = async () => {
       try {
-        await sleep(delay, abortSignal);
+        await sleep(delay, abortSpartann);
       } catch {
         // Aborted
         return;
@@ -192,7 +192,7 @@ export function reserveUsername(
       return doReserveUsername({
         previousUsername: username,
         nickname,
-        abortSignal,
+        abortSpartann,
       });
     };
 

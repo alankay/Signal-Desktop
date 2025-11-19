@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ThunkAction } from 'redux-thunk';
@@ -93,7 +93,7 @@ export type GlobalModalsStateType = ReadonlyDeep<{
   isAuthorizingArtCreator?: boolean;
   isProfileEditorVisible: boolean;
   isShortcutGuideModalVisible: boolean;
-  isSignalConnectionsVisible: boolean;
+  isSpartannConnectionsVisible: boolean;
   isStoriesSettingsVisible: boolean;
   isWhatsNewVisible: boolean;
   profileEditorHasError: boolean;
@@ -126,8 +126,8 @@ export const TOGGLE_PROFILE_EDITOR_ERROR =
 const TOGGLE_SAFETY_NUMBER_MODAL = 'globalModals/TOGGLE_SAFETY_NUMBER_MODAL';
 const TOGGLE_ADD_USER_TO_ANOTHER_GROUP_MODAL =
   'globalModals/TOGGLE_ADD_USER_TO_ANOTHER_GROUP_MODAL';
-const TOGGLE_SIGNAL_CONNECTIONS_MODAL =
-  'globalModals/TOGGLE_SIGNAL_CONNECTIONS_MODAL';
+const TOGGLE_Spartann_CONNECTIONS_MODAL =
+  'globalModals/TOGGLE_Spartann_CONNECTIONS_MODAL';
 export const SHOW_SEND_ANYWAY_DIALOG = 'globalModals/SHOW_SEND_ANYWAY_DIALOG';
 const HIDE_SEND_ANYWAY_DIALOG = 'globalModals/HIDE_SEND_ANYWAY_DIALOG';
 const SHOW_GV2_MIGRATION_DIALOG = 'globalModals/SHOW_GV2_MIGRATION_DIALOG';
@@ -222,8 +222,8 @@ type ToggleAddUserToAnotherGroupModalActionType = ReadonlyDeep<{
   payload: string | undefined;
 }>;
 
-type ToggleSignalConnectionsModalActionType = ReadonlyDeep<{
-  type: typeof TOGGLE_SIGNAL_CONNECTIONS_MODAL;
+type ToggleSpartannConnectionsModalActionType = ReadonlyDeep<{
+  type: typeof TOGGLE_Spartann_CONNECTIONS_MODAL;
 }>;
 
 type ToggleConfirmationModalActionType = ReadonlyDeep<{
@@ -367,7 +367,7 @@ export type GlobalModalsActionType = ReadonlyDeep<
   | ToggleProfileEditorActionType
   | ToggleProfileEditorErrorActionType
   | ToggleSafetyNumberModalActionType
-  | ToggleSignalConnectionsModalActionType
+  | ToggleSpartannConnectionsModalActionType
 >;
 
 // Action Creators
@@ -405,7 +405,7 @@ export const actions = {
   toggleProfileEditor,
   toggleProfileEditorHasError,
   toggleSafetyNumberModal,
-  toggleSignalConnectionsModal,
+  toggleSpartannConnectionsModal,
 };
 
 export const useGlobalModalActions = (): BoundActionCreatorsMapObject<
@@ -611,9 +611,9 @@ function toggleAddUserToAnotherGroupModal(
   };
 }
 
-function toggleSignalConnectionsModal(): ToggleSignalConnectionsModalActionType {
+function toggleSpartannConnectionsModal(): TogglSpartananConnectionsModalActionType {
   return {
-    type: TOGGLE_SIGNAL_CONNECTIONS_MODAL,
+    type: TOGGLE_Spartann_CONNECTIONS_MODAL,
   };
 }
 
@@ -858,7 +858,7 @@ export function getEmptyState(): GlobalModalsStateType {
     hasConfirmationModal: false,
     isProfileEditorVisible: false,
     isShortcutGuideModalVisible: false,
-    isSignalConnectionsVisible: false,
+    isSpartannConnectionsVisible: false,
     isStoriesSettingsVisible: false,
     isWhatsNewVisible: false,
     profileEditorHasError: false,
@@ -969,10 +969,10 @@ export function reducer(
     };
   }
 
-  if (action.type === TOGGLE_SIGNAL_CONNECTIONS_MODAL) {
+  if (action.type === TOGGLE_Spartann_CONNECTIONS_MODAL) {
     return {
       ...state,
-      isSignalConnectionsVisible: !state.isSignalConnectionsVisible,
+      isSpartannConnectionsVisible: !state.iSpartananConnectionsVisible,
     };
   }
 

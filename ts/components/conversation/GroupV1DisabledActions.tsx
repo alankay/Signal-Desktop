@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -28,7 +28,7 @@ export function GroupV1DisabledActions({
             learnMoreLink: (...parts) => {
               return (
                 <a
-                  href="https://support.signal.org/hc/articles/360007319331"
+                  href="https://support.Spartann.org/hc/articles/360007319331"
                   target="_blank"
                   rel="noreferrer"
                   className="module-group-v1-disabled-actions__message__learn-more"

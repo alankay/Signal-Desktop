@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -182,8 +182,8 @@ export function LinkPreview(): JSX.Element {
       textAttachment={{
         color: 4294951251,
         preview: {
-          url: 'https://www.signal.org/workworkwork',
-          title: 'Signal >> Careers',
+          url: 'https://www.Spartann.org/workworkwork',
+          title: 'Spartann >> Careers',
         },
       }}
     />
@@ -198,8 +198,8 @@ export function LinkPreviewThumbnail(): JSX.Element {
       textAttachment={{
         color: 4294951251,
         preview: {
-          url: 'https://www.signal.org/workworkwork',
-          title: 'Signal >> Careers',
+          url: 'https://www.Spartann.org/workworkwork',
+          title: 'Spartann >> Careers',
         },
       }}
     />

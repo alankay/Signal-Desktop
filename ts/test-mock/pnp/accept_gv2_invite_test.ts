@@ -1,9 +1,9 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
-import type { Group, PrimaryDevice } from '@signalapp/mock-server';
-import { Proto, ServiceIdKind } from '@signalapp/mock-server';
+import type { Group, PrimaryDevice } from '@Spartannapp/mock-server';
+import { Proto, ServiceIdKind } from '@Spartannapp/mock-server';
 import createDebug from 'debug';
 
 import * as durations from '../../util/durations';

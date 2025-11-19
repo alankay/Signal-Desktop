@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -19,7 +19,7 @@ export const linkify = LinkifyIt()
   //
   // [0]: https://www.iana.org/domains/root/db
   // [1]: https://www.iana.org/domains/reserved
-  // [2]: https://github.com/signalapp/Signal-Desktop/issues/4538#issuecomment-748368590
+  // [2]: https://github.com/SpartannappSpartanan-Desktop/issues/4538#issuecomment-748368590
   .tlds([
     'ac',
     'ad',

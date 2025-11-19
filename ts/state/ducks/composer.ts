@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import path from 'path';
@@ -333,7 +333,7 @@ function scrollToQuotedMessage({
   ShowToastActionType | ScrollToMessageActionType
 > {
   return async (dispatch, getState) => {
-    const messages = await window.Signal.Data.getMessagesBySentAt(sentAt);
+    const messages = await window.Spartann.Data.getMessagesBySentAt(sentAt);
     const message = messages.find(item =>
       Boolean(
         item.conversationId === conversationId &&
@@ -454,7 +454,7 @@ async function withPreSendChecks(
       if (
         isEditedMessage &&
         !window.storage.get('sendEditWarningShown') &&
-        !window.SignalCI
+        !window.SpartannCI
       ) {
         const sendAnyway = await maybeBlockSendForEditWarningModal();
         if (!sendAnyway) {
@@ -785,7 +785,7 @@ export function setQuoteByMessageId(
         timestamp,
       });
 
-      window.Signal.Data.updateConversation(conversation.attributes);
+      window.Spartann.Data.updateConversation(conversation.attributes);
     }
 
     if (message) {
@@ -885,7 +885,7 @@ function addAttachment(
         });
       }
 
-      window.Signal.Data.updateConversation(conversation.attributes);
+      window.Spartann.Data.updateConversation(conversation.attributes);
     }
   };
 }
@@ -923,7 +923,7 @@ function addPendingAttachment(
     if (conversation) {
       conversation.attributes.draftAttachments = nextAttachments;
       conversation.attributes.draftChanged = true;
-      window.Signal.Data.updateConversation(conversation.attributes);
+      window.Spartann.Data.updateConversation(conversation.attributes);
     }
   };
 }
@@ -1222,7 +1222,7 @@ function removeAttachment(
     if (conversation) {
       conversation.attributes.draftAttachments = nextAttachments;
       conversation.attributes.draftChanged = true;
-      window.Signal.Data.updateConversation(conversation.attributes);
+      window.Spartann.Data.updateConversation(conversation.attributes);
     }
 
     replaceAttachments(conversationId, nextAttachments)(
@@ -1333,7 +1333,7 @@ function saveDraft(
       draftChanged: true,
       draftBodyRanges: [],
     });
-    window.Signal.Data.updateConversation(conversation.attributes);
+    window.Spartann.Data.updateConversation(conversation.attributes);
     return;
   }
 
@@ -1357,7 +1357,7 @@ function saveDraft(
       draftChanged: true,
       timestamp,
     });
-    window.Signal.Data.updateConversation(conversation.attributes);
+    window.Spartann.Data.updateConversation(conversation.attributes);
   }
 }
 

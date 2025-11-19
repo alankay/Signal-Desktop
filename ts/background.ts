@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { webFrame } from 'electron';
@@ -129,7 +129,7 @@ import { SendStatus } from './messages/MessageSendState';
 import * as AttachmentDownloads from './messageModifiers/AttachmentDownloads';
 import * as Stickers from './types/Stickers';
 import * as Errors from './types/errors';
-import { SignalService as Proto } from './protobuf';
+import { SpartannService as Proto } from './protobuf';
 import {
   onRetryRequest,
   onDecryptionError,
@@ -177,7 +177,7 @@ import { setBatchingStrategy } from './util/messageBatcher';
 import { parseRemoteClientExpiration } from './util/parseRemoteClientExpiration';
 import { makeLookup } from './util/makeLookup';
 import { addGlobalKeyboardShortcuts } from './services/addGlobalKeyboardShortcuts';
-import { createEventHandler } from './quill/signal-clipboard/util';
+import { createEventHandler } from './quill/Spartann-clipboard/util';
 import { onCallLogEventSync } from './util/onCallLogEventSync';
 import {
   getCallsHistoryForRedux,
@@ -211,7 +211,7 @@ export async function cleanupSessionResets(): Promise<void> {
 }
 
 export async function startApp(): Promise<void> {
-  window.textsecure.storage.protocol = new window.SignalProtocolStore();
+  window.textsecure.storage.protocol = new window.SpartannProtocolStore();
 
   if (window.initialTheme === ThemeType.light) {
     document.body.classList.add('light-theme');
@@ -235,7 +235,7 @@ export async function startApp(): Promise<void> {
   let initialBadgesState: BadgesStateType = { byId: {} };
   async function loadInitialBadgesState(): Promise<void> {
     initialBadgesState = {
-      byId: makeLookup(await window.Signal.Data.getAllBadges(), 'id'),
+      byId: makeLookup(await window.Spartann.Data.getAllBadges(), 'id'),
     };
   }
 
@@ -261,8 +261,8 @@ export async function startApp(): Promise<void> {
       },
 
       requestChallenge(request) {
-        if (window.SignalCI) {
-          window.SignalCI.handleEvent('challenge', request);
+        if (window.SpartannCI) {
+          window.SpartannCI.handleEvent('challenge', request);
           return;
         }
         window.sendChallengeRequest(request);
@@ -299,7 +299,7 @@ export async function startApp(): Promise<void> {
       challengeHandler.onResponse(response);
     });
 
-    window.Signal.challengeHandler = challengeHandler;
+    window.Spartann.challengeHandler = challengeHandler;
 
     log.info('Initializing MessageReceiver');
     messageReceiver = new MessageReceiver({
@@ -451,7 +451,7 @@ export async function startApp(): Promise<void> {
     }
   });
 
-  window.SignalContext.activeWindowService.registerForChange(isActive => {
+  window.SpartannContext.activeWindowService.registerForChange(isActive => {
     if (!isActive) {
       window.reduxActions?.stories.setHasAllStoriesUnmuted(false);
     }
@@ -486,7 +486,7 @@ export async function startApp(): Promise<void> {
   profileKeyResponseQueue.pause();
 
   const lightSessionResetQueue = new PQueue({ concurrency: 1 });
-  window.Signal.Services.lightSessionResetQueue = lightSessionResetQueue;
+  window.Spartann.Services.lightSessionResetQueue = lightSessionResetQueue;
   lightSessionResetQueue.pause();
 
   const onDecryptionErrorQueue = new PQueue({ concurrency: 1 });
@@ -546,7 +546,7 @@ export async function startApp(): Promise<void> {
     false
   );
 
-  // Intercept clipboard copies to add our custom text/signal data
+  // Intercept clipboard copies to add our custom text/Spartann data
   document.addEventListener(
     'copy',
     createEventHandler({ deleteSelection: false })
@@ -562,8 +562,8 @@ export async function startApp(): Promise<void> {
   //   of preload.js processing
   window.setImmediate = window.nodeSetImmediate;
 
-  const { Message } = window.Signal.Types;
-  const { upgradeMessageSchema } = window.Signal.Migrations;
+  const { Message } = window.Spartann.Types;
+  const { upgradeMessageSchema } = window.Spartann.Migrations;
 
   log.info('background page reloaded');
   log.info('environment:', window.getEnvironment());
@@ -575,12 +575,12 @@ export async function startApp(): Promise<void> {
 
   document.documentElement.setAttribute(
     'lang',
-    window.SignalContext.getResolvedMessagesLocale().split(/[-_]/)[0]
+    window.SpartannContext.getResolvedMessagesLocale().split(/[-_]/)[0]
   );
 
   document.documentElement.setAttribute(
     'dir',
-    window.SignalContext.getResolvedMessagesLocaleDirection()
+    window.SpartannContext.getResolvedMessagesLocaleDirection()
   );
 
   KeyChangeListener.init(window.textsecure.storage.protocol);
@@ -632,7 +632,7 @@ export async function startApp(): Promise<void> {
     window.i18n
   );
 
-  const version = await window.Signal.Data.getItemById('version');
+  const version = await window.Spartann.Data.getItemById('version');
   if (!version) {
     const isIndexedDBPresent = await indexedDb.doesDatabaseExist();
     if (isIndexedDBPresent) {
@@ -667,8 +667,8 @@ export async function startApp(): Promise<void> {
 
         await Promise.all([
           indexedDb.removeDatabase(),
-          window.Signal.Data.removeAll(),
-          window.Signal.Data.removeIndexedDBFiles(),
+          window.Spartann.Data.removeAll(),
+          window.Spartann.Data.removeIndexedDBFiles(),
         ]);
         log.info('Done with SQL deletion and IndexedDB file deletion.');
       } catch (error) {
@@ -680,7 +680,7 @@ export async function startApp(): Promise<void> {
 
       // Set a flag to delete IndexedDB on next startup if it wasn't deleted just now.
       // We need to use direct data calls, since window.storage isn't ready yet.
-      await window.Signal.Data.createOrUpdateItem({
+      await window.Spartann.Data.createOrUpdateItem({
         id: 'indexeddb-delete-needed',
         value: true,
       });
@@ -730,7 +730,7 @@ export async function startApp(): Promise<void> {
         flushMessageCounter();
 
         // Hangup active calls
-        window.Signal.Services.calling.hangupAllCalls(
+        window.Spartann.Services.calling.hangupAllCalls(
           'background/shutdown: shutdown requested'
         );
 
@@ -815,7 +815,7 @@ export async function startApp(): Promise<void> {
         log.info('background/shutdown: closing the database');
 
         // Shut down the data interface cleanly
-        await window.Signal.Data.shutdown();
+        await window.Spartann.Data.shutdown();
       },
     });
 
@@ -952,12 +952,12 @@ export async function startApp(): Promise<void> {
           key: legacyChallengeKey,
         });
 
-        await window.Signal.Data.clearAllErrorStickerPackAttempts();
+        await window.Spartann.Data.clearAllErrorStickerPackAttempts();
       }
 
       if (window.isBeforeVersion(lastVersion, 'v5.51.0-beta.2')) {
         await window.storage.put('groupCredentials', []);
-        await window.Signal.Data.removeAllProfileKeyCredentials();
+        await window.Spartann.Data.removeAllProfileKeyCredentials();
       }
 
       if (window.isBeforeVersion(lastVersion, 'v6.38.0-beta.1')) {
@@ -967,7 +967,7 @@ export async function startApp(): Promise<void> {
       // This one should always be last - it could restart the app
       if (window.isBeforeVersion(lastVersion, 'v5.30.0-alpha')) {
         await deleteAllLogs();
-        window.SignalContext.restartApp();
+        window.SpartannContext.restartApp();
         return;
       }
     }
@@ -978,9 +978,9 @@ export async function startApp(): Promise<void> {
     );
 
     if (newVersion) {
-      await window.Signal.Data.cleanupOrphanedAttachments();
+      await window.Spartann.Data.cleanupOrphanedAttachments();
 
-      drop(window.Signal.Data.ensureFilePermissions());
+      drop(window.Spartann.Data.ensureFilePermissions());
     }
 
     setAppLoadingScreenMessage(window.i18n('icu:loading'), window.i18n);
@@ -1011,8 +1011,8 @@ export async function startApp(): Promise<void> {
             numMessagesPerBatch: NUM_MESSAGES_PER_BATCH,
             upgradeMessageSchema,
             getMessagesNeedingUpgrade:
-              window.Signal.Data.getMessagesNeedingUpgrade,
-            saveMessages: window.Signal.Data.saveMessages,
+              window.Spartann.Data.getMessagesNeedingUpgrade,
+            saveMessages: window.Spartann.Data.saveMessages,
           });
           log.info('idleDetector/idle: Upgraded messages:', batchWithIndex);
           isMigrationWithIndexComplete = batchWithIndex.done;
@@ -1038,12 +1038,12 @@ export async function startApp(): Promise<void> {
       }
     });
 
-    void window.Signal.RemoteConfig.initRemoteConfig(server);
+    void window.Spartann.RemoteConfig.initRemoteConfig(server);
 
     const retryPlaceholders = new RetryPlaceholders({
       retryReceiptLifespan: HOUR,
     });
-    window.Signal.Services.retryPlaceholders = retryPlaceholders;
+    window.Spartann.Services.retryPlaceholders = retryPlaceholders;
 
     setInterval(async () => {
       const now = Date.now();
@@ -1051,7 +1051,7 @@ export async function startApp(): Promise<void> {
 
       try {
         sentProtoMaxAge = parseIntOrThrow(
-          window.Signal.RemoteConfig.getValue('desktop.retryRespondMaxAge'),
+          window.Spartann.RemoteConfig.getValue('desktop.retryRespondMaxAge'),
           'retryRespondMaxAge'
         );
       } catch (error) {
@@ -1062,7 +1062,7 @@ export async function startApp(): Promise<void> {
       }
 
       try {
-        await window.Signal.Data.deleteSentProtosOlderThan(
+        await window.Spartann.Data.deleteSentProtosOlderThan(
           now - sentProtoMaxAge
         );
       } catch (error) {
@@ -1127,7 +1127,7 @@ export async function startApp(): Promise<void> {
       await window.ConversationController.load();
 
       await Promise.all([
-        window.ConversationController.getOrCreateSignalConversation(),
+        window.ConversationController.getOrCreateSpartannConversation(),
         Stickers.load(),
         loadRecentEmojis(),
         loadInitialBadgesState(),
@@ -1136,10 +1136,10 @@ export async function startApp(): Promise<void> {
         loadCallsHistory(),
         window.textsecure.storage.protocol.hydrateCaches(),
         (async () => {
-          mainWindowStats = await window.SignalContext.getMainWindowStats();
+          mainWindowStats = await window.SpartannContext.getMainWindowStats();
         })(),
         (async () => {
-          menuOptions = await window.SignalContext.getMenuOptions();
+          menuOptions = await window.SpartannContext.getMenuOptions();
         })(),
       ]);
       await window.ConversationController.checkForConflicts();
@@ -1151,13 +1151,13 @@ export async function startApp(): Promise<void> {
     } finally {
       setupAppState({ mainWindowStats, menuOptions });
       drop(start());
-      window.Signal.Services.initializeNetworkObserver(
+      window.Spartann.Services.initializeNetworkObserver(
         window.reduxActions.network
       );
-      window.Signal.Services.initializeUpdateListener(
+      window.Spartann.Services.initializeUpdateListener(
         window.reduxActions.updates
       );
-      window.Signal.Services.calling.initialize(
+      window.Spartann.Services.calling.initialize(
         {
           ...window.reduxActions.calling,
           areAnyCallsActiveOrRinging: () =>
@@ -1253,7 +1253,7 @@ export async function startApp(): Promise<void> {
       changedConvoBatcher.add(conversation);
     });
 
-    // Called by SignalProtocolStore#removeAllData()
+    // Called by SpartannProtocolStore#removeAllData()
     convoCollection.on('reset', removeAllConversations);
 
     window.Whisper.events.on('userChanged', (reconnect = false) => {
@@ -1382,7 +1382,7 @@ export async function startApp(): Promise<void> {
 
     log.info('Expiration start timestamp cleanup: starting...');
     const messagesUnexpectedlyMissingExpirationStartTimestamp =
-      await window.Signal.Data.getMessagesUnexpectedlyMissingExpirationStartTimestamp();
+      await window.Spartann.Data.getMessagesUnexpectedlyMissingExpirationStartTimestamp();
     log.info(
       `Expiration start timestamp cleanup: Found ${messagesUnexpectedlyMissingExpirationStartTimestamp.length} messages for cleanup`
     );
@@ -1416,7 +1416,7 @@ export async function startApp(): Promise<void> {
           };
         });
 
-      await window.Signal.Data.saveMessages(newMessageAttributes, {
+      await window.Spartann.Data.saveMessages(newMessageAttributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
     }
@@ -1432,15 +1432,15 @@ export async function startApp(): Promise<void> {
       );
 
       // Cancel throttled calls to refreshRemoteConfig since our auth changed.
-      window.Signal.RemoteConfig.maybeRefreshRemoteConfig.cancel();
-      drop(window.Signal.RemoteConfig.maybeRefreshRemoteConfig(server));
+      window.Spartann.RemoteConfig.maybeRefreshRemoteConfig.cancel();
+      drop(window.Spartann.RemoteConfig.maybeRefreshRemoteConfig(server));
 
       drop(connect(true));
     });
 
     cancelInitializationMessage();
     render(
-      window.Signal.State.Roots.createApp(window.reduxStore),
+      window.Spartann.State.Roots.createApp(window.reduxStore),
       document.getElementById('app-container')
     );
     const hideMenuBar = window.storage.get('hide-menu-bar', false);
@@ -1471,7 +1471,7 @@ export async function startApp(): Promise<void> {
       window.reduxActions.app.openInstaller();
     }
 
-    const { activeWindowService } = window.SignalContext;
+    const { activeWindowService } = window.SpartannContext;
 
     activeWindowService.registerForActive(() => notificationService.clear());
     window.addEventListener('unload', () => notificationService.fastClear());
@@ -1481,7 +1481,7 @@ export async function startApp(): Promise<void> {
       strictAssert(server !== undefined, 'WebAPI not ready');
 
       try {
-        await window.Signal.RemoteConfig.maybeRefreshRemoteConfig(server);
+        await window.Spartann.RemoteConfig.maybeRefreshRemoteConfig(server);
       } catch (error) {
         if (error instanceof HTTPError) {
           log.warn(
@@ -1494,7 +1494,7 @@ export async function startApp(): Promise<void> {
     });
 
     // Listen for changes to the `desktop.clientExpiration` remote flag
-    window.Signal.RemoteConfig.onChange(
+    window.Spartann.RemoteConfig.onChange(
       'desktop.clientExpiration',
       ({ value }) => {
         const remoteBuildExpirationTimestamp = parseRemoteClientExpiration(
@@ -1512,7 +1512,7 @@ export async function startApp(): Promise<void> {
     );
 
     // Listen for changes to the `desktop.messageRequests` remote configuration flag
-    const removeMessageRequestListener = window.Signal.RemoteConfig.onChange(
+    const removeMessageRequestListener = window.Spartann.RemoteConfig.onChange(
       'desktop.messageRequests',
       ({ enabled }) => {
         if (!enabled) {
@@ -1525,7 +1525,7 @@ export async function startApp(): Promise<void> {
             messageCountBeforeMessageRequests:
               conversation.get('messageCount') || 0,
           });
-          window.Signal.Data.updateConversation(conversation.attributes);
+          window.Spartann.Data.updateConversation(conversation.attributes);
         });
 
         removeMessageRequestListener();
@@ -1678,9 +1678,9 @@ export async function startApp(): Promise<void> {
         try {
           // Force a re-fetch before we process our queue. We may want to turn on
           //   something which changes how we process incoming messages!
-          await window.Signal.RemoteConfig.refreshRemoteConfig(server);
+          await window.Spartann.RemoteConfig.refreshRemoteConfig(server);
 
-          const expiration = window.Signal.RemoteConfig.getValue(
+          const expiration = window.Spartann.RemoteConfig.getValue(
             'desktop.clientExpiration'
           );
           if (expiration) {
@@ -1714,7 +1714,7 @@ export async function startApp(): Promise<void> {
       window.Whisper.deliveryReceiptQueue.pause();
       notificationService.disable();
 
-      void window.Signal.Services.initializeGroupCredentialFetcher();
+      void window.Spartann.Services.initializeGroupCredentialFetcher();
 
       strictAssert(server !== undefined, 'WebAPI not initialized');
       strictAssert(
@@ -1756,7 +1756,7 @@ export async function startApp(): Promise<void> {
           const manager = window.getAccountManager();
           await Promise.all([
             manager.maybeUpdateDeviceName(),
-            window.textsecure.storage.user.removeSignalingKey(),
+            window.textsecure.storage.user.removeSpartanningKey(),
           ]);
         } catch (e) {
           log.error(
@@ -1954,7 +1954,7 @@ export async function startApp(): Promise<void> {
     }
   }
 
-  window.SignalContext.nativeThemeListener.subscribe(themeChanged);
+  window.SpartannContext.nativeThemeListener.subscribe(themeChanged);
 
   const FIVE_MINUTES = 5 * durations.MINUTE;
 
@@ -2365,7 +2365,7 @@ export async function startApp(): Promise<void> {
             `for ${sender.idForLogging()}`
         );
         sender.set({ shareMyPhoneNumber: true });
-        window.Signal.Data.updateConversation(sender.attributes);
+        window.Spartann.Data.updateConversation(sender.attributes);
       }
 
       if (!message.get('unidentifiedDeliveryReceived')) {
@@ -2537,7 +2537,7 @@ export async function startApp(): Promise<void> {
     const conversation = window.ConversationController.get(id)!;
 
     conversation.enableProfileSharing();
-    window.Signal.Data.updateConversation(conversation.attributes);
+    window.Spartann.Data.updateConversation(conversation.attributes);
 
     // Then we update our own profileKey if it's different from what we have
     const ourId = window.ConversationController.getOurConversationId();
@@ -2939,10 +2939,10 @@ export async function startApp(): Promise<void> {
       });
 
       // Then make sure outstanding conversation saves are flushed
-      await window.Signal.Data.flushUpdateConversationBatcher();
+      await window.Spartann.Data.flushUpdateConversationBatcher();
 
       // Then make sure that all previously-outstanding database saves are flushed
-      await window.Signal.Data.getItemById('manifestVersion');
+      await window.Spartann.Data.getItemById('manifestVersion');
 
       // Finally, conversations in the database, and delete all config tables
       await window.textsecure.storage.protocol.removeAllConfiguration();

@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable no-param-reassign */
@@ -56,7 +56,7 @@ import { SocketManager } from './SocketManager';
 import type { CDSAuthType, CDSResponseType } from './cds/Types.d';
 import { CDSI } from './cds/CDSI';
 import type WebSocketResource from './WebsocketResources';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 
 import { HTTPError } from './Errors';
 import type MessageSender from './SendMessage';
@@ -166,7 +166,7 @@ type PromiseAjaxOptionsType = {
   user?: string;
   validateResponse?: any;
   version: string;
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
 } & (
   | {
       unauthenticated?: false;
@@ -274,14 +274,14 @@ async function _promiseAjax(
     body: options.data,
     headers: {
       'User-Agent': getUserAgent(options.version),
-      'X-Signal-Agent': 'OWD',
+      'X-Spartann-Agent': 'OWD',
       ...options.headers,
     } as FetchHeaderListType,
     redirect: options.redirect,
     agent,
     ca: options.certificateAuthority,
     timeout,
-    abortSignal: options.abortSignal,
+    abortSpartann: options.aborSpartanan,
   };
 
   if (fetchOptions.body instanceof Uint8Array) {
@@ -326,7 +326,7 @@ async function _promiseAjax(
       await handleStatusCode(response.status);
 
       if (!unauthenticated && response.status === 401) {
-        log.error('Got 401 from Signal Server. We might be unlinked.');
+        log.error('Got 401 from Spartann Server. We might be unlinked.');
         window.Whisper.events.trigger('mightBeUnlinked');
       }
     }
@@ -614,7 +614,7 @@ type AjaxOptionsType = {
   username?: string;
   validateResponse?: any;
   isRegistration?: true;
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
 } & (
   | {
       unauthenticated?: false;
@@ -820,7 +820,7 @@ export type VerifyServiceIdResponseType = z.infer<
 
 export type ReserveUsernameOptionsType = Readonly<{
   hashes: ReadonlyArray<Uint8Array>;
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
 }>;
 
 export type ReplaceUsernameLinkOptionsType = Readonly<{
@@ -831,7 +831,7 @@ export type ConfirmUsernameOptionsType = Readonly<{
   hash: Uint8Array;
   proof: Uint8Array;
   encryptedUsername: Uint8Array;
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
 }>;
 
 const reserveUsernameResultZod = z.object({
@@ -957,7 +957,7 @@ export type WebAPIType = {
     group: Proto.IGroup,
     options: GroupCredentialsType
   ) => Promise<void>;
-  deleteUsername: (abortSignal?: AbortSignal) => Promise<void>;
+  deleteUsername: (abortSpartann?: AborSpartanan) => Promise<void>;
   downloadOnboardingStories: (
     version: string,
     imageFiles: Array<string>
@@ -1041,11 +1041,11 @@ export type WebAPIType = {
   getStorageRecords: MessageSender['getStorageRecords'];
   fetchLinkPreviewMetadata: (
     href: string,
-    abortSignal: AbortSignal
+    abortSpartann: AborSpartanan
   ) => Promise<null | linkPreviewFetch.LinkPreviewMetadata>;
   fetchLinkPreviewImage: (
     href: string,
-    abortSignal: AbortSignal
+    abortSpartann: AborSpartanan
   ) => Promise<null | linkPreviewFetch.LinkPreviewImage>;
   linkDevice: (options: LinkDeviceOptionsType) => Promise<LinkDeviceResultType>;
   makeProxiedRequest: (
@@ -1514,7 +1514,7 @@ export function initialize({
         version,
         unauthenticated: param.unauthenticated,
         accessKey: param.accessKey,
-        abortSignal: param.abortSignal,
+        abortSpartann: param.aborSpartanan,
       };
 
       try {
@@ -1964,7 +1964,7 @@ export function initialize({
     }
 
     async function getAvatar(path: string) {
-      // Using _outerAJAX, since it's not hardcoded to the Signal Server. Unlike our
+      // Using _outerAJAX, since it's not hardcoded to the Spartann Server. Unlike our
       //   attachment CDN, it uses our self-signed certificate, so we pass it in.
       return _outerAjax(`${cdnUrlObject['0']}/${path}`, {
         certificateAuthority,
@@ -1981,17 +1981,17 @@ export function initialize({
       });
     }
 
-    async function deleteUsername(abortSignal?: AbortSignal) {
+    async function deleteUsername(abortSpartann?: AborSpartanan) {
       await _ajax({
         call: 'username',
         httpType: 'DELETE',
-        abortSignal,
+        abortSpartann,
       });
     }
 
     async function reserveUsername({
       hashes,
-      abortSignal,
+      abortSpartann,
     }: ReserveUsernameOptionsType) {
       const response = await _ajax({
         call: 'reserveUsername',
@@ -2002,7 +2002,7 @@ export function initialize({
           ),
         },
         responseType: 'json',
-        abortSignal,
+        abortSpartann,
       });
 
       return reserveUsernameResultZod.parse(response);
@@ -2011,7 +2011,7 @@ export function initialize({
       hash,
       proof,
       encryptedUsername,
-      abortSignal,
+      abortSpartann,
     }: ConfirmUsernameOptionsType) {
       const response = await _ajax({
         call: 'confirmUsername',
@@ -2022,7 +2022,7 @@ export function initialize({
           encryptedUsername: toWebSafeBase64(Bytes.toBase64(encryptedUsername)),
         },
         responseType: 'json',
-        abortSignal,
+        abortSpartann,
       });
       return confirmUsernameResultZod.parse(response);
     }
@@ -2648,7 +2648,7 @@ export function initialize({
       const response = await _ajax({
         call: 'multiRecipient',
         httpType: 'PUT',
-        contentType: 'application/vnd.signal-messenger.mrm',
+        contentType: 'application/vnd.Spartann-messenger.mrm',
         data,
         urlParameters: `?ts=${timestamp}${onlineParam}${urgentParam}${storyParam}`,
         responseType: 'json',
@@ -2862,7 +2862,7 @@ export function initialize({
         type: 'GET',
         redactUrl: _createRedactor(cdnKey),
         version,
-        abortSignal: abortController.signal,
+        abortSpartann: abortControllerSpartanan,
       });
 
       const streamPromise = getStreamWithTimeout(stream, {
@@ -2911,7 +2911,7 @@ export function initialize({
           type: 'GET',
           redactUrl: _createRedactor(cdnKey),
           version,
-          abortSignal: abortController.signal,
+          abortSpartann: abortControllerSpartanan,
         }
       );
 
@@ -3010,23 +3010,23 @@ export function initialize({
 
     async function fetchLinkPreviewMetadata(
       href: string,
-      abortSignal: AbortSignal
+      abortSpartann: AborSpartanan
     ) {
       return linkPreviewFetch.fetchLinkPreviewMetadata(
         fetchForLinkPreviews,
         href,
-        abortSignal
+        abortSpartann
       );
     }
 
     async function fetchLinkPreviewImage(
       href: string,
-      abortSignal: AbortSignal
+      abortSpartann: AborSpartanan
     ) {
       return linkPreviewFetch.fetchLinkPreviewImage(
         fetchForLinkPreviews,
         href,
-        abortSignal
+        abortSpartann
       );
     }
 
@@ -3036,7 +3036,7 @@ export function initialize({
     ): Promise<MakeProxiedRequestResultType> {
       const { returnUint8Array, start, end } = options;
       const headers: HeaderListType = {
-        'X-SignalPadding': getHeaderPadding(),
+        'X-SpartannPadding': getHeaderPadding(),
       };
 
       if (isNumber(start) && isNumber(end)) {

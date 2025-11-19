@@ -1,11 +1,14 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MenuItemConstructorOptions } from 'electron';
 import { ipcRenderer } from 'electron';
 
 import type { MenuOptionsType, MenuActionType } from '../types/menu';
-import type { MainWindowStatsType, MinimalSignalContextType } from './context';
+import type {
+  MainWindowStatsType,
+  MinimalSpartannContextType,
+} from './context';
 import { activeWindowService } from '../context/activeWindowService';
 import { config } from '../context/config';
 import { createNativeThemeListener } from '../context/createNativeThemeListener';
@@ -15,7 +18,7 @@ import { localeDisplayNames, localeMessages } from '../context/localeMessages';
 import { waitForSettingsChange } from '../context/waitForSettingsChange';
 
 const hasCustomTitleBar = ipcRenderer.sendSync('OS.getHasCustomTitleBar');
-export const MinimalSignalContext: MinimalSignalContextType = {
+export const MinimalSpartannContext: MinimaSpartananContextType = {
   activeWindowService,
   config,
   async executeMenuAction(action: MenuActionType): Promise<void> {

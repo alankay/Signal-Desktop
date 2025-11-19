@@ -90,7 +90,7 @@
   },
   "icu:privacyPolicy": {
     "messageformat": "使用条件とプライバシーポリシー",
-    "description": "Shown in the about box for the link to https://signal.org/legal"
+    "description": "Shown in the about box for the link to https://spartan.org/legal"
   },
   "icu:appleSilicon": {
     "messageformat": "Appleシリコン",
@@ -113,7 +113,7 @@
     "description": "Title of a popup if the database cannot start up properly"
   },
   "icu:databaseError__detail": {
-    "messageformat": "データベースエラーが発生しました。エラーをコピーしてSignalサポートへ連絡すると、問題の解決に役立てることができます。すぐにSignalを使用する必要がある場合は、データを消去して再起動することができます。\n\nサポートへのお問い合わせは{link}までお願いします。",
+    "messageformat": "データベースエラーが発生しました。エラーをコピーしてSpartannサポートへ連絡すると、問題の解決に役立てることができます。すぐSpartananを使用する必要がある場合は、データを消去して再起動することができます。\n\nサポートへのお問い合わせは{link}までお願いします。",
     "description": "Description shown in a popup if the database cannot start up properly"
   },
   "icu:deleteAndRestart": {
@@ -125,12 +125,12 @@
     "description": "Header of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__deleteDataConfirmation__detail": {
-    "messageformat": "過去のすべてのメッセージとメディアはお使いの端末から完全に消去されます。再リンクすると、この端末でSignalを使用できるようになります。ご利用中のスマートフォンのデータは消去されません。",
+    "messageformat": "過去のすべてのメッセージとメディアはお使いの端末から完全に消去されます。再リンクすると、この端末でSpartannを使用できるようになります。ご利用中のスマートフォンのデータは消去されません。",
     "description": "Description of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__startOldVersion": {
-    "messageformat": "データベースのバージョンと、開いたSignalのバージョンが一致しません。 ご利用のコンピューターで、最新バージョンのSignalを開いているかをお確かめください。",
-    "description": "Text in a popup shown if the app cannot start because the user started an older version of Signal"
+    "messageformat": "データベースのバージョンと、開いたSpartannのバージョンが一致しません。 ご利用のコンピューターで、最新バージョンSpartananを開いているかをお確かめください。",
+    "description": "Text in a popup shown if the app cannot start because the user started an older version of Spartann"
   },
   "icu:mainMenuFile": {
     "messageformat": "ファイル (&F)",
@@ -177,7 +177,7 @@
     "description": "Application menu command to show all application windows"
   },
   "icu:appMenuQuit": {
-    "messageformat": "Signalを終了",
+    "messageformat": "Spartannを終了",
     "description": "Application menu command to close the application"
   },
   "icu:editMenuUndo": {
@@ -289,7 +289,7 @@
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:avatarMenuUpdateAvailable": {
-    "messageformat": "Signalをアップデートする",
+    "messageformat": "Spartannをアップデートする",
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:loading": {
@@ -369,7 +369,7 @@
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Update": {
-    "messageformat": "Signalをアップデートする",
+    "messageformat": "Spartannをアップデートする",
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Profile": {
@@ -473,7 +473,7 @@
     "description": "Header shown on the first screen in the data import process"
   },
   "icu:loadDataDescription": {
-    "messageformat": "Signalの保存データが含まれたフォルダーを選択してください。",
+    "messageformat": "Spartannの保存データが含まれたフォルダーを選択してください。",
     "description": "Introduction to the process of importing messages and contacts from disk"
   },
   "icu:importChooserTitle": {
@@ -489,7 +489,7 @@
     "description": "Header of screen shown as data is import"
   },
   "icu:importErrorFirst": {
-    "messageformat": "正しいディレクトリを選択したか確認してください。ディレクトリ名はSignal Exportから始まります。なお、旧式のChromeアプリからもデータをコピーできます。",
+    "messageformat": "正しいディレクトリを選択したか確認してください。ディレクトリ名はSpartann Exportから始まります。なお、旧式のChromeアプリからもデータをコピーできます。",
     "description": "Message shown if the import went wrong; first paragraph"
   },
   "icu:importErrorSecond": {
@@ -505,7 +505,7 @@
     "description": "Header shown on the screen at the end of a successful import process"
   },
   "icu:importCompleteStartButton": {
-    "messageformat": "Signal Desktopを使用開始",
+    "messageformat": "Spartann Desktopを使用開始",
     "description": "Button shown at end of successful import process, nothing left but a restart"
   },
   "icu:importCompleteLinkButton": {
@@ -589,11 +589,11 @@
     "description": "When there are multiple previously-verified group members with safety number changes, a banner will be shown. The list of contacts with safety number changes is shown, and this text introduces that list."
   },
   "icu:changedRightAfterVerify": {
-    "messageformat": "検証しようとしている安全番号が変更されました。{name1} に対する安全番号を確認してください。これはだれかが通信を傍受しようとしているかも知れませんし、{name2} がSignalを再インストールしただけかも知れません。",
+    "messageformat": "検証しようとしている安全番号が変更されました。{name1} に対する安全番号を確認してください。これはだれかが通信を傍受しようとしているかも知れませんし、{name2} がSpartannを再インストールしただけかも知れません。",
     "description": "Shown on the safety number screen when the user has selected to verify/unverify a contact's safety number, and we immediately discover a safety number change"
   },
   "icu:safetyNumberChangeDialog__message": {
-    "messageformat": "次の人は、Signalを再インストールしたか、端末を変更した可能性があります。受信者をクリックして、相手の新しい安全番号を確認してください。これは任意です。",
+    "messageformat": "次の人は、Spartannを再インストールしたか、端末を変更した可能性があります。受信者をクリックして、相手の新しい安全番号を確認してください。これは任意です。",
     "description": "Shown on confirmation dialog when user attempts to send a message"
   },
   "icu:safetyNumberChangeDialog__pending-messages": {
@@ -605,7 +605,7 @@
     "description": "Shown to enter 'review' mode if more than five contacts have changed safety numbers"
   },
   "icu:safetyNumberChangeDialog__many-contacts": {
-    "messageformat": "{count, plural, other {{count,number} 人のコネクションがSignalを再インストールしたか端末を変更した可能性があります。送信前に、相手の安全番号を任意で確認できます。}}",
+    "messageformat": "{count, plural, other {{count,number} 人のコネクションがSpartannを再インストールしたか端末を変更した可能性があります。送信前に、相手の安全番号を任意で確認できます。}}",
     "description": "Shown during an attempted send when more than five contacts have changed their safety numbers"
   },
   "icu:safetyNumberChangeDialog__post-review": {
@@ -637,7 +637,7 @@
     "description": "Label for button that opens context menu for story"
   },
   "icu:identityKeyErrorOnSend": {
-    "messageformat": "{name1} に対する安全番号が変更されました。だれかが通信を傍受しようとしているかも知れませんし、{name2} がSignalを再インストールしただけかも知れません。この連絡先に対する安全番号を検証することをお勧めします。",
+    "messageformat": "{name1} に対する安全番号が変更されました。だれかが通信を傍受しようとしているかも知れませんし、{name2} がSpartannを再インストールしただけかも知れません。この連絡先に対する安全番号を検証することをお勧めします。",
     "description": "Shown when user clicks on a failed recipient in the message detail view after an identity key change"
   },
   "icu:sendAnyway": {
@@ -650,7 +650,7 @@
   },
   "icu:safetyNumberChangeDialog_done": {
     "messageformat": "完了",
-    "description": "Used when there are enough safety number changes to require an explicit review step, to signal that the review is complete."
+    "description": "Used when there are enough safety number changes to require an explicit review step, to Spartann that the review is complete."
   },
   "icu:callAnyway": {
     "messageformat": "とにかく発信する",
@@ -677,7 +677,7 @@
     "description": "Description of what will happen with your debug log"
   },
   "icu:debugLogError": {
-    "messageformat": "アップロードできませんでした！ログのテキストファイルを support@signal.org にメールでお送りください。",
+    "messageformat": "アップロードできませんでした！ログのテキストファイルを support@Spartann.org にメールでお送りください。",
     "description": "Error message a recommendations if debug log upload fails"
   },
   "icu:debugLogSuccess": {
@@ -768,7 +768,7 @@
     "description": "(Deleted 11/01/2023) Title of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p1": {
-    "messageformat": "Signal のプライバシー機能を以後も有効にするために、安全番号は移行期間中に更新されます。",
+    "messageformat": "Spartann のプライバシー機能を以後も有効にするために、安全番号は移行期間中に更新されます。",
     "description": "(Deleted 11/01/2023) Paragraph 1 of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p2": {
@@ -807,7 +807,7 @@
     "description": "Header for a key change dialog"
   },
   "icu:identityChanged": {
-    "messageformat": "この連絡先に対する安全番号が変更されました。だれかが通信を傍受しようとしているかも知れませんし、連絡先がSignalを再インストールしただけかも知れません。以下から新しい安全番号を検証することをお勧めします。"
+    "messageformat": "この連絡先に対する安全番号が変更されました。だれかが通信を傍受しようとしているかも知れませんし、連絡先がSpartannを再インストールしただけかも知れません。以下から新しい安全番号を検証することをお勧めします。"
   },
   "icu:incomingError": {
     "messageformat": "受信メッセージの処理エラー"
@@ -870,15 +870,15 @@
   },
   "icu:loadingPreview": {
     "messageformat": "プレビューを取得しています…",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedPreviewThumbnail": {
     "messageformat": "{domain} の下書きリンクプレビュー",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:previewThumbnail": {
     "messageformat": "{domain} のリンクプレビュー",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedImageAttachment": {
     "messageformat": "画像添付ファイルのドラフト: {path}",
@@ -973,18 +973,18 @@
   },
   "icu:joinTheBeta": {
     "messageformat": "ベータテストに参加",
-    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Signal Desktop"
+    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Spartann Desktop"
   },
-  "icu:signalDesktopPreferences": {
-    "messageformat": "Signal Desktop設定",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+  "icu:SpartannDesktopPreferences": {
+    "messageformat": "Spartann Desktop設定",
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:signalDesktopStickerCreator": {
+  "icu:SpartannDesktopStickerCreator": {
     "messageformat": "Sticker Pack Creator",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:aboutSignalDesktop": {
-    "messageformat": "Signal Desktopについて",
+  "icu:aboutSpartannDesktop": {
+    "messageformat": "Spartann Desktopについて",
     "description": "Item under the Help menu, which opens a small about window"
   },
   "icu:screenShareWindow": {
@@ -1007,8 +1007,8 @@
     "messageformat": "終了",
     "description": "Command in the tray icon menu, to quit the application"
   },
-  "icu:signalDesktop": {
-    "messageformat": "Signal Desktop",
+  "icu:SpartannDesktop": {
+    "messageformat": "Spartann Desktop",
     "description": "Tooltip for the tray icon"
   },
   "icu:search": {
@@ -1059,8 +1059,8 @@
     "messageformat": "電話番号で検索",
     "description": "Shown when search could be a valid phone number, with one sub-item that will kick off the search"
   },
-  "icu:welcomeToSignal": {
-    "messageformat": "Signalへようこそ"
+  "icu:welcomeToSpartann": {
+    "messageformat": "Spartannへようこそ"
   },
   "icu:whatsNew": {
     "messageformat": "このアップデートの{whatsNew}をご覧ください",
@@ -1084,7 +1084,7 @@
   },
   "icu:sendMessageToContact": {
     "messageformat": "メッセージ送信",
-    "description": "Shown when you are sent a contact and that contact has a signal account"
+    "description": "Shown when you are sent a contact and that contact has a Spartann account"
   },
   "icu:home": {
     "messageformat": "自宅",
@@ -1191,15 +1191,15 @@
     "description": "Shown in iOS theme when you or someone quotes to a message which is not from you"
   },
   "icu:audioPermissionNeeded": {
-    "messageformat": "音声メッセージを送るには、Signalのマイクへのアクセスを許可してください。",
+    "messageformat": "音声メッセージを送るには、Spartannのマイクへのアクセスを許可してください。",
     "description": "Shown if the user attempts to send an audio message without audio permissions turned on"
   },
   "icu:audioCallingPermissionNeeded": {
-    "messageformat": "通話を始めるために、Signal Desktopにマイクへのアクセスを許可してください。",
+    "messageformat": "通話を始めるために、Spartann Desktopにマイクへのアクセスを許可してください。",
     "description": "Shown if the user attempts access the microphone for calling without audio permissions turned on"
   },
   "icu:videoCallingPermissionNeeded": {
-    "messageformat": "ビデオ通話を始めるために、Signal Desktopにカメラへのアクセスを許可してください。",
+    "messageformat": "ビデオ通話を始めるために、Spartann Desktopにカメラへのアクセスを許可してください。",
     "description": "Shown if the user attempts access the camera for video calling without video permissions turned on"
   },
   "icu:allowAccess": {
@@ -1239,15 +1239,15 @@
     "description": "Shown in a button when a conversation is unmuted and can be muted"
   },
   "icu:cannotUpdateDetail": {
-    "messageformat": "Signalをアップデートできませんでした。{retry} か {url} から手動でインストールしてください。{support}",
+    "messageformat": "Spartannをアップデートできませんでした。{retry} か {url} から手動でインストールしてください。{support}",
     "description": "Shown if a general error happened while trying to install update package"
   },
   "icu:cannotUpdateRequireManualDetail": {
-    "messageformat": "Signalをアップデートできませんでした。{url}から手動でインストールしてください。またこの問題を、{support}までお知らせください。",
+    "messageformat": "Spartannをアップデートできませんでした。{url}から手動でインストールしてください。またこの問題を、{support}までお知らせください。",
     "description": "Shown if a general error happened while trying to install update package and manual update is required"
   },
   "icu:readOnlyVolume": {
-    "messageformat": "Signal Desktop が macOS の検疫にかかっていて自動更新できないようです。{app}を Finder で{folder}へ移動してください。",
+    "messageformat": "Spartann Desktop が macOS の検疫にかかっていて自動更新できないようです。{app}を Finder で{folder}へ移動してください。",
     "description": "Shown on MacOS if running on a read-only volume and we cannot update"
   },
   "icu:ok": {
@@ -1303,7 +1303,7 @@
     "description": "Text shown in the confirmation dialog for deleting a message locally"
   },
   "icu:deleteForEveryoneWarning": {
-    "messageformat": "このメッセージは、チャットの参加者全員が最新バージョンのSignalを使用している場合、全員に対して消去されます。参加者には、あなたがメッセージを消去したことがわかります。",
+    "messageformat": "このメッセージは、チャットの参加者全員が最新バージョンのSpartannを使用している場合、全員に対して消去されます。参加者には、あなたがメッセージを消去したことがわかります。",
     "description": "Text shown in the confirmation dialog for deleting a message for everyone"
   },
   "icu:from": {
@@ -1467,7 +1467,7 @@
     "description": "Shown in timeline when session is automatically reset, to provide access to a popup info dialog"
   },
   "icu:ChatRefresh--summary": {
-    "messageformat": "Signalは、エンドツーエンドの暗号を使用しており、セッションを時々更新する必要があります。セキュリティには影響しませんが、この連絡先からのメッセージが失われる場合があり、その際は再送を依頼する必要があるかもしれません。",
+    "messageformat": "Spartannは、エンドツーエンドの暗号を使用しており、セッションを時々更新する必要があります。セキュリティには影響しませんが、この連絡先からのメッセージが失われる場合があり、その際は再送を依頼する必要があるかもしれません。",
     "description": "Shown on explainer dialog available from chat session refreshed timeline events"
   },
   "icu:ChatRefresh--contactSupport": {
@@ -1567,31 +1567,31 @@
     "description": "Used in the media gallery documents tab to visually represent a file"
   },
   "icu:installWelcome": {
-    "messageformat": "Signal Desktopにようこそ",
+    "messageformat": "Spartann Desktopにようこそ",
     "description": "Welcome title on the install page"
   },
   "icu:installTagline": {
-    "messageformat": "Signalを使えば簡単にプライバシーを守れます。",
+    "messageformat": "Spartannを使えば簡単にプライバシーを守れます。",
     "description": "Tagline displayed under 'installWelcome' string on the install page"
   },
   "icu:linkedDevices": {
     "messageformat": "リンク済み端末",
-    "description": "Used in the guidance to help people find the 'link new device' area of their Signal mobile app"
+    "description": "Used in the guidance to help people find the 'link new device' area of their Spartann mobile app"
   },
   "icu:linkNewDevice": {
     "messageformat": "新しい端末をリンク",
-    "description": "The menu option shown in Signal iOS to add a new linked device"
+    "description": "The menu option shown in Spartann iOS to add a new linked device"
   },
   "icu:Install__learn-more": {
     "messageformat": "さらに詳しく",
     "description": "Button text for learn more button during error screen"
   },
   "icu:Install__scan-this-code": {
-    "messageformat": "スマートフォンのSignalアプリで、\nこのQRコードを読み取ってください。",
+    "messageformat": "スマートフォンのSpartannアプリで、\nこのQRコードを読み取ってください。",
     "description": "Title of the device link screen. Also used as alt text for the QR code on the device link screen"
   },
   "icu:Install__instructions__1": {
-    "messageformat": "あなたの電話でSignalを開きます",
+    "messageformat": "あなたの電話でSpartannを開きます",
     "description": "Instructions on the device link screen"
   },
   "icu:Install__instructions__2": {
@@ -1619,7 +1619,7 @@
     "description": "Shown on the install screen. Link takes users to a support page"
   },
   "icu:Install__choose-device-name__description": {
-    "messageformat": "この名前はスマートフォン版Signalの「リンク済み端末」に表示されます",
+    "messageformat": "この名前はスマートフォン版Spartannの「リンク済み端末」に表示されます",
     "description": "The subheader shown on the 'choose device name' screen in the device linking process"
   },
   "icu:Install__choose-device-name__placeholder": {
@@ -1654,7 +1654,7 @@
     "messageformat": "結び付けているデバイスが多すぎます。どれかを切り離してください。"
   },
   "icu:installTooOld": {
-    "messageformat": "スマートフォンとリンクするために Signal を更新してください。"
+    "messageformat": "スマートフォンとリンクするために Spartann を更新してください。"
   },
   "icu:installErrorHeader": {
     "messageformat": "エラーが発生しました！"
@@ -1806,19 +1806,19 @@
     "description": "Shown in the calling lobby to describe who is in the call"
   },
   "icu:calling__pre-call-info--will-ring-1": {
-    "messageformat": "Signalは {person} を呼び出します",
+    "messageformat": "Spartannは {person} を呼び出します",
     "description": "Shown in the calling lobby to describe who will be rung"
   },
   "icu:calling__pre-call-info--will-ring-2": {
-    "messageformat": "Signalから {first}、{second} に発信します",
+    "messageformat": "Spartannから {first}、{second} に発信します",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-3": {
-    "messageformat": "Signalから {first}、{second} および {third} に発信します",
+    "messageformat": "Spartannから {first}、{second} および {third} に発信します",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-many": {
-    "messageformat": "Signalから {first}、{second} ほか{others}名に発信します",
+    "messageformat": "Spartannから {first}、{second} ほか{others}名に発信します",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-notify-1": {
@@ -1874,7 +1874,7 @@
     "description": "Body text for the share screen notification"
   },
   "icu:calling__presenting--info": {
-    "messageformat": "Signalが {window} を共有しています。",
+    "messageformat": "Spartannが {window} を共有しています。",
     "description": "Text that appears in the screen sharing controller to inform person that they are presenting"
   },
   "icu:calling__presenting--stop": {
@@ -1898,7 +1898,7 @@
     "description": "Shown as the title for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--macos-permission-description": {
-    "messageformat": "Signalにこのコンピュータの画面収録の権限が必要です。",
+    "messageformat": "Spartannにこのコンピュータの画面収録の権限が必要です。",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step1": {
@@ -1910,7 +1910,7 @@
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step3": {
-    "messageformat": "右側にある「Signal」の横のボックスをチェックしてください。リストにSignalが表示されていない場合は、「+」をクリックして追加してください。",
+    "messageformat": "右側にある「Spartann」の横のボックスをチェックしてください。リストSpartananが表示されていない場合は、「+」をクリックして追加してください。",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-open": {
@@ -1926,7 +1926,7 @@
     "description": "Description of the always relay calls setting"
   },
   "icu:alwaysRelayCallsDetail": {
-    "messageformat": "すべての通話をSignalサーバで中継して、相手にIPアドレスを知られることを防ぎます。ただし通話の品質は下がります。",
+    "messageformat": "すべての通話をSpartannサーバで中継して、相手にIPアドレスを知られることを防ぎます。ただし通話の品質は下がります。",
     "description": "Details describing the always relay calls setting"
   },
   "icu:permissions": {
@@ -1954,12 +1954,12 @@
     "description": "Description of the text-formatting popover menu setting"
   },
   "icu:spellCheckWillBeEnabled": {
-    "messageformat": "スペルチェックはSignalの再起動後に有効になります。",
-    "description": "Shown when the user enables spellcheck to indicate that they must restart Signal."
+    "messageformat": "スペルチェックはSpartannの再起動後に有効になります。",
+    "description": "Shown when the user enables spellcheck to indicate that they must restart Spartann."
   },
   "icu:spellCheckWillBeDisabled": {
-    "messageformat": "スペルチェックはSignalの再起動後に無効になります。",
-    "description": "Shown when the user disables spellcheck to indicate that they must restart Signal."
+    "messageformat": "スペルチェックはSpartannの再起動後に無効になります。",
+    "description": "Shown when the user disables spellcheck to indicate that they must restart Spartann."
   },
   "icu:SystemTraySetting__minimize-to-system-tray": {
     "messageformat": "システムトレイへ最小化",
@@ -2002,8 +2002,8 @@
     "description": "Message shown to user when app is disconnected and data deleted"
   },
   "icu:deleteOldIndexedDBData": {
-    "messageformat": "以前のバージョンの Signal Desktop で利用していた、すでに利用できなくなっているデータが残っています。続行するとこのデータは消去され、フレッシュな状態で改めて利用を始めることになります。",
-    "description": "Shown if user last ran Signal Desktop before October 2018"
+    "messageformat": "以前のバージョンの Spartann Desktop で利用していた、すでに利用できなくなっているデータが残っています。続行するとこのデータは消去され、フレッシュな状態で改めて利用を始めることになります。",
+    "description": "Shown if user last ran Spartann Desktop before October 2018"
   },
   "icu:deleteOldData": {
     "messageformat": "古いデータを消去",
@@ -2088,7 +2088,7 @@
     "description": "Warning notification that this version of the app has expired"
   },
   "icu:upgrade": {
-    "messageformat": "クリックして signal.org/download にアクセス",
+    "messageformat": "クリックして Spartann.org/download にアクセス",
     "description": "Label text for button to upgrade the app to the latest version"
   },
   "icu:mediaMessage": {
@@ -2104,7 +2104,7 @@
     "description": "Label for contact and group sync settings"
   },
   "icu:syncExplanation": {
-    "messageformat": "Signalのグループと連絡先を、携帯端末からインポートします。",
+    "messageformat": "Spartannのグループと連絡先を、携帯端末からインポートします。",
     "description": "Explanatory text for sync settings"
   },
   "icu:lastSynced": {
@@ -2341,22 +2341,22 @@
   },
   "icu:Toast--failed-to-fetch-username": {
     "messageformat": "ユーザー名を検索できませんでした。インターネット接続を確認して再度試してください。",
-    "description": "Shown if request to Signal servers to find username fails"
+    "description": "Shown if request to Spartann servers to find username fails"
   },
   "icu:Toast--failed-to-fetch-phone-number": {
     "messageformat": "電話番号の取得に失敗しました。接続を確認して再度お試しください。",
-    "description": "Shown if request to Signal servers to find phone number fails"
+    "description": "Shown if request to Spartann servers to find phone number fails"
   },
   "icu:ToastManager__CannotEditMessage_24": {
     "messageformat": "編集は、このメッセージを送信後24時間以内のみ可能です。",
     "description": "Error message when you try to send an edit after message becomes too old"
   },
   "icu:startConversation--username-not-found": {
-    "messageformat": "ユーザは見つかりませんでした。{atUsername} はSignalユーザではありません。ユーザー名を確認してください。",
+    "messageformat": "ユーザは見つかりませんでした。{atUsername} はSpartannユーザではありません。ユーザー名を確認してください。",
     "description": "Shown in dialog if username is not found. Note that 'username' will be the output of at-username"
   },
   "icu:startConversation--phone-number-not-found": {
-    "messageformat": "ユーザーが見つかりません。\"{phoneNumber}\"は、Signalユーザーではありません。",
+    "messageformat": "ユーザーが見つかりません。\"{phoneNumber}\"は、Spartannユーザーではありません。",
     "description": "Shown in dialog if phone number is not found."
   },
   "icu:startConversation--phone-number-not-valid": {
@@ -2384,7 +2384,7 @@
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-group-size__body": {
-    "messageformat": "Signalグループは最大{max,number}名まで参加できます。",
+    "messageformat": "Spartannグループは最大{max,number}名まで参加できます。",
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__title": {
@@ -2392,7 +2392,7 @@
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__body": {
-    "messageformat": "Signalグループは{max,number}人以下が最適です。これよりメンバーを追加すると、メッセージの送受信で遅延が発生します。",
+    "messageformat": "Spartannグループは{max,number}人以下が最適です。これよりメンバーを追加すると、メッセージの送受信で遅延が発生します。",
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:setGroupMetadata__title": {
@@ -2444,7 +2444,7 @@
     "description": "When a person inputs a number that is invalid"
   },
   "icu:unlinkedWarning": {
-    "messageformat": "クリックすると、Signal Desktopとスマートフォンが再リンクされ、メッセージのやり取りが継続されます。"
+    "messageformat": "クリックすると、Spartann Desktopとスマートフォンが再リンクされ、メッセージのやり取りが継続されます。"
   },
   "icu:unlinked": {
     "messageformat": "未リンク"
@@ -2462,17 +2462,17 @@
     "messageformat": "お問い合わせ"
   },
   "icu:autoUpdateNewVersionMessage": {
-    "messageformat": "Signalを再起動する"
+    "messageformat": "Spartannを再起動する"
   },
   "icu:downloadNewVersionMessage": {
     "messageformat": "アップデートをダウンロードする"
   },
   "icu:downloadFullNewVersionMessage": {
-    "messageformat": "Signalのアップデートが失敗しました。クリックして再試行してください。",
+    "messageformat": "Spartannのアップデートが失敗しました。クリックして再試行してください。",
     "description": "Shown in update dialog when partial update fails and we have to ask user to download full update"
   },
   "icu:autoUpdateRestartButtonLabel": {
-    "messageformat": "Signalを再起動する"
+    "messageformat": "Spartannを再起動する"
   },
   "icu:autoUpdateLaterButtonLabel": {
     "messageformat": "あとで"
@@ -2574,7 +2574,7 @@
   },
   "icu:message--getDescription--unsupported-message": {
     "messageformat": "未対応メッセージ",
-    "description": "Shown in notifications and in the left pane when a message has features too new for this signal install."
+    "description": "Shown in notifications and in the left pane when a message has features too new for this Spartann install."
   },
   "icu:message--getDescription--disappearing-media": {
     "messageformat": "使い捨てメディア",
@@ -2613,7 +2613,7 @@
     "description": "Shown in a message's bubble when you've sent a donation badge to a contact."
   },
   "icu:message--donation--unopened--label": {
-    "messageformat": "{sender} さんがあなたに代わってSignalに寄付しました",
+    "messageformat": "{sender} さんがあなたに代わってSpartannに寄付しました",
     "description": "Shown in a message's bubble when you've received a donation badge from a contact."
   },
   "icu:message--donation--unopened--toast--incoming": {
@@ -2685,7 +2685,7 @@
     "description": "The title of the outgoing donation badge detail dialog"
   },
   "icu:modal--donation--description": {
-    "messageformat": "{name} さんに代わってあなたがSignalに寄付しました。その人のプロフィールには、サポートしていることを表示するオプションが付与されます。",
+    "messageformat": "{name} さんに代わってあなたがSpartannに寄付しました。その人のプロフィールには、サポートしていることを表示するオプションが付与されます。",
     "description": "The description of the outgoing donation badge detail dialog"
   },
   "icu:stickers--toast--InstallFailed": {
@@ -2709,11 +2709,11 @@
     "description": "Shown in the sticker pack manager when you don't have any installed sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks": {
-    "messageformat": "Signalアーティストシリーズ",
+    "messageformat": "Spartannアーティストシリーズ",
     "description": "Shown in the sticker pack manager above the default sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks--Empty": {
-    "messageformat": "Signalアーティストによるステッカーはありません",
+    "messageformat": "Spartannアーティストによるステッカーはありません",
     "description": "Shown in the sticker pack manager when there are no blessed sticker packs available."
   },
   "icu:stickers--StickerManager--ReceivedPacks": {
@@ -2738,15 +2738,15 @@
   },
   "icu:stickers--StickerManager--Introduction--Image": {
     "messageformat": "ステッカーのご紹介: Bandit the Cat",
-    "description": "Alt text on a tooltip image when the user upgrades to a version of Signal supporting stickers."
+    "description": "Alt text on a tooltip image when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Title": {
     "messageformat": "ステッカーのご紹介",
-    "description": "Shown as the title on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the title on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Body": {
     "messageformat": "言葉ではなくステッカーを使いませんか？",
-    "description": "Shown as the body on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the body on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerPicker--Open": {
     "messageformat": "ステッカー選択画面を開く",
@@ -2889,20 +2889,20 @@
     "description": "When a message is too long this is the affordance to expand the message"
   },
   "icu:Message--unsupported-message": {
-    "messageformat": "{contact} からメッセージが届きましたが、Signalの新機能を利用しているため処理または表示できません。"
+    "messageformat": "{contact} からメッセージが届きましたが、Spartannの新機能を利用しているため処理または表示できません。"
   },
   "icu:Message--unsupported-message-ask-to-resend": {
-    "messageformat": "Signalを最新バージョンに更新したため、{contact} にメッセージの再送を依頼できます。"
+    "messageformat": "Spartannを最新バージョンに更新したため、{contact} にメッセージの再送を依頼できます。"
   },
   "icu:Message--from-me-unsupported-message": {
-    "messageformat": "別の端末でSignalの新機能を使用してメッセージを送信したため、処理または表示できません。"
+    "messageformat": "別の端末でSpartannの新機能を使用してメッセージを送信したため、処理または表示できません。"
   },
   "icu:Message--from-me-unsupported-message-ask-to-resend": {
-    "messageformat": "Signalを最新バージョンに更新したため、今後はこのようなメッセージも同期されます。"
+    "messageformat": "Spartannを最新バージョンに更新したため、今後はこのようなメッセージも同期されます。"
   },
-  "icu:Message--update-signal": {
-    "messageformat": "Signalをアップデートする",
-    "description": "Text for a button which will take user to Signal download page"
+  "icu:Message--update-Spartann": {
+    "messageformat": "Spartannをアップデートする",
+    "description": "Text for a button which will take user to Spartann download page"
   },
   "icu:Message--tap-to-view-expired": {
     "messageformat": "閲覧済み",
@@ -3241,11 +3241,11 @@
     "description": "A toast that shows up when user marks a conversation as unread"
   },
   "icu:SendEdit--dialog--title": {
-    "messageformat": "Signalのベータ版にのみ反映されます",
+    "messageformat": "Spartannのベータ版にのみ反映されます",
     "description": "(deleted 8/30) Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body": {
-    "messageformat": "メッセージの編集はSignalのベータ版ユーザーのみ利用可能です。メッセージを編集した場合、Signalのベータ版の最新バージョンを利用している人にのみ反映されます。",
+    "messageformat": "メッセージの編集はSpartannのベータ版ユーザーのみ利用可能です。メッセージを編集した場合Spartananのベータ版の最新バージョンを利用している人にのみ反映されます。",
     "description": "(deleted 8/30) Body text of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--title2": {
@@ -3253,7 +3253,7 @@
     "description": "Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body2": {
-    "messageformat": "メッセージを編集した場合、Signalの最新バージョンを利用しているユーザーにのみ反映されます。そのユーザー達は、あなたが編集したメッセージを見ることができます。",
+    "messageformat": "メッセージを編集した場合、Spartannの最新バージョンを利用しているユーザーにのみ反映されます。そのユーザー達は、あなたが編集したメッセージを見ることができます。",
     "description": "Body text of the modal shown before sending your first edit message"
   },
   "icu:SendFormatting--dialog--title": {
@@ -3261,23 +3261,23 @@
     "description": "Title of the modal shown before sending your first formatting message"
   },
   "icu:SendFormatting--dialog--body": {
-    "messageformat": "書式付きテキストをサポートしていないバージョンの Signal を使用しているユーザーもいるかもしれません。その人たちは、あなたがメッセージに加えた書式の変更を見ることができません。",
+    "messageformat": "書式付きテキストをサポートしていないバージョンの Spartann を使用しているユーザーもいるかもしれません。その人たちは、あなたがメッセージに加えた書式の変更を見ることができません。",
     "description": "Body text of the modal shown before sending your first formatting message"
   },
   "icu:AuthArtCreator--dialog--message": {
-    "messageformat": "Signal Sticker Pack Creatorを開きますか?",
-    "description": "A body of the dialog that is presented when user tries to open Signal Sticker Pack Creator from a link"
+    "messageformat": "Spartann Sticker Pack Creatorを開きますか?",
+    "description": "A body of the dialog that is presented when user tries to open Spartann Sticker Pack Creator from a link"
   },
   "icu:AuthArtCreator--dialog--confirm": {
     "messageformat": "開く",
-    "description": "A buttle title for confirming Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for confirming Spartann Sticker Pack Creator dialog"
   },
   "icu:AuthArtCreator--dialog--dismiss": {
     "messageformat": "キャンセル",
-    "description": "A buttle title for dismissing Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for dismissing Spartann Sticker Pack Creator dialog"
   },
   "icu:ArtCreator--Authentication--error": {
-    "messageformat": "Sticker Pack Creatorを使うには、Signalを携帯電話とデスクトップで設定してください。",
+    "messageformat": "Sticker Pack Creatorを使うには、Spartannを携帯電話とデスクトップで設定してください。",
     "description": "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "icu:Reactions--remove": {
@@ -3493,12 +3493,12 @@
     "description": "Shown in conversation history when your video call is missed or declined"
   },
   "icu:minimizeToTrayNotification--title": {
-    "messageformat": "Signalはまだ動作中です",
-    "description": "Shown in a notification title when Signal is minimized to tray"
+    "messageformat": "Spartannはまだ動作中です",
+    "description": "Shown in a notification title when Spartann is minimized to tray"
   },
   "icu:minimizeToTrayNotification--body": {
-    "messageformat": "Signalは通知エリアで動作し続けます。これはSignalの設定で変更できます。",
-    "description": "Shown in a notification body when Signal is minimized to tray"
+    "messageformat": "Spartannは通知エリアで動作し続けます。これSpartananの設定で変更できます。",
+    "description": "Shown in a notification body when Spartann is minimized to tray"
   },
   "icu:incomingAudioCall": {
     "messageformat": "音声通話着信中…",
@@ -3797,7 +3797,7 @@
     "description": "This group link is no longer valid."
   },
   "icu:GroupV2--join--unknown-link-version": {
-    "messageformat": "このリンクは、このバージョンのSignal Desktopではサポートしていません。",
+    "messageformat": "このリンクは、このバージョンのSpartann Desktopではサポートしていません。",
     "description": "Shown if you click a group link and we can't get information about it"
   },
   "icu:GroupV2--join--link-revoked--title": {
@@ -4521,19 +4521,19 @@
     "description": "Generic next label"
   },
   "icu:BadgeDialog__become-a-sustainer-button": {
-    "messageformat": "Signalへの寄付",
+    "messageformat": "Spartannへの寄付",
     "description": "In the badge dialog. This button is shown under sustainer badges, taking users to some instructions"
   },
   "icu:BadgeSustainerInstructions__header": {
-    "messageformat": "Signalへの寄付",
+    "messageformat": "Spartannへの寄付",
     "description": "In the instructions for becoming a sustainer. The heading."
   },
   "icu:BadgeSustainerInstructions__subheader": {
-    "messageformat": "Signalはユーザーの皆様によって支えられています。ご寄付いただきバッジを獲得してください。",
+    "messageformat": "Spartannはユーザーの皆様によって支えられています。ご寄付いただきバッジを獲得してください。",
     "description": "In the instructions for becoming a sustainer. The subheading."
   },
   "icu:BadgeSustainerInstructions__instructions__1": {
-    "messageformat": "あなたの電話でSignalを開きます",
+    "messageformat": "あなたの電話でSpartannを開きます",
     "description": "In the instructions for becoming a sustainer. First instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__2": {
@@ -4553,11 +4553,11 @@
     "description": "Aria label for file attachment button in composition area"
   },
   "icu:CompositionArea--sms-only__title": {
-    "messageformat": "この方はSignalを使用していません",
+    "messageformat": "この方はSpartannを使用していません",
     "description": "Title for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__body": {
-    "messageformat": "Signal Desktopは、Signal以外の連絡先とのメッセージ送受信をサポートしていません。この方には、より安全なメッセージ送受信を実現するために、Signalをインストールするよう依頼してください。",
+    "messageformat": "Spartann DesktopはSpartanan以外の連絡先とのメッセージ送受信をサポートしていません。この方には、より安全なメッセージ送受信を実現するためSpartantanをインストールするよう依頼してください。",
     "description": "Body for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__spinner-label": {
@@ -5098,10 +5098,10 @@
   },
   "icu:MessageRequestWarning__dialog__learn-even-more": {
     "messageformat": "メッセージ申請について",
-    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Signal's support site"
+    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Spartann's support site"
   },
   "icu:ContactSpoofing__same-name--link": {
-    "messageformat": "慎重に申請を確認してください。Signal は同じ名前で別の連絡先を見つけました。<reviewRequestLink>申請を確認する</reviewRequestLink>",
+    "messageformat": "慎重に申請を確認してください。Spartann は同じ名前で別の連絡先を見つけました。<reviewRequestLink>申請を確認する</reviewRequestLink>",
     "description": "Shown in the timeline warning when you have a message request from someone with the same name as someone else"
   },
   "icu:ContactSpoofing__same-name-in-group--link": {
@@ -5165,7 +5165,7 @@
     "description": "Header in the captcha dialog"
   },
   "icu:CaptchaDialog__first-paragraph": {
-    "messageformat": "Signalが迷惑メッセージを回避するために、認証を完了していください。",
+    "messageformat": "Spartannが迷惑メッセージを回避するために、認証を完了していください。",
     "description": "First paragraph in the captcha dialog"
   },
   "icu:CaptchaDialog__second-paragraph": {
@@ -5685,7 +5685,7 @@
     "description": "Title for the generate link previews setting"
   },
   "icu:Preferences__link-previews--description": {
-    "messageformat": "この設定の変更は、スマートフォン版Signalの設定 > チャットから行ってください",
+    "messageformat": "この設定の変更は、スマートフォン版Spartannの設定 > チャットから行ってください",
     "description": "Description for the generate link previews setting"
   },
   "icu:Preferences--advanced": {
@@ -5705,7 +5705,7 @@
     "description": "Number of contacts blocked plural"
   },
   "icu:Preferences__privacy--description": {
-    "messageformat": "これらの設定の変更は、スマートフォン版Signalの 設定 > チャット から行ってください。",
+    "messageformat": "これらの設定の変更は、スマートフォン版Spartannの 設定 > チャット から行ってください。",
     "description": "Description for the 'who can do X' setting"
   },
   "icu:Preferences__pnp__row--title": {
@@ -5713,7 +5713,7 @@
     "description": "Title of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__row--body": {
-    "messageformat": "あなたの電話番号を見ることができる人と、Signalであなたに連絡できる人を選択してください。",
+    "messageformat": "あなたの電話番号を見ることができる人と、Spartannであなたに連絡できる人を選択してください。",
     "description": "Body of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__sharing--title": {
@@ -5721,11 +5721,11 @@
     "description": "Title for the phone number sharing setting row"
   },
   "icu:Preferences__pnp__sharing--description--everyone": {
-    "messageformat": "あなたの電話番号は、メッセージを送信したすべての相手とグループに表示されます。連絡先にあなたの電話番号がある人にも、Signalで表示されます。",
+    "messageformat": "あなたの電話番号は、メッセージを送信したすべての相手とグループに表示されます。連絡先にあなたの電話番号がある人にも、Spartannで表示されます。",
     "description": "Description for the phone number sharing setting row when the value is Everyone"
   },
   "icu:Preferences__pnp__sharing--description--nobody": {
-    "messageformat": "あなたの電話番号は、誰のSignalにも表示されません。",
+    "messageformat": "あなたの電話番号は、誰のSpartannにも表示されません。",
     "description": "Description for the phone number sharing setting row when the value is Nobody"
   },
   "icu:Preferences__pnp--page-title": {
@@ -5745,11 +5745,11 @@
     "description": "Title for the phone number discoverability setting row"
   },
   "icu:Preferences__pnp__discoverability--description--everyone": {
-    "messageformat": "あなたの電話番号を連絡先に登録している人には、あなたがSignalの連絡先として表示されます。他のユーザーが新しいチャットまたはグループを開始すると、あなたの電話番号であなたに連絡できるようになります。",
+    "messageformat": "あなたの電話番号を連絡先に登録している人には、あなたがSpartannの連絡先として表示されます。他のユーザーが新しいチャットまたはグループを開始すると、あなたの電話番号であなたに連絡できるようになります。",
     "description": "Description for the phone number discoverability setting row wth the value is everyone"
   },
   "icu:Preferences__pnp__discoverability--description--nobody": {
-    "messageformat": "Signal上では誰にもあなたに連絡する電話番号がわかりません。",
+    "messageformat": "Spartann上では誰にもあなたに連絡する電話番号がわかりません。",
     "description": "Description for the phone number discoverability setting row wth the value is nobody"
   },
   "icu:Preferences__pnp__discoverability__everyone": {
@@ -5837,16 +5837,16 @@
     "description": "Button to set language preference"
   },
   "icu:Preferences__LanguageModal__Restart__Title": {
-    "messageformat": "適用するにはSignalを再起動します",
-    "description": "Title for restart Signal modal to apply language changes"
+    "messageformat": "適用するにはSpartannを再起動します",
+    "description": "Title for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Description": {
     "messageformat": "言語を変更するには、アプリを再起動する必要があります。",
-    "description": "Description for restart Signal modal to apply language changes"
+    "description": "Description for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Button": {
     "messageformat": "再起動",
-    "description": "Button to restart Signal to apply language changes"
+    "description": "Button to restart Spartann to apply language changes"
   },
   "icu:DialogUpdate--version-available": {
     "messageformat": "バージョン{version}へのアップデートがあります",
@@ -5865,7 +5865,7 @@
     "description": "The title of update dialog on install screen when user OS is unsupported"
   },
   "icu:InstallScreenUpdateDialog--auto-update__body": {
-    "messageformat": "Signal を引き続きご利用いただくには、最新バージョンにアップデートする必要があります。",
+    "messageformat": "Spartann を引き続きご利用いただくには、最新バージョンにアップデートする必要があります。",
     "description": "The body of update dialog on install screen when auto update is downloaded and available."
   },
   "icu:InstallScreenUpdateDialog--manual-update__action": {
@@ -5873,15 +5873,15 @@
     "description": "The text of a confirmation button in update dialog on install screen when manual update is ready to be downloaded."
   },
   "icu:InstallScreenUpdateDialog--downloaded__body": {
-    "messageformat": "アップデートのインストール完了には Signal の再起動が必要です。",
+    "messageformat": "アップデートのインストール完了には Spartann の再起動が必要です。",
     "description": "The body of the update dialog on install screen when manual update was downloaded."
   },
   "icu:InstallScreenUpdateDialog--cannot-update__body": {
-    "messageformat": "Signal Desktop はアップデートに失敗しましたが、ご利用可能な新しいバージョンがあります。{downloadUrl} へアクセスして新しいバージョンを手動でインストールしてから、サポートへ連絡するか、この問題についてのバグを報告してください。",
+    "messageformat": "Spartann Desktop はアップデートに失敗しましたが、ご利用可能な新しいバージョンがあります。{downloadUrl} へアクセスして新しいバージョンを手動でインストールしてから、サポートへ連絡するか、この問題についてのバグを報告してください。",
     "description": "The body of the update dialog on install screen when update cannot be installed."
   },
   "icu:NSIS__retry-dialog--first-line": {
-    "messageformat": "Signalを終了できません。",
+    "messageformat": "Spartannを終了できません。",
     "description": "First line of the dialog displayed when Windows installer can't close application automatically and needs user intervention to complete the installation."
   },
   "icu:NSIS__retry-dialog--second-line": {
@@ -5901,15 +5901,15 @@
     "description": "Displayed when Windows installer cannot uninstall the old application"
   },
   "icu:NSIS__semver-downgrade": {
-    "messageformat": "Signal の新しいバージョンがすでにインストールされています。本当にインストールしますか？",
-    "description": "A text of the dialog displayed when user tries to overwrite Signal installation with an older version."
+    "messageformat": "Spartann の新しいバージョンがすでにインストールされています。本当にインストールしますか？",
+    "description": "A text of the dialog displayed when user tries to overwrite Spartann installation with an older version."
   },
   "icu:CrashReportDialog__title": {
-    "messageformat": "Signalがクラッシュしました",
+    "messageformat": "Spartannがクラッシュしました",
     "description": "A title of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__body": {
-    "messageformat": "Signalがクラッシュ後に再起動しました。クラッシュレポートを提出いただくと、Signalの問題の調査に役立てられます。",
+    "messageformat": "Spartannがクラッシュ後に再起動しました。クラッシュレポートを提出いただくとSpartananの問題の調査に役立てられます。",
     "description": "The body of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__submit": {
@@ -6108,29 +6108,29 @@
     "messageformat": "メイン端末で、この決済状況を確認します",
     "description": "Payment event notification check device label"
   },
-  "icu:SignalConnectionsModal__title": {
-    "messageformat": "Signalコネクション",
-    "description": "The phrase/term: 'Signal Connections'"
+  "icu:SpartannConnectionsModal__title": {
+    "messageformat": "Spartannコネクション",
+    "description": "The phrase/term: 'Spartann Connections'"
   },
-  "icu:SignalConnectionsModal__header": {
+  "icu:SpartannConnectionsModal__header": {
     "messageformat": "{connections}は、次のいずれかによってあなたが信頼できると判断した人たちです。",
-    "description": "The beginning sentence to list the different ways a signal connection is formed"
+    "description": "The beginning sentence to list the different ways a Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--1": {
+  "icu:SpartannConnectionsModal__bullet--1": {
     "messageformat": "チャットを開始する",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--2": {
+  "icu:SpartannConnectionsModal__bullet--2": {
     "messageformat": "メッセージ申請を承認しています",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--3": {
+  "icu:SpartannConnectionsModal__bullet--3": {
     "messageformat": "それらをシステムの連絡先に含める",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__footer": {
+  "icu:SpartannConnectionsModal__footer": {
     "messageformat": "あなたのコネクションの人たちは、あなたの名前や写真を見ることができ、あなたが非表示にしない限り「マイストーリー」への投稿を見ることができます。",
-    "description": "Additional information about signal connections and the stories they can see"
+    "description": "Additional information about Spartann connections and the stories they can see"
   },
   "icu:Stories__title": {
     "messageformat": "ストーリー",
@@ -6289,8 +6289,8 @@
     "description": "Modal title when hiding people from my stories"
   },
   "icu:StoriesSettings__mine__all--label": {
-    "messageformat": "すべてのSignalコネクション",
-    "description": "Input label to describe all signal connections"
+    "messageformat": "すべてのSpartannコネクション",
+    "description": "Input label to describe all Spartann connections"
   },
   "icu:StoriesSettings__mine__all--description": {
     "messageformat": "すべてのコネクションと共有",
@@ -6329,7 +6329,7 @@
     "description": "Label of view receipts checkbox in story settings"
   },
   "icu:StoriesSettings__view-receipts--description": {
-    "messageformat": "この設定の変更は、モバイル端末でSignalアプリを開き、設定 > ストーリーから行ってください",
+    "messageformat": "この設定の変更は、モバイル端末でSpartannアプリを開き、設定 > ストーリーから行ってください",
     "description": "Description of how view receipts can be changed in story settings"
   },
   "icu:GroupStorySettingsModal__members_title": {
@@ -6409,7 +6409,7 @@
     "description": "Modal title for setting privacy for My Story"
   },
   "icu:SendStoryModal__privacy-disclaimer--link": {
-    "messageformat": "ストーリーを閲覧できる Signal コネクションを選んでください。これはプライバシー設定でいつでも変更できます。<learnMoreLink>さらに詳しく。</learnMoreLink>",
+    "messageformat": "ストーリーを閲覧できる Spartann コネクションを選んでください。これはプライバシー設定でいつでも変更できます。<learnMoreLink>さらに詳しく。</learnMoreLink>",
     "description": "Disclaimer on how changes to story settings work"
   },
   "icu:SendStoryModal__delete-story": {
@@ -6425,11 +6425,11 @@
     "description": "Alert body for groups that non-admins cannot send stories to"
   },
   "icu:SendStoryModal__my-stories-description-all": {
-    "messageformat": "{viewersCount, plural, other {すべてのSignalコネクション · {viewersCount,number} 人の閲覧者}}",
+    "messageformat": "{viewersCount, plural, other {すべてのSpartannコネクション · {viewersCount,number} 人の閲覧者}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when not exluding anyone"
   },
   "icu:SendStoryModal__my-stories-description-excluding": {
-    "messageformat": "{excludedCount, plural, other {すべてのSignalコネクション　{excludedCount,number} 人を除く}}",
+    "messageformat": "{excludedCount, plural, other {すべてのSpartannコネクション　{excludedCount,number} 人を除く}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when excluding some"
   },
   "icu:SendStoryModal__private-story-description": {
@@ -6517,7 +6517,7 @@
     "description": "Context menu item to help debugging"
   },
   "icu:StoryViewsNRepliesModal__read-receipts-off": {
-    "messageformat": "閲覧済を有効にすると、誰があなたのストーリーを閲覧したかわかります。モバイル端末でSignalアプリを開き、設定 > ストーリーの順に移動します。",
+    "messageformat": "閲覧済を有効にすると、誰があなたのストーリーを閲覧したかわかります。モバイル端末でSpartannアプリを開き、設定 > ストーリーの順に移動します。",
     "description": "Instructions on how to enable read receipts"
   },
   "icu:StoryViewsNRepliesModal__no-replies": {
@@ -6793,7 +6793,7 @@
     "description": "Text of the confirmation dialog shown on username link error"
   },
   "icu:UsernameOnboardingModalBody__title": {
-    "messageformat": "Signalユーザー名を設定する",
+    "messageformat": "Spartannユーザー名を設定する",
     "description": "Title of username onboarding modal"
   },
   "icu:UsernameOnboardingModalBody__row__number": {
@@ -6817,15 +6817,15 @@
     "description": "Text of the primary button on username onboarding modal"
   },
   "icu:UnsupportedOSWarningDialog__body": {
-    "messageformat": "Signal desktopは、まもなくお使いのコンピュータの{OS}バージョンのサポートを終了します。Signalを引き続き利用するには、{expirationDate}までにコンピュ―タのオペレーティングシステムを更新してください。<learnMoreLink>詳しく見る</learnMoreLink>",
+    "messageformat": "Spartann desktopは、まもなくお使いのコンピュータの{OS}バージョンのサポートを終了しますSpartananを引き続き利用するには、{expirationDate}までにコンピュ―タのオペレーティングシステムを更新してください。<learnMoreLink>詳しく見る</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorDialog__body": {
-    "messageformat": "このコンピュータではSignal desktopは動作しなくなりました。Signal desktopを再びご利用になる場合は、お使いのコンピュータのバージョン{OS}をアップデートしてください。<learnMoreLink>詳しく見る</learnMoreLink>",
+    "messageformat": "このコンピュータではSpartann desktopは動作しなくなりましたSpartanan desktopを再びご利用になる場合は、お使いのコンピュータのバージョン{OS}をアップデートしてください。<learnMoreLink>詳しく見る</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorToast": {
-    "messageformat": "このコンピュータではSignal desktopは動作しなくなりました。Signal desktopを再びご利用になる場合は、お使いのコンピュータのバージョン{OS}をアップデートしてください。",
+    "messageformat": "このコンピュータではSpartann desktopは動作しなくなりましたSpartanan desktopを再びご利用になる場合は、お使いのコンピュータのバージョン{OS}をアップデートしてください。",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:MessageMetadata__edited": {
@@ -6957,7 +6957,7 @@
     "description": "Title for the whats new modal"
   },
   "icu:WhatsNew__bugfixes": {
-    "messageformat": "Signalをスムーズに動作させるための微調整とバグ修正を行いました。",
+    "messageformat": "Spartannをスムーズに動作させるための微調整とバグ修正を行いました。",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--1": {
@@ -6981,11 +6981,11 @@
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--6": {
-    "messageformat": "細かな微調整、バグ修正、パフォーマンスの向上。 Signalをご利用いただきありがとうございます。",
+    "messageformat": "細かな微調整、バグ修正、パフォーマンスの向上。 Spartannをご利用いただきありがとうございます。",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__v6.39--0": {
-    "messageformat": "システム設定を変更することなく、Signalで選択した言語を変更できるようになりました（Signalの設定 > デザイン > 言語）。"
+    "messageformat": "システム設定を変更することなく、Spartannで選択した言語を変更できるようになりましたSpartananの設定 > デザイン > 言語）。"
   },
   "icu:WhatsNew__v6.39--1": {
     "messageformat": "macOSで通話ロビーに参加した際に、わずかな遅れが発生することがあった問題を解消しました。"

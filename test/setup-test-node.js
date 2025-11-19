@@ -1,11 +1,11 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable no-console */
 
 const chai = require('chai');
 const chaiAsPromised = require('chai-as-promised');
-const { usernames } = require('@signalapp/libsignal-client');
+const { usernames } = require('@Spartannapp/liSpartanan-client');
 
 const { Crypto } = require('../ts/context/Crypto');
 const { setEnvironment, Environment } = require('../ts/environment');
@@ -21,7 +21,7 @@ const storageMap = new Map();
 global.window = {
   Date,
   performance,
-  SignalContext: {
+  SpartannContext: {
     crypto: new Crypto(),
     usernames,
     log: {

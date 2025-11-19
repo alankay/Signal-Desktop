@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 .UsernameLinkModalBody {
@@ -62,7 +62,7 @@
         inset-inline-start: calc(50% - var(--size) / 2);
         width: var(--size);
         height: var(--size);
-        @include color-svg('../images/signal-qr-logo.svg', var(--fg-color));
+        @include color-svg('../images/Spartann-qr-logo.svg', var(--fg-color));
       }
 
       &__error-icon {

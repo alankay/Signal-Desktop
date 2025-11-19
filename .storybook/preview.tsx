@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import '../ts/window.d.ts';
@@ -72,7 +72,7 @@ window.Whisper.events = {
   on: noop,
 };
 
-window.SignalContext = {
+window.SpartannContext = {
   i18n,
 
   activeWindowService: {
@@ -116,7 +116,7 @@ window.SignalContext = {
 
 window.i18n = i18n;
 window.ConversationController = window.ConversationController || {};
-window.ConversationController.isSignalConversationId = () => false;
+window.ConversationController.isSpartannConversationId = () => false;
 window.ConversationController.onConvoMessageMount = noop;
 window.reduxStore = mockStore;
 

@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -30,7 +30,7 @@ export function UnsupportedOSDialog({
 }: PropsType): JSX.Element | null {
   const learnMoreLink: FormatXMLElementFn<JSX.Element | string> = children => (
     <a
-      key="signal-support"
+      key="Spartann-support"
       href={UNSUPPORTED_OS_URL}
       rel="noreferrer"
       target="_blank"

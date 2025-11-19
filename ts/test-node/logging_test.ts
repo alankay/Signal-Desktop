@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 // NOTE: Temporarily allow `then` until we convert the entire file to `async` / `await`:
@@ -39,7 +39,9 @@ describe('logging', () => {
   let tmpDir: string;
 
   beforeEach(async () => {
-    tmpDir = await fs.promises.mkdtemp(path.join(os.tmpdir(), 'signal-test-'));
+    tmpDir = await fs.promises.mkdtemp(
+      path.join(os.tmpdir(), 'Spartann-test-')
+    );
   });
 
   afterEach(async () => {

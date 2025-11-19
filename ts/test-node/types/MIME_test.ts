@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -37,7 +37,7 @@ describe('MIME', () => {
 
   describe('isLongMessage', () => {
     it('returns true for long messages', () => {
-      assert.isTrue(MIME.isLongMessage('text/x-signal-plain'));
+      assert.isTrue(MIME.isLongMessage('text/x-Spartann-plain'));
     });
 
     it('returns true for other content types', () => {

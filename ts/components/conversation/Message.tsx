@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable react/jsx-pascal-case */
@@ -554,7 +554,7 @@ export class Message extends React.PureComponent<Props, State> {
         status === 'viewed')
     ) {
       const delta = Date.now() - timestamp;
-      window.SignalCI?.handleEvent('message:send-complete', {
+      window.SpartannCI?.handleEvent('message:send-complete', {
         timestamp,
         delta,
       });
@@ -1713,7 +1713,7 @@ export class Message extends React.PureComponent<Props, State> {
         isIncoming={direction === 'incoming'}
         i18n={i18n}
         onClick={() => {
-          const signalAccount =
+          const SpartannAccount =
             contact.firstNumber && contact.serviceId
               ? {
                   phoneNumber: contact.firstNumber,
@@ -1725,7 +1725,7 @@ export class Message extends React.PureComponent<Props, State> {
             type: PanelType.ContactDetails,
             args: {
               contact,
-              signalAccount,
+              SpartannAccount,
             },
           });
         }}
@@ -2548,7 +2548,7 @@ export class Message extends React.PureComponent<Props, State> {
     }
 
     if (contact) {
-      const signalAccount =
+      const SpartannAccount =
         contact.firstNumber && contact.serviceId
           ? {
               phoneNumber: contact.firstNumber,
@@ -2559,7 +2559,7 @@ export class Message extends React.PureComponent<Props, State> {
         type: PanelType.ContactDetails,
         args: {
           contact,
-          signalAccount,
+          SpartannAccount,
         },
       });
 

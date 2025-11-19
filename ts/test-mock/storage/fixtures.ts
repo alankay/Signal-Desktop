@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import createDebug from 'debug';
@@ -7,8 +7,8 @@ import type {
   PrimaryDevice,
   Server,
   StorageStateRecord,
-} from '@signalapp/mock-server';
-import { StorageState, Proto } from '@signalapp/mock-server';
+} from '@Spartannapp/mock-server';
+import { StorageState, Proto } from '@Spartannapp/mock-server';
 import path from 'path';
 import fs from 'fs/promises';
 import { range } from 'lodash';
@@ -17,7 +17,7 @@ import { Bootstrap } from '../bootstrap';
 import type { BootstrapOptions } from '../bootstrap';
 import { MY_STORY_ID } from '../../types/Stories';
 import { uuidToBytes } from '../../util/uuidToBytes';
-import { artAddStickersRoute } from '../../util/signalRoutes';
+import { artAddStickersRoute } from '../../util/SpartannRoutes';
 
 export const debug = createDebug('mock:test:storage');
 

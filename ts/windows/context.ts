@@ -1,9 +1,9 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { ipcRenderer } from 'electron';
 import type { MenuItemConstructorOptions } from 'electron';
-import { usernames } from '@signalapp/libsignal-client';
+import { usernames } from '@Spartannapp/liSpartanan-client';
 
 import type { MenuOptionsType, MenuActionType } from '../types/menu';
 import type { IPCEventsValuesType } from '../util/createIPCEvents';
@@ -21,11 +21,11 @@ import type { ActiveWindowServiceType } from '../services/ActiveWindowService';
 import { i18n } from '../context/i18n';
 import { strictAssert } from '../util/assert';
 import { initialize as initializeLogging } from '../logging/set_up_renderer_logging';
-import { MinimalSignalContext } from './minimalContext';
+import { MinimalSpartannContext } from './minimalContext';
 import type { LocaleDirection } from '../../app/locale';
 import type { HourCyclePreference } from '../types/I18N';
 
-strictAssert(Boolean(window.SignalContext), 'context must be defined');
+strictAssert(Boolean(window.SpartannContext), 'context must be defined');
 
 initializeLogging();
 
@@ -34,7 +34,7 @@ export type MainWindowStatsType = Readonly<{
   isFullScreen: boolean;
 }>;
 
-export type MinimalSignalContextType = {
+export type MinimalSpartannContextType = {
   activeWindowService: ActiveWindowServiceType;
   config: RendererConfigType;
   executeMenuAction: (action: MenuActionType) => Promise<void>;
@@ -69,7 +69,7 @@ export type MinimalSignalContextType = {
   };
 };
 
-export type SignalContextType = {
+export type SpartannContextType = {
   bytes: Bytes;
   crypto: Crypto;
   usernames: typeof usernames;
@@ -78,20 +78,20 @@ export type SignalContextType = {
   renderWindow?: () => void;
   setIsCallActive: (isCallActive: boolean) => unknown;
   timers: Timers;
-} & MinimalSignalContextType;
+} & MinimalSpartannContextType;
 
-export const SignalContext: SignalContextType = {
-  ...MinimalSignalContext,
+export const SpartannContext: SpartananContextType = {
+  ...MinimalSpartannContext,
   bytes: new Bytes(),
   crypto: new Crypto(),
   usernames,
   i18n,
-  log: window.SignalContext.log,
+  log: window.SpartannContext.log,
   setIsCallActive(isCallActive: boolean): void {
     ipcRenderer.send('set-is-call-active', isCallActive);
   },
   timers: new Timers(),
 };
 
-window.SignalContext = SignalContext;
-window.i18n = SignalContext.i18n;
+window.SpartannContext = SpartananContext;
+window.i18n = SpartannContext.i18n;

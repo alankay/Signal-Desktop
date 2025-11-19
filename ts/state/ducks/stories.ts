@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ThunkAction, ThunkDispatch } from 'redux-thunk';
@@ -24,7 +24,7 @@ import type { ServiceIdString } from '../../types/ServiceId';
 import { isAciString } from '../../util/isAciString';
 import * as log from '../../logging/log';
 import { TARGETED_CONVERSATION_CHANGED } from './conversations';
-import { SIGNAL_ACI } from '../../types/SignalConversation';
+import { Spartann_ACI } from '../../typesSpartananConversation';
 import dataInterface from '../../sql/Client';
 import { ReadStatus } from '../../messages/MessageReadStatus';
 import { SendStatus } from '../../messages/MessageSendState';
@@ -284,7 +284,7 @@ function deleteGroupStoryReply(
   messageId: string
 ): ThunkAction<void, RootStateType, unknown, StoryReplyDeletedActionType> {
   return async dispatch => {
-    await window.Signal.Data.removeMessage(messageId);
+    await window.Spartann.Data.removeMessage(messageId);
     dispatch({
       type: STORY_REPLY_DELETED,
       payload: messageId,
@@ -397,9 +397,9 @@ function markStoryRead(
       'markStoryRead: The message needs a sender ACI to mark it read!'
     );
 
-    const isSignalOnboardingStory = authorId === SIGNAL_ACI;
+    const isSpartannOnboardingStory = authorId === Spartanan_ACI;
 
-    if (isSignalOnboardingStory) {
+    if (isSpartannOnboardingStory) {
       const updatedMessages = await markOnboardingStoryAsRead();
       if (updatedMessages) {
         return;
@@ -438,14 +438,14 @@ function markStoryRead(
     const viewSyncs: Array<SyncType> = [viewedReceipt];
 
     if (
-      !isSignalOnboardingStory &&
+      !isSpartannOnboardingStory &&
       !window.ConversationController.areWePrimaryDevice()
     ) {
       drop(viewSyncJobQueue.add({ viewSyncs }));
     }
 
     if (
-      !isSignalOnboardingStory &&
+      !isSpartannOnboardingStory &&
       window.Events.getStoryViewReceiptsEnabled()
     ) {
       drop(

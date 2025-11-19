@@ -1,9 +1,9 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-package signalservice;
+package spartanservice;
 
-option java_package = "org.whispersystems.libsignal.protocol";
+option java_package = "org.whispersystems.libspartan.protocol";
 option java_outer_classname = "WhisperProtos";
 
 message ServerCertificate {

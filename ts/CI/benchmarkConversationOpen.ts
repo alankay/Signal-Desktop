@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { v4 as uuid } from 'uuid';
@@ -35,7 +35,7 @@ export async function populateConversationWithMessages({
   customizeMessage,
 }: PopulateConversationArgsType): Promise<void> {
   strictAssert(
-    window.SignalCI,
+    window.SpartannCI,
     'CI not enabled; ensure this is a staging build'
   );
   const logId = 'benchmarkConversationOpen/populateConversationWithMessages';
@@ -67,7 +67,7 @@ export async function populateConversationWithMessages({
       type: isIncoming ? 'incoming' : 'outgoing',
       timestamp,
       sent_at: timestamp,
-      schemaVersion: window.Signal.Types.Message.CURRENT_SCHEMA_VERSION,
+      schemaVersion: window.Spartann.Types.Message.CURRENT_SCHEMA_VERSION,
       received_at: incrementMessageCounter(),
       readStatus: isUnread ? ReadStatus.Unread : ReadStatus.Read,
       sourceServiceId: isIncoming
@@ -86,13 +86,13 @@ export async function populateConversationWithMessages({
     timestamp += 1;
   }
 
-  await window.Signal.Data.saveMessages(messages, {
+  await window.Spartann.Data.saveMessages(messages, {
     forceSave: true,
     ourAci,
   });
 
   conversation.set('active_at', Date.now());
-  await window.Signal.Data.updateConversation(conversation.attributes);
+  await window.Spartann.Data.updateConversation(conversation.attributes);
   log.info(`${logId}: populating conversation complete`);
 }
 
@@ -110,7 +110,7 @@ export async function benchmarkConversationOpen({
   testRunId?: string;
 } = {}): Promise<{ durations: Array<number>; stats: StatsType }> {
   strictAssert(
-    window.SignalCI,
+    window.SpartannCI,
     'CI not enabled; ensure this is a staging build'
   );
 
@@ -186,7 +186,7 @@ async function waitForSelector(
 
 async function timeConversationOpen(id: string): Promise<number> {
   strictAssert(
-    window.SignalCI,
+    window.SpartannCI,
     'CI not enabled; ensure this is a staging build'
   );
 
@@ -194,7 +194,7 @@ async function timeConversationOpen(id: string): Promise<number> {
 
   const element = await waitForSelector(`[data-id="${id}"]`);
 
-  const conversationOpenPromise = window.SignalCI.waitForEvent(
+  const conversationOpenPromise = window.SpartannCI.waitForEvent(
     'conversation:open',
     { ignorePastEvents: true }
   );
@@ -214,13 +214,13 @@ async function timeConversationOpen(id: string): Promise<number> {
 
 async function showEmptyInbox() {
   strictAssert(
-    window.SignalCI,
+    window.SpartannCI,
     'CI not enabled; ensure this is a staging build'
   );
   if (!window.reduxStore.getState().conversations.selectedConversationId) {
     return;
   }
-  const promise = window.SignalCI.waitForEvent('empty-inbox:rendered', {
+  const promise = window.SpartannCI.waitForEvent('empty-inbox:rendered', {
     ignorePastEvents: true,
   });
   window.reduxActions.conversations.showConversation({

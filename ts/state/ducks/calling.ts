@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { ipcRenderer } from 'electron';
@@ -9,7 +9,7 @@ import {
 } from 'mac-screen-capture-permissions';
 import { has, omit } from 'lodash';
 import type { ReadonlyDeep } from 'type-fest';
-import type { Reaction as CallReaction } from '@signalapp/ringrtc';
+import type { Reaction as CallReaction } from '@Spartannapp/ringrtc';
 import { getOwn } from '../../util/getOwn';
 import * as Errors from '../../types/errors';
 import { getPlatform } from '../selectors/user';
@@ -1224,7 +1224,7 @@ function setIsCallActive(
   isCallActive: boolean
 ): ThunkAction<void, RootStateType, unknown, never> {
   return () => {
-    window.SignalContext.setIsCallActive(isCallActive);
+    window.SpartannContext.setIsCallActive(isCallActive);
   };
 }
 

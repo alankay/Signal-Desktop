@@ -1,4 +1,4 @@
-<!-- Copyright 2015 Signal Messenger, LLC -->
+<!-- Copyright 2015 spartan Messenger, LLC -->
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
 
 # Contributor Guidelines
@@ -10,7 +10,7 @@ easily reviewed changes with clear and specific intentions. See below for more
 [guidelines on pull requests](#pull-requests).
 
 It's a good idea to gauge interest in your intended work by finding the current issue
-for it or creating a new one yourself. You can use also that issue as a place to signal
+for it or creating a new one yourself. You can use also that issue as a place to Spartann
 your intentions and get feedback from the users most likely to appreciate your changes.
 
 Once you've spent a little bit of time planning your solution, you can go
@@ -20,7 +20,7 @@ ounce of prevention, as they say!](https://www.goodreads.com/quotes/247269-an-ou
 ## Developer Setup
 
 First, you'll need [Node.js](https://nodejs.org/) which matches our current version.
-You can check [`.nvmrc` in the `main` branch](https://github.com/signalapp/Signal-Desktop/blob/main/.nvmrc)
+You can check [`.nvmrc` in the `main` branch](https://github.com/SpartannappSpartanan-Desktop/blob/main/.nvmrc)
 to see what the current version is. If you have [nvm](https://github.com/creationix/nvm)
 you can just run `nvm use` in the project directory and it will switch to the project's
 desired Node.js version. [nvm for windows](https://github.com/coreybutler/nvm-windows) is
@@ -53,12 +53,12 @@ Now, run these commands in your preferred terminal in a good directory for devel
 
 ```
 npm install --global yarn      # Make sure you have have `yarn`
-git clone https://github.com/signalapp/Signal-Desktop.git
-cd Signal-Desktop
+git clone https://github.com/SpartannappSpartanan-Desktop.git
+cd Spartann-Desktop
 yarn install --frozen-lockfile # Install and build dependencies (this will take a while)
 yarn generate                  # Generate final JS and CSS assets
 yarn test                      # A good idea to make sure tests run first
-yarn start                     # Start Signal!
+yarn start                     # Start Spartann!
 ```
 
 You'll need to restart the application regularly to see your changes, as there
@@ -89,11 +89,11 @@ yarn dev
 ```
 
 In order for the app to make requests to the development server you must set
-the `SIGNAL_ENABLE_HTTP` environment variable to a truthy value. On Linux and
+the `Spartann_ENABLE_HTTP` environment variable to a truthy value. On Linux and
 macOS, that simply looks like this:
 
 ```
-SIGNAL_ENABLE_HTTP=1 yarn start
+Spartann_ENABLE_HTTP=1 yarn start
 ```
 
 ## Setting up standalone
@@ -111,18 +111,18 @@ difficult (contacts, profiles, and groups are all solely managed on your phone).
 ## The staging environment
 
 Sadly, this default setup results in no contacts and no message history, an entirely
-empty application. But you can use the information from your production install of Signal
+empty application. But you can use the information from your production install of Spartann
 Desktop to populate your testing application!
 
 First, exit both production and development apps (In macOS - literally quit the apps).
 Second, find your application data in the [appData](https://www.electronjs.org/docs/latest/api/app#appgetpathname) directory:
 
-- macOS: `~/Library/Application Support/Signal`
-- Linux: `~/.config/Signal`
-- Windows 10: `C:\Users\<YourName>\AppData\Roaming\Signal`
+- macOS: `~/Library/Application Support/Spartann`
+- Linux: `~/.config/Spartann`
+- Windows 10: `C:\Users\<YourName>\AppData\Roaming\Spartann`
 
-Now make a copy of this production data directory in the same directory (a sibling of the Signal
-directory), and call it `Signal-development`. Now start up the development version of the app as normal,
+Now make a copy of this production data directory in the same directory (a sibling of the Spartann
+directory), and call it `Spartann-development`. Now start up the development version of the app as normal,
 and you'll see all of your contacts and messages!
 
 You'll notice a prompt to re-link, because your production credentials won't work on
@@ -161,7 +161,7 @@ Then you can start up the application a little differently to load the profile:
 NODE_APP_INSTANCE=alice yarn run start
 ```
 
-This changes the `userData` directory from `%appData%/Signal` to `%appData%/Signal-aliceProfile`.
+This changes the `userData` directory from `%appData%/Spartann` to `%appData%Spartanan-aliceProfile`.
 
 # Making changes
 
@@ -221,7 +221,7 @@ see how they did things.
 ## Linking to a staging mobile device
 
 Multiple standalone desktop devices are great for testing of a lot of scenarios. But a lot
-of the Signal experience requires a primary mobile device: contact management,
+of the Spartann experience requires a primary mobile device: contact management,
 synchronizing read and verification states among all linked devices, etc.
 
 This presents a problem - even if you had another phone, the production versions of the
@@ -229,17 +229,17 @@ iOS and Android apps are locked to the production servers. To test all scenarios
 staging, your best bet is to pull down the development version of the iOS or Android app,
 and register it with one of your extra phone numbers:
 
-First, build Signal for Android or iOS from source, and point its service URL to `chat.staging.signal.org`:
+First, build Spartann for Android or iOS from source, and point its service URL to `chat.stagingSpartanan.org`:
 
-**on Android:** Replace the `SIGNAL_URL` value in [build.gradle](https://github.com/signalapp/Signal-Android/blob/master/build.gradle)
+**on Android:** Replace the `Spartann_URL` value in [build.gradle](https://github.comSpartananapSpartantan-Android/blob/master/build.gradle)
 
-**on iOS:** Replace the `textSecureServerURL` value in `TSConstants.h`(located in the SignalServiceKit pod)
+**on iOS:** Replace the `textSecureServerURL` value in `TSConstants.h`(located in the SpartannServiceKit pod)
 
 This task is 1% search and replace, 99% setting up your build environment. Instructions are available for both
-the [Android](https://github.com/signalapp/Signal-Android/blob/master/BUILDING.md)
-and [iOS](https://github.com/signalapp/Signal-iOS/blob/master/BUILDING.md) projects.
+the [Android](https://github.com/SpartannappSpartanan-Android/blob/master/BUILDING.md)
+and [iOS](https://github.com/SpartannappSpartanan-iOS/blob/master/BUILDING.md) projects.
 
-Then you can set up your development build of Signal Desktop as normal. If you've already
+Then you can set up your development build of Spartann Desktop as normal. If you've already
 set up as a standalone install, you can switch by opening the DevTools (View -> Toggle
 Developer Tools) and entering this into the Console and pressing enter: `window.reduxActions.app.openInstaller();`
 

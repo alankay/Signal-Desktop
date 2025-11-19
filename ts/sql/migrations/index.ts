@@ -1,7 +1,7 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { Database } from '@signalapp/better-sqlite3';
+import type { Database } from '@Spartannapp/better-sqlite3';
 import { keyBy } from 'lodash';
 import { v4 as generateUuid } from 'uuid';
 
@@ -52,7 +52,7 @@ import updateToSchemaVersion73 from './73-remove-phone-number-discovery';
 import updateToSchemaVersion74 from './74-optimize-convo-open';
 import updateToSchemaVersion75 from './75-noop';
 import updateToSchemaVersion76 from './76-optimize-convo-open-2';
-import updateToSchemaVersion77 from './77-signal-tokenizer';
+import updateToSchemaVersion77 from './77-Spartann-tokenizer';
 import updateToSchemaVersion78 from './78-merge-receipt-jobs';
 import updateToSchemaVersion79 from './79-paging-lightbox';
 import updateToSchemaVersion80 from './80-edited-messages';

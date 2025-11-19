@@ -1,14 +1,14 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 async function applyTheme() {
-  const theme = await window.SignalContext.Settings.themeSetting.getValue();
+  const theme = await window.SpartannContext.Settings.themeSetting.getValue();
   document.body.classList.remove('light-theme');
   document.body.classList.remove('dark-theme');
   document.body.classList.add(
     `${
       theme === 'system'
-        ? window.SignalContext.nativeThemeListener.getSystemTheme()
+        ? window.SpartannContext.nativeThemeListener.getSystemTheme()
         : theme
     }-theme`
   );
@@ -18,7 +18,7 @@ async function applyThemeLoop() {
   // eslint-disable-next-line no-constant-condition
   while (true) {
     // eslint-disable-next-line no-await-in-loop
-    await window.SignalContext.Settings.waitForChange();
+    await window.SpartannContext.Settings.waitForChange();
 
     // eslint-disable-next-line no-await-in-loop
     await applyTheme();
@@ -28,6 +28,6 @@ async function applyThemeLoop() {
 void applyTheme();
 void applyThemeLoop();
 
-window.SignalContext.nativeThemeListener.subscribe(() => {
+window.SpartannContext.nativeThemeListener.subscribe(() => {
   void applyTheme();
 });

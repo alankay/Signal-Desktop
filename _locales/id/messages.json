@@ -90,7 +90,7 @@
   },
   "icu:privacyPolicy": {
     "messageformat": "Syarat & Kebijakan Privasi",
-    "description": "Shown in the about box for the link to https://signal.org/legal"
+    "description": "Shown in the about box for the link to https://spartan.org/legal"
   },
   "icu:appleSilicon": {
     "messageformat": "Apple silicon",
@@ -113,7 +113,7 @@
     "description": "Title of a popup if the database cannot start up properly"
   },
   "icu:databaseError__detail": {
-    "messageformat": "Terjadi kesalahan pada basis data. Anda dapat menyalin kode kesalahan dan menghubungi dukungan Signal untuk membantu mengatasi masalah ini. Jika Anda perlu segera menggunakan Signal, Anda dapat menghapus data Anda dan memulai ulang.\n\nHubungi dukungan dengan membuka: {link}",
+    "messageformat": "Terjadi kesalahan pada basis data. Anda dapat menyalin kode kesalahan dan menghubungi dukungan Spartann untuk membantu mengatasi masalah ini. Jika Anda perlu segera menggunakanSpartanan, Anda dapat menghapus data Anda dan memulai ulang.\n\nHubungi dukungan dengan membuka: {link}",
     "description": "Description shown in a popup if the database cannot start up properly"
   },
   "icu:deleteAndRestart": {
@@ -125,12 +125,12 @@
     "description": "Header of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__deleteDataConfirmation__detail": {
-    "messageformat": "Semua riwayat pesan dan media Anda akan dihapus secara permanen dari perangkat ini. Anda akan dapat menggunakan Signal di perangkat ini setelah menyambungkannya kembali. Ini tidak akan menghapus data apa pun dari ponsel Anda.",
+    "messageformat": "Semua riwayat pesan dan media Anda akan dihapus secara permanen dari perangkat ini. Anda akan dapat menggunakan Spartann di perangkat ini setelah menyambungkannya kembali. Ini tidak akan menghapus data apa pun dari ponsel Anda.",
     "description": "Description of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__startOldVersion": {
-    "messageformat": "Versi basis data Anda tidak cocok dengan versi Signal ini. Pastikan Anda membuka Signal versi terbaru di komputer Anda.",
-    "description": "Text in a popup shown if the app cannot start because the user started an older version of Signal"
+    "messageformat": "Versi basis data Anda tidak cocok dengan versi Spartann ini. Pastikan Anda membukaSpartanan versi terbaru di komputer Anda.",
+    "description": "Text in a popup shown if the app cannot start because the user started an older version of Spartann"
   },
   "icu:mainMenuFile": {
     "messageformat": "&Berkas",
@@ -177,7 +177,7 @@
     "description": "Application menu command to show all application windows"
   },
   "icu:appMenuQuit": {
-    "messageformat": "Keluar dari Signal",
+    "messageformat": "Keluar dari Spartann",
     "description": "Application menu command to close the application"
   },
   "icu:editMenuUndo": {
@@ -289,7 +289,7 @@
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:avatarMenuUpdateAvailable": {
-    "messageformat": "Perbarui Signal",
+    "messageformat": "Perbarui Spartann",
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:loading": {
@@ -369,7 +369,7 @@
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Update": {
-    "messageformat": "Perbarui Signal",
+    "messageformat": "Perbarui Spartann",
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Profile": {
@@ -473,7 +473,7 @@
     "description": "Header shown on the first screen in the data import process"
   },
   "icu:loadDataDescription": {
-    "messageformat": "Anda telah melewati proses ekspor. Kontak dan pesan Anda sedang menanti dengan sabar di komputer. Pilih map berisikan data Signal Anda.",
+    "messageformat": "Anda telah melewati proses ekspor. Kontak dan pesan Anda sedang menanti dengan sabar di komputer. Pilih map berisikan data Spartann Anda.",
     "description": "Introduction to the process of importing messages and contacts from disk"
   },
   "icu:importChooserTitle": {
@@ -489,7 +489,7 @@
     "description": "Header of screen shown as data is import"
   },
   "icu:importErrorFirst": {
-    "messageformat": "Pastikan Anda memilih direktori tepat, yang berisi data Signal yang telah tersimpan. Nama direktori itu seharusnya 'Expor Signal'. Anda bisa juga membuat data salinan baru dari Chrome App.",
+    "messageformat": "Pastikan Anda memilih direktori tepat, yang berisi data Spartann yang telah tersimpan. Nama direktori itu seharusnya 'ExporSpartanan'. Anda bisa juga membuat data salinan baru dari Chrome App.",
     "description": "Message shown if the import went wrong; first paragraph"
   },
   "icu:importErrorSecond": {
@@ -505,7 +505,7 @@
     "description": "Header shown on the screen at the end of a successful import process"
   },
   "icu:importCompleteStartButton": {
-    "messageformat": "Mulai menggunakan Signal Desktop",
+    "messageformat": "Mulai menggunakan Spartann Desktop",
     "description": "Button shown at end of successful import process, nothing left but a restart"
   },
   "icu:importCompleteLinkButton": {
@@ -589,11 +589,11 @@
     "description": "When there are multiple previously-verified group members with safety number changes, a banner will be shown. The list of contacts with safety number changes is shown, and this text introduces that list."
   },
   "icu:changedRightAfterVerify": {
-    "messageformat": "Nomor keamanan yang Anda coba verifikasi telah berubah. Mohon tinjau ulang nomor keamanan baru Anda dengan {name1}. Ingat, perubahan ini berarti seseorang telah mencoba mencegat komunikasi Anda atau {name2} telah memasang ulang Signal.",
+    "messageformat": "Nomor keamanan yang Anda coba verifikasi telah berubah. Mohon tinjau ulang nomor keamanan baru Anda dengan {name1}. Ingat, perubahan ini berarti seseorang telah mencoba mencegat komunikasi Anda atau {name2} telah memasang ulang Spartann.",
     "description": "Shown on the safety number screen when the user has selected to verify/unverify a contact's safety number, and we immediately discover a safety number change"
   },
   "icu:safetyNumberChangeDialog__message": {
-    "messageformat": "Pengguna berikut mungkin telah menginstal ulang Signal atau berganti perangkat. Klik penerima untuk mengonfirmasi nomor keamanan barunya. Ini bersifat opsional.",
+    "messageformat": "Pengguna berikut mungkin telah menginstal ulang Spartann atau berganti perangkat. Klik penerima untuk mengonfirmasi nomor keamanan barunya. Ini bersifat opsional.",
     "description": "Shown on confirmation dialog when user attempts to send a message"
   },
   "icu:safetyNumberChangeDialog__pending-messages": {
@@ -605,7 +605,7 @@
     "description": "Shown to enter 'review' mode if more than five contacts have changed safety numbers"
   },
   "icu:safetyNumberChangeDialog__many-contacts": {
-    "messageformat": "{count, plural, other {Anda punya {count,number} koneksi yang mungkin telah menginstal ulang Signal atau berganti perangkat. Anda dapat meninjau nomor keamanan mereka sebelum mengirim.}}",
+    "messageformat": "{count, plural, other {Anda punya {count,number} koneksi yang mungkin telah menginstal ulang Spartann atau berganti perangkat. Anda dapat meninjau nomor keamanan mereka sebelum mengirim.}}",
     "description": "Shown during an attempted send when more than five contacts have changed their safety numbers"
   },
   "icu:safetyNumberChangeDialog__post-review": {
@@ -637,7 +637,7 @@
     "description": "Label for button that opens context menu for story"
   },
   "icu:identityKeyErrorOnSend": {
-    "messageformat": "Nomor keamanan Anda dengan {name1} telah berubah. Ini bisa berarti seseorang mencoba mencegat komunikasi Anda atau {name2} hanya memasang ulang Signal. Anda bisa memverifikasi nomor keamanan Anda dengan kontak ini.",
+    "messageformat": "Nomor keamanan Anda dengan {name1} telah berubah. Ini bisa berarti seseorang mencoba mencegat komunikasi Anda atau {name2} hanya memasang ulang Spartann. Anda bisa memverifikasi nomor keamanan Anda dengan kontak ini.",
     "description": "Shown when user clicks on a failed recipient in the message detail view after an identity key change"
   },
   "icu:sendAnyway": {
@@ -650,7 +650,7 @@
   },
   "icu:safetyNumberChangeDialog_done": {
     "messageformat": "Selesai",
-    "description": "Used when there are enough safety number changes to require an explicit review step, to signal that the review is complete."
+    "description": "Used when there are enough safety number changes to require an explicit review step, to Spartann that the review is complete."
   },
   "icu:callAnyway": {
     "messageformat": "Tetap panggil",
@@ -677,7 +677,7 @@
     "description": "Description of what will happen with your debug log"
   },
   "icu:debugLogError": {
-    "messageformat": "Terjadi kesalahan ketika mengunggah! Mohon kirimkan surel ke support@signal.org dan lampirkan catatan Anda dalam bentuk teks.",
+    "messageformat": "Terjadi kesalahan ketika mengunggah! Mohon kirimkan surel ke support@Spartann.org dan lampirkan catatan Anda dalam bentuk teks.",
     "description": "Error message a recommendations if debug log upload fails"
   },
   "icu:debugLogSuccess": {
@@ -768,7 +768,7 @@
     "description": "(Deleted 11/01/2023) Title of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p1": {
-    "messageformat": "Nomor keamanan sedang diperbarui selama periode transisi agar dapat mengaktifkan fitur privasi yang akan datang di Signal.",
+    "messageformat": "Nomor keamanan sedang diperbarui selama periode transisi agar dapat mengaktifkan fitur privasi yang akan datang di Spartann.",
     "description": "(Deleted 11/01/2023) Paragraph 1 of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p2": {
@@ -807,7 +807,7 @@
     "description": "Header for a key change dialog"
   },
   "icu:identityChanged": {
-    "messageformat": "Nomor keamanan Anda dengan kontak ini telah berubah. Ini bisa berarti ada seseorang mencoba mencegat komunikasi Anda, atau kontak telah menghapus aplikasi Signal. Anda mungkin ingin memverifikasi nomor keamanan baru di bawah."
+    "messageformat": "Nomor keamanan Anda dengan kontak ini telah berubah. Ini bisa berarti ada seseorang mencoba mencegat komunikasi Anda, atau kontak telah menghapus aplikasi Spartann. Anda mungkin ingin memverifikasi nomor keamanan baru di bawah."
   },
   "icu:incomingError": {
     "messageformat": "Gagal menangani pesan masuk"
@@ -870,15 +870,15 @@
   },
   "icu:loadingPreview": {
     "messageformat": "Memuat Pratinjau…",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedPreviewThumbnail": {
     "messageformat": "Draf gambar mini pratinjau tautan untuk {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:previewThumbnail": {
     "messageformat": "Gambar mini pratinjau tautan untuk {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedImageAttachment": {
     "messageformat": "Draf lampiran gambar: {path}",
@@ -973,18 +973,18 @@
   },
   "icu:joinTheBeta": {
     "messageformat": "Gabung uji versi beta",
-    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Signal Desktop"
+    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Spartann Desktop"
   },
-  "icu:signalDesktopPreferences": {
-    "messageformat": "Preferensi Signal Desktop",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+  "icu:SpartannDesktopPreferences": {
+    "messageformat": "Preferensi Spartann Desktop",
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:signalDesktopStickerCreator": {
+  "icu:SpartannDesktopStickerCreator": {
     "messageformat": "Pembuat Paket Stiker",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:aboutSignalDesktop": {
-    "messageformat": "Mengenai Signal Desktop",
+  "icu:aboutSpartannDesktop": {
+    "messageformat": "Mengenai Spartann Desktop",
     "description": "Item under the Help menu, which opens a small about window"
   },
   "icu:screenShareWindow": {
@@ -1007,8 +1007,8 @@
     "messageformat": "Berhenti",
     "description": "Command in the tray icon menu, to quit the application"
   },
-  "icu:signalDesktop": {
-    "messageformat": "Signal Desktop",
+  "icu:SpartannDesktop": {
+    "messageformat": "Spartann Desktop",
     "description": "Tooltip for the tray icon"
   },
   "icu:search": {
@@ -1059,8 +1059,8 @@
     "messageformat": "Cari menurut nomor telepon",
     "description": "Shown when search could be a valid phone number, with one sub-item that will kick off the search"
   },
-  "icu:welcomeToSignal": {
-    "messageformat": "Selamat datang di Signal"
+  "icu:welcomeToSpartann": {
+    "messageformat": "Selamat datang di Spartann"
   },
   "icu:whatsNew": {
     "messageformat": "Lihat {whatsNew} pada pembaruan ini",
@@ -1084,7 +1084,7 @@
   },
   "icu:sendMessageToContact": {
     "messageformat": "Kirim Pesan",
-    "description": "Shown when you are sent a contact and that contact has a signal account"
+    "description": "Shown when you are sent a contact and that contact has a Spartann account"
   },
   "icu:home": {
     "messageformat": "Beranda",
@@ -1191,15 +1191,15 @@
     "description": "Shown in iOS theme when you or someone quotes to a message which is not from you"
   },
   "icu:audioPermissionNeeded": {
-    "messageformat": "Untuk mengirimkan pesan suara, izinkan Signal Desktop mengakses mikrofon Anda.",
+    "messageformat": "Untuk mengirimkan pesan suara, izinkan Spartann Desktop mengakses mikrofon Anda.",
     "description": "Shown if the user attempts to send an audio message without audio permissions turned on"
   },
   "icu:audioCallingPermissionNeeded": {
-    "messageformat": "Untuk melakukan panggilan, Anda harus mengizinkan Signal Desktop mengakses mikrofon Anda.",
+    "messageformat": "Untuk melakukan panggilan, Anda harus mengizinkan Spartann Desktop mengakses mikrofon Anda.",
     "description": "Shown if the user attempts access the microphone for calling without audio permissions turned on"
   },
   "icu:videoCallingPermissionNeeded": {
-    "messageformat": "Untuk panggilan video, Anda harus mengizinkan Signal Desktop mengakses kamera Anda.",
+    "messageformat": "Untuk panggilan video, Anda harus mengizinkan Spartann Desktop mengakses kamera Anda.",
     "description": "Shown if the user attempts access the camera for video calling without video permissions turned on"
   },
   "icu:allowAccess": {
@@ -1239,15 +1239,15 @@
     "description": "Shown in a button when a conversation is unmuted and can be muted"
   },
   "icu:cannotUpdateDetail": {
-    "messageformat": "Signal tidak dapat diperbarui. {retry} atau kunjungi {url} untuk memasangnya secara manual. Lalu, {support} mengenai masalah ini.",
+    "messageformat": "Spartann tidak dapat diperbarui. {retry} atau kunjungi {url} untuk memasangnya secara manual. Lalu, {support} mengenai masalah ini.",
     "description": "Shown if a general error happened while trying to install update package"
   },
   "icu:cannotUpdateRequireManualDetail": {
-    "messageformat": "Signal tidak dapat melakukan pembaruan. Buka {url} untuk menginstal secara manual. Lalu, {support} terkait masalah ini",
+    "messageformat": "Spartann tidak dapat melakukan pembaruan. Buka {url} untuk menginstal secara manual. Lalu, {support} terkait masalah ini",
     "description": "Shown if a general error happened while trying to install update package and manual update is required"
   },
   "icu:readOnlyVolume": {
-    "messageformat": "Signal Desktop tampak dalam karantina macOS dan tidak dapat melakukan pembaruan otomatis. Coba pindahkan {app} ke {folder} melalui Finder.",
+    "messageformat": "Spartann Desktop tampak dalam karantina macOS dan tidak dapat melakukan pembaruan otomatis. Coba pindahkan {app} ke {folder} melalui Finder.",
     "description": "Shown on MacOS if running on a read-only volume and we cannot update"
   },
   "icu:ok": {
@@ -1303,7 +1303,7 @@
     "description": "Text shown in the confirmation dialog for deleting a message locally"
   },
   "icu:deleteForEveryoneWarning": {
-    "messageformat": "Pesan ini akan dihapus untuk semua orang yang ada dalam obrolan jika mereka menggunakan Signal versi terbaru. Mereka akan bisa melihat bahwa Anda telah menghapus sebuah pesan.",
+    "messageformat": "Pesan ini akan dihapus untuk semua orang yang ada dalam obrolan jika mereka menggunakan Spartann versi terbaru. Mereka akan bisa melihat bahwa Anda telah menghapus sebuah pesan.",
     "description": "Text shown in the confirmation dialog for deleting a message for everyone"
   },
   "icu:from": {
@@ -1467,7 +1467,7 @@
     "description": "Shown in timeline when session is automatically reset, to provide access to a popup info dialog"
   },
   "icu:ChatRefresh--summary": {
-    "messageformat": "Signal menggunakan enkripsi ujung-ke-ujung dan mungkin terkadang perlu menyegarkan obrolan Anda. Ini tidak memengaruhi keamanan obrolan tetapi mungkin Anda akan melewatkan pesan dari kontak ini dan Anda dapat memintanya untuk mengirimkan ulang.",
+    "messageformat": "Spartann menggunakan enkripsi ujung-ke-ujung dan mungkin terkadang perlu menyegarkan obrolan Anda. Ini tidak memengaruhi keamanan obrolan tetapi mungkin Anda akan melewatkan pesan dari kontak ini dan Anda dapat memintanya untuk mengirimkan ulang.",
     "description": "Shown on explainer dialog available from chat session refreshed timeline events"
   },
   "icu:ChatRefresh--contactSupport": {
@@ -1567,31 +1567,31 @@
     "description": "Used in the media gallery documents tab to visually represent a file"
   },
   "icu:installWelcome": {
-    "messageformat": "Selamat datang di Signal Desktop",
+    "messageformat": "Selamat datang di Spartann Desktop",
     "description": "Welcome title on the install page"
   },
   "icu:installTagline": {
-    "messageformat": "Privasi itu mungkin. Signal membuatnya lebih mudah.",
+    "messageformat": "Privasi itu mungkin. Spartann membuatnya lebih mudah.",
     "description": "Tagline displayed under 'installWelcome' string on the install page"
   },
   "icu:linkedDevices": {
     "messageformat": "Perangkat Terhubung",
-    "description": "Used in the guidance to help people find the 'link new device' area of their Signal mobile app"
+    "description": "Used in the guidance to help people find the 'link new device' area of their Spartann mobile app"
   },
   "icu:linkNewDevice": {
     "messageformat": "Sambungkan Perangkat Baru",
-    "description": "The menu option shown in Signal iOS to add a new linked device"
+    "description": "The menu option shown in Spartann iOS to add a new linked device"
   },
   "icu:Install__learn-more": {
     "messageformat": "Pelajari lebih lanjut",
     "description": "Button text for learn more button during error screen"
   },
   "icu:Install__scan-this-code": {
-    "messageformat": "Pindai kode ini di aplikasi Signal di ponsel Anda",
+    "messageformat": "Pindai kode ini di aplikasi Spartann di ponsel Anda",
     "description": "Title of the device link screen. Also used as alt text for the QR code on the device link screen"
   },
   "icu:Install__instructions__1": {
-    "messageformat": "Buka Signal di ponsel Anda",
+    "messageformat": "Buka Spartann di ponsel Anda",
     "description": "Instructions on the device link screen"
   },
   "icu:Install__instructions__2": {
@@ -1654,7 +1654,7 @@
     "messageformat": "Maaf, Anda menautkan perangkat terlalu banyak. Coba hapus sebagian."
   },
   "icu:installTooOld": {
-    "messageformat": "Perbarui Signal di perangkat ini untuk menautkan ponsel Anda."
+    "messageformat": "Perbarui Spartann di perangkat ini untuk menautkan ponsel Anda."
   },
   "icu:installErrorHeader": {
     "messageformat": "Sesuatu berjalan keliru!"
@@ -1806,19 +1806,19 @@
     "description": "Shown in the calling lobby to describe who is in the call"
   },
   "icu:calling__pre-call-info--will-ring-1": {
-    "messageformat": "Signal akan memanggil {person}",
+    "messageformat": "Spartann akan memanggil {person}",
     "description": "Shown in the calling lobby to describe who will be rung"
   },
   "icu:calling__pre-call-info--will-ring-2": {
-    "messageformat": "Signal akan memanggil {first} dan {second}",
+    "messageformat": "Spartann akan memanggil {first} dan {second}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-3": {
-    "messageformat": "Signal akan memanggil  {first}, {second}, dan {third}",
+    "messageformat": "Spartann akan memanggil  {first}, {second}, dan {third}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-many": {
-    "messageformat": "Signal akan memanggil  {first}, {second}, dan {others} lainnya",
+    "messageformat": "Spartann akan memanggil  {first}, {second}, dan {others} lainnya",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-notify-1": {
@@ -1874,7 +1874,7 @@
     "description": "Body text for the share screen notification"
   },
   "icu:calling__presenting--info": {
-    "messageformat": "Signal sedang menunjukkan layar {window}",
+    "messageformat": "Spartann sedang menunjukkan layar {window}",
     "description": "Text that appears in the screen sharing controller to inform person that they are presenting"
   },
   "icu:calling__presenting--stop": {
@@ -1898,7 +1898,7 @@
     "description": "Shown as the title for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--macos-permission-description": {
-    "messageformat": "Signal memerlukan perizinan untuk mengakses perekam layar komputer Anda.",
+    "messageformat": "Spartann memerlukan perizinan untuk mengakses perekam layar komputer Anda.",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step1": {
@@ -1910,7 +1910,7 @@
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step3": {
-    "messageformat": "Pada bagian kanan, periksa kotak di samping Signal. Jika Anda tidak melihat Signal di dalam daftar, klik + untuk menambahkannya.",
+    "messageformat": "Pada bagian kanan, periksa kotak di samping Spartann. Jika Anda tidak melihatSpartanan di dalam daftar, klik + untuk menambahkannya.",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-open": {
@@ -1926,7 +1926,7 @@
     "description": "Description of the always relay calls setting"
   },
   "icu:alwaysRelayCallsDetail": {
-    "messageformat": "Sampaikan semua panggilan melalui peladen Signal untuk menghindari pengungkapan alamat IP Anda ke kontak Anda. Mengaktifkannya akan mengurangi kualitas panggilan.",
+    "messageformat": "Sampaikan semua panggilan melalui peladen Spartann untuk menghindari pengungkapan alamat IP Anda ke kontak Anda. Mengaktifkannya akan mengurangi kualitas panggilan.",
     "description": "Details describing the always relay calls setting"
   },
   "icu:permissions": {
@@ -1954,12 +1954,12 @@
     "description": "Description of the text-formatting popover menu setting"
   },
   "icu:spellCheckWillBeEnabled": {
-    "messageformat": "Pengecek ejaan aktif saat Signal diaktifkan kembali.",
-    "description": "Shown when the user enables spellcheck to indicate that they must restart Signal."
+    "messageformat": "Pengecek ejaan aktif saat Spartann diaktifkan kembali.",
+    "description": "Shown when the user enables spellcheck to indicate that they must restart Spartann."
   },
   "icu:spellCheckWillBeDisabled": {
-    "messageformat": "Pengecek ejaan akan dimatikan saat Signal dinyalakan kembali.",
-    "description": "Shown when the user disables spellcheck to indicate that they must restart Signal."
+    "messageformat": "Pengecek ejaan akan dimatikan saat Spartann dinyalakan kembali.",
+    "description": "Shown when the user disables spellcheck to indicate that they must restart Spartann."
   },
   "icu:SystemTraySetting__minimize-to-system-tray": {
     "messageformat": "Kecilkan ke baki sistem",
@@ -2002,8 +2002,8 @@
     "description": "Message shown to user when app is disconnected and data deleted"
   },
   "icu:deleteOldIndexedDBData": {
-    "messageformat": "Anda menyimpan data lama dari instalasi Signal Desktop sebelumnya. Jika Anda memilih untuk lanjut, data tersebut akan dihapus dan Anda harus memulai dari awal.",
-    "description": "Shown if user last ran Signal Desktop before October 2018"
+    "messageformat": "Anda menyimpan data lama dari instalasi Spartann Desktop sebelumnya. Jika Anda memilih untuk lanjut, data tersebut akan dihapus dan Anda harus memulai dari awal.",
+    "description": "Shown if user last ran Spartann Desktop before October 2018"
   },
   "icu:deleteOldData": {
     "messageformat": "Hapus Data Lama",
@@ -2084,11 +2084,11 @@
     "description": "Text that links to a support article on verifying safety numbers"
   },
   "icu:expiredWarning": {
-    "messageformat": "Versi Signal Desktop ini telah kedaluwarsa. Mohom memutakhirkan ke versi terbaru untuk melanjutkan pengiriman pesan.",
+    "messageformat": "Versi Spartann Desktop ini telah kedaluwarsa. Mohom memutakhirkan ke versi terbaru untuk melanjutkan pengiriman pesan.",
     "description": "Warning notification that this version of the app has expired"
   },
   "icu:upgrade": {
-    "messageformat": "Klik untuk pergi ke signal.org/download",
+    "messageformat": "Klik untuk pergi ke Spartann.org/download",
     "description": "Label text for button to upgrade the app to the latest version"
   },
   "icu:mediaMessage": {
@@ -2104,7 +2104,7 @@
     "description": "Label for contact and group sync settings"
   },
   "icu:syncExplanation": {
-    "messageformat": "Impor semua grup Signal dan kontak dari semua perangkat mobil Anda.",
+    "messageformat": "Impor semua grup Spartann dan kontak dari semua perangkat mobil Anda.",
     "description": "Explanatory text for sync settings"
   },
   "icu:lastSynced": {
@@ -2341,22 +2341,22 @@
   },
   "icu:Toast--failed-to-fetch-username": {
     "messageformat": "Gagal memperoleh nama pengguna. Periksa koneksi Anda dan coba lagi.",
-    "description": "Shown if request to Signal servers to find username fails"
+    "description": "Shown if request to Spartann servers to find username fails"
   },
   "icu:Toast--failed-to-fetch-phone-number": {
     "messageformat": "Gagal mengambil nomor telepon. Periksa koneksi internet dan coba lagi.",
-    "description": "Shown if request to Signal servers to find phone number fails"
+    "description": "Shown if request to Spartann servers to find phone number fails"
   },
   "icu:ToastManager__CannotEditMessage_24": {
     "messageformat": "Pengeditan hanya dapat diterapkan dalam rentang waktu 24 jam sejak Anda mengirimkan pesan ini.",
     "description": "Error message when you try to send an edit after message becomes too old"
   },
   "icu:startConversation--username-not-found": {
-    "messageformat": "Pengguna tidak ditemukan. {atUsername} bukan pengguna Signal; pastikan Anda memasukkan nama pengguna yang lengkap.",
+    "messageformat": "Pengguna tidak ditemukan. {atUsername} bukan pengguna Spartann; pastikan Anda memasukkan nama pengguna yang lengkap.",
     "description": "Shown in dialog if username is not found. Note that 'username' will be the output of at-username"
   },
   "icu:startConversation--phone-number-not-found": {
-    "messageformat": "Pengguna tidak ditemukan. \"{phoneNumber}\" bukan pengguna Signal.",
+    "messageformat": "Pengguna tidak ditemukan. \"{phoneNumber}\" bukan pengguna Spartann.",
     "description": "Shown in dialog if phone number is not found."
   },
   "icu:startConversation--phone-number-not-valid": {
@@ -2384,7 +2384,7 @@
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-group-size__body": {
-    "messageformat": "Grup Signal memiliki batas maksimum {max,number} anggota.",
+    "messageformat": "Grup Spartann memiliki batas maksimum {max,number} anggota.",
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__title": {
@@ -2392,7 +2392,7 @@
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__body": {
-    "messageformat": "Performa grup Signal akan lebih baik dengan jumlah {max,number} anggota atau kurang. Menambah anggota lebih banyak akan menyebabkan pengiriman dan penerimaan pesan menjadi lambat.",
+    "messageformat": "Performa grup Spartann akan lebih baik dengan jumlah {max,number} anggota atau kurang. Menambah anggota lebih banyak akan menyebabkan pengiriman dan penerimaan pesan menjadi lambat.",
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:setGroupMetadata__title": {
@@ -2444,7 +2444,7 @@
     "description": "When a person inputs a number that is invalid"
   },
   "icu:unlinkedWarning": {
-    "messageformat": "Klik untuk menyambungkan ulang Signal Desktop dengan perangkat seluler Anda untuk melanjutkan bertukar pesan."
+    "messageformat": "Klik untuk menyambungkan ulang Spartann Desktop dengan perangkat seluler Anda untuk melanjutkan bertukar pesan."
   },
   "icu:unlinked": {
     "messageformat": "Tidak tersambung"
@@ -2462,17 +2462,17 @@
     "messageformat": "hubungi bantuan"
   },
   "icu:autoUpdateNewVersionMessage": {
-    "messageformat": "Klik untuk memulai ulang Signal"
+    "messageformat": "Klik untuk memulai ulang Spartann"
   },
   "icu:downloadNewVersionMessage": {
     "messageformat": "Klik untuk mengunduh pembaruan"
   },
   "icu:downloadFullNewVersionMessage": {
-    "messageformat": "Signal tidak dapat melakukan pembaruan. Klik untuk mencoba lagi.",
+    "messageformat": "Spartann tidak dapat melakukan pembaruan. Klik untuk mencoba lagi.",
     "description": "Shown in update dialog when partial update fails and we have to ask user to download full update"
   },
   "icu:autoUpdateRestartButtonLabel": {
-    "messageformat": "Mulai ulang Signal"
+    "messageformat": "Mulai ulang Spartann"
   },
   "icu:autoUpdateLaterButtonLabel": {
     "messageformat": "Selanjutnya"
@@ -2574,7 +2574,7 @@
   },
   "icu:message--getDescription--unsupported-message": {
     "messageformat": "Pesan yang tidak didukung",
-    "description": "Shown in notifications and in the left pane when a message has features too new for this signal install."
+    "description": "Shown in notifications and in the left pane when a message has features too new for this Spartann install."
   },
   "icu:message--getDescription--disappearing-media": {
     "messageformat": "Media sekali-lihat",
@@ -2613,7 +2613,7 @@
     "description": "Shown in a message's bubble when you've sent a donation badge to a contact."
   },
   "icu:message--donation--unopened--label": {
-    "messageformat": "{sender} berdonasi ke Signal atas nama Anda",
+    "messageformat": "{sender} berdonasi ke Spartann atas nama Anda",
     "description": "Shown in a message's bubble when you've received a donation badge from a contact."
   },
   "icu:message--donation--unopened--toast--incoming": {
@@ -2685,7 +2685,7 @@
     "description": "The title of the outgoing donation badge detail dialog"
   },
   "icu:modal--donation--description": {
-    "messageformat": "Anda memberikan donasi ke Signal atas nama {name}. Dia akan diberi opsi untuk menunjukkan dukungan di profilnya.",
+    "messageformat": "Anda memberikan donasi ke Spartann atas nama {name}. Dia akan diberi opsi untuk menunjukkan dukungan di profilnya.",
     "description": "The description of the outgoing donation badge detail dialog"
   },
   "icu:stickers--toast--InstallFailed": {
@@ -2709,11 +2709,11 @@
     "description": "Shown in the sticker pack manager when you don't have any installed sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks": {
-    "messageformat": "Seri Seniman Signal",
+    "messageformat": "Seri Seniman Spartann",
     "description": "Shown in the sticker pack manager above the default sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks--Empty": {
-    "messageformat": "Tidak ada stiker Seniman Signal tersedia",
+    "messageformat": "Tidak ada stiker Seniman Spartann tersedia",
     "description": "Shown in the sticker pack manager when there are no blessed sticker packs available."
   },
   "icu:stickers--StickerManager--ReceivedPacks": {
@@ -2738,15 +2738,15 @@
   },
   "icu:stickers--StickerManager--Introduction--Image": {
     "messageformat": "Memperkenalkan Stiker: Bandit si Kucing",
-    "description": "Alt text on a tooltip image when the user upgrades to a version of Signal supporting stickers."
+    "description": "Alt text on a tooltip image when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Title": {
     "messageformat": "Memperkenalkan Stiker",
-    "description": "Shown as the title on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the title on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Body": {
     "messageformat": "Mengapa menggunakan kata-kata saat Anda bisa menggunakan stiker?",
-    "description": "Shown as the body on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the body on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerPicker--Open": {
     "messageformat": "Buka pemilih stiker",
@@ -2889,20 +2889,20 @@
     "description": "When a message is too long this is the affordance to expand the message"
   },
   "icu:Message--unsupported-message": {
-    "messageformat": "{contact} mengirimkan Anda pesan yang tidak dapat diproses atau ditampilkan karena menggunakan fitur baru Signal."
+    "messageformat": "{contact} mengirimkan Anda pesan yang tidak dapat diproses atau ditampilkan karena menggunakan fitur baru Spartann."
   },
   "icu:Message--unsupported-message-ask-to-resend": {
-    "messageformat": "Anda dapat meminta {contact} untuk mengirim ulang pesan ini saat Anda menggunakan versi Signal terbaru."
+    "messageformat": "Anda dapat meminta {contact} untuk mengirim ulang pesan ini saat Anda menggunakan versi Spartann terbaru."
   },
   "icu:Message--from-me-unsupported-message": {
-    "messageformat": "Salah satu perangkat Anda mengirimkan pesan yang tidak dapat diproses atau ditampilkan karena menggunakan fitur baru Signal."
+    "messageformat": "Salah satu perangkat Anda mengirimkan pesan yang tidak dapat diproses atau ditampilkan karena menggunakan fitur baru Spartann."
   },
   "icu:Message--from-me-unsupported-message-ask-to-resend": {
-    "messageformat": "Pesan-pesan seperti ini selanjutnya akan disinkronisasi saat Anda menggunakan versi Signal terbaru."
+    "messageformat": "Pesan-pesan seperti ini selanjutnya akan disinkronisasi saat Anda menggunakan versi Spartann terbaru."
   },
-  "icu:Message--update-signal": {
-    "messageformat": "Perbarui Signal",
-    "description": "Text for a button which will take user to Signal download page"
+  "icu:Message--update-Spartann": {
+    "messageformat": "Perbarui Spartann",
+    "description": "Text for a button which will take user to Spartann download page"
   },
   "icu:Message--tap-to-view-expired": {
     "messageformat": "Dilihat",
@@ -3241,11 +3241,11 @@
     "description": "A toast that shows up when user marks a conversation as unread"
   },
   "icu:SendEdit--dialog--title": {
-    "messageformat": "Khusus versi Signal beta",
+    "messageformat": "Khusus versi Spartann beta",
     "description": "(deleted 8/30) Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body": {
-    "messageformat": "Fitur Edit Pesan hanya tersedia bagi pengguna Signal beta. Jika Anda mengedit pesan, pengeditan hanya bisa terlihat oleh pengguna Signal beta versi terbaru.",
+    "messageformat": "Fitur Edit Pesan hanya tersedia bagi pengguna Spartann beta. Jika Anda mengedit pesan, pengeditan hanya bisa terlihat oleh penggunaSpartanan beta versi terbaru.",
     "description": "(deleted 8/30) Body text of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--title2": {
@@ -3253,7 +3253,7 @@
     "description": "Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body2": {
-    "messageformat": "Jika Anda mengedit pesan, pengeditan hanya bisa terlihat oleh pengguna Signal versi terbaru. Mereka akan dapat melihat bahwa Anda telah mengedit pesan.",
+    "messageformat": "Jika Anda mengedit pesan, pengeditan hanya bisa terlihat oleh pengguna Spartann versi terbaru. Mereka akan dapat melihat bahwa Anda telah mengedit pesan.",
     "description": "Body text of the modal shown before sending your first edit message"
   },
   "icu:SendFormatting--dialog--title": {
@@ -3261,23 +3261,23 @@
     "description": "Title of the modal shown before sending your first formatting message"
   },
   "icu:SendFormatting--dialog--body": {
-    "messageformat": "Beberapa pengguna mungkin menggunakan versi Signal yang tidak mendukung teks berformat. Mereka tidak akan dapat melihat perubahan format yang Anda buat pada pesan.",
+    "messageformat": "Beberapa pengguna mungkin menggunakan versi Spartann yang tidak mendukung teks berformat. Mereka tidak akan dapat melihat perubahan format yang Anda buat pada pesan.",
     "description": "Body text of the modal shown before sending your first formatting message"
   },
   "icu:AuthArtCreator--dialog--message": {
-    "messageformat": "Ingin membuka Pembuat Paket Stiker Signal?",
-    "description": "A body of the dialog that is presented when user tries to open Signal Sticker Pack Creator from a link"
+    "messageformat": "Ingin membuka Pembuat Paket Stiker Spartann?",
+    "description": "A body of the dialog that is presented when user tries to open Spartann Sticker Pack Creator from a link"
   },
   "icu:AuthArtCreator--dialog--confirm": {
     "messageformat": "Konfirmasi",
-    "description": "A buttle title for confirming Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for confirming Spartann Sticker Pack Creator dialog"
   },
   "icu:AuthArtCreator--dialog--dismiss": {
     "messageformat": "Tutup",
-    "description": "A buttle title for dismissing Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for dismissing Spartann Sticker Pack Creator dialog"
   },
   "icu:ArtCreator--Authentication--error": {
-    "messageformat": "Siapkan Signal di ponsel dan komputer Anda untuk menggunakan Pembuat Paket Stiker",
+    "messageformat": "Siapkan Spartann di ponsel dan komputer Anda untuk menggunakan Pembuat Paket Stiker",
     "description": "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "icu:Reactions--remove": {
@@ -3493,12 +3493,12 @@
     "description": "Shown in conversation history when your video call is missed or declined"
   },
   "icu:minimizeToTrayNotification--title": {
-    "messageformat": "Signal masih berjalan",
-    "description": "Shown in a notification title when Signal is minimized to tray"
+    "messageformat": "Spartann masih berjalan",
+    "description": "Shown in a notification title when Spartann is minimized to tray"
   },
   "icu:minimizeToTrayNotification--body": {
-    "messageformat": "Signal akan terus berjalan di area notifikasi. Anda dapat mengubahnya di pengaturan Signal.",
-    "description": "Shown in a notification body when Signal is minimized to tray"
+    "messageformat": "Spartann akan terus berjalan di area notifikasi. Anda dapat mengubahnya di pengaturanSpartanan.",
+    "description": "Shown in a notification body when Spartann is minimized to tray"
   },
   "icu:incomingAudioCall": {
     "messageformat": "Panggilan suara masuk…",
@@ -3797,7 +3797,7 @@
     "description": "This group link is no longer valid."
   },
   "icu:GroupV2--join--unknown-link-version": {
-    "messageformat": "Tautan ini tidak didukung oleh Signal Desktop versi ini.",
+    "messageformat": "Tautan ini tidak didukung oleh Spartann Desktop versi ini.",
     "description": "Shown if you click a group link and we can't get information about it"
   },
   "icu:GroupV2--join--link-revoked--title": {
@@ -4521,19 +4521,19 @@
     "description": "Generic next label"
   },
   "icu:BadgeDialog__become-a-sustainer-button": {
-    "messageformat": "Berdonasi ke Signal",
+    "messageformat": "Berdonasi ke Spartann",
     "description": "In the badge dialog. This button is shown under sustainer badges, taking users to some instructions"
   },
   "icu:BadgeSustainerInstructions__header": {
-    "messageformat": "Berdonasi ke Signal",
+    "messageformat": "Berdonasi ke Spartann",
     "description": "In the instructions for becoming a sustainer. The heading."
   },
   "icu:BadgeSustainerInstructions__subheader": {
-    "messageformat": "Signal didukung olejh orang seperti Anda. Berkontribusi dan dapatkan sebuah lencana.",
+    "messageformat": "Spartann didukung olejh orang seperti Anda. Berkontribusi dan dapatkan sebuah lencana.",
     "description": "In the instructions for becoming a sustainer. The subheading."
   },
   "icu:BadgeSustainerInstructions__instructions__1": {
-    "messageformat": "Buka Signal di ponsel Anda",
+    "messageformat": "Buka Spartann di ponsel Anda",
     "description": "In the instructions for becoming a sustainer. First instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__2": {
@@ -4541,7 +4541,7 @@
     "description": "In the instructions for becoming a sustainer. Second instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__3": {
-    "messageformat": "Ketuk \"Donasi ke Signal\" dan berlangganan",
+    "messageformat": "Ketuk \"Donasi ke Spartann\" dan berlangganan",
     "description": "In the instructions for becoming a sustainer. Third instruction."
   },
   "icu:CompositionArea--expand": {
@@ -4553,11 +4553,11 @@
     "description": "Aria label for file attachment button in composition area"
   },
   "icu:CompositionArea--sms-only__title": {
-    "messageformat": "Orang ini tidak menggunakan Signal",
+    "messageformat": "Orang ini tidak menggunakan Spartann",
     "description": "Title for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__body": {
-    "messageformat": "Signal Desktop tidak mendukung pertukaran pesan ke kontak yang tidak menggunakan Signal. Minta orang ini memasang Signal untuk pengalaman bertukar pesan yang lebih aman.",
+    "messageformat": "Spartann Desktop tidak mendukung pertukaran pesan ke kontak yang tidak menggunakanSpartanan. Minta orang ini memasanSpartantan untuk pengalaman bertukar pesan yang lebih aman.",
     "description": "Body for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__spinner-label": {
@@ -5098,10 +5098,10 @@
   },
   "icu:MessageRequestWarning__dialog__learn-even-more": {
     "messageformat": "Tentang Permintaan Pesan",
-    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Signal's support site"
+    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Spartann's support site"
   },
   "icu:ContactSpoofing__same-name--link": {
-    "messageformat": "Tinjau permintaan dengan cermat. Signal menemukan kontak lain dengan nama yang sama. <reviewRequestLink>Tinjau permintaan</reviewRequestLink>",
+    "messageformat": "Tinjau permintaan dengan cermat. Spartann menemukan kontak lain dengan nama yang sama. <reviewRequestLink>Tinjau permintaan</reviewRequestLink>",
     "description": "Shown in the timeline warning when you have a message request from someone with the same name as someone else"
   },
   "icu:ContactSpoofing__same-name-in-group--link": {
@@ -5165,7 +5165,7 @@
     "description": "Header in the captcha dialog"
   },
   "icu:CaptchaDialog__first-paragraph": {
-    "messageformat": "Untuk membantu mencegah spam di Signal, mohon selesaikan verifikasi.",
+    "messageformat": "Untuk membantu mencegah spam di Spartann, mohon selesaikan verifikasi.",
     "description": "First paragraph in the captcha dialog"
   },
   "icu:CaptchaDialog__second-paragraph": {
@@ -5685,7 +5685,7 @@
     "description": "Title for the generate link previews setting"
   },
   "icu:Preferences__link-previews--description": {
-    "messageformat": "Untuk mengubah pengaturan ini, buka aplikasi Signal di perangkat seluler Anda dan buka Pengaturan > Obrolan",
+    "messageformat": "Untuk mengubah pengaturan ini, buka aplikasi Spartann di perangkat seluler Anda dan buka Pengaturan > Obrolan",
     "description": "Description for the generate link previews setting"
   },
   "icu:Preferences--advanced": {
@@ -5705,7 +5705,7 @@
     "description": "Number of contacts blocked plural"
   },
   "icu:Preferences__privacy--description": {
-    "messageformat": "Untuk mengubah pengaturan ini, buka aplikasi Signal di ponsel Anda dan akses Pengaturan > Privasi",
+    "messageformat": "Untuk mengubah pengaturan ini, buka aplikasi Spartann di ponsel Anda dan akses Pengaturan > Privasi",
     "description": "Description for the 'who can do X' setting"
   },
   "icu:Preferences__pnp__row--title": {
@@ -5713,7 +5713,7 @@
     "description": "Title of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__row--body": {
-    "messageformat": "Pilih siapa yang bisa melihat nomor telepon Anda dan siapa yang bisa menghubungi Anda di Signal dengan nomor tersebut.",
+    "messageformat": "Pilih siapa yang bisa melihat nomor telepon Anda dan siapa yang bisa menghubungi Anda di Spartann dengan nomor tersebut.",
     "description": "Body of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__sharing--title": {
@@ -5721,11 +5721,11 @@
     "description": "Title for the phone number sharing setting row"
   },
   "icu:Preferences__pnp__sharing--description--everyone": {
-    "messageformat": "Nomor telepon Anda akan terlihat oleh orang dan grup yang Anda kirimi pesan. Orang yang menyimpan nomor Anda di kontaknya juga akan dapat melihat nomor telepon Anda di Signal.",
+    "messageformat": "Nomor telepon Anda akan terlihat oleh orang dan grup yang Anda kirimi pesan. Orang yang menyimpan nomor Anda di kontaknya juga akan dapat melihat nomor telepon Anda di Spartann.",
     "description": "Description for the phone number sharing setting row when the value is Everyone"
   },
   "icu:Preferences__pnp__sharing--description--nobody": {
-    "messageformat": "Tidak akan ada yang melihat nomor Anda di Signal.",
+    "messageformat": "Tidak akan ada yang melihat nomor Anda di Spartann.",
     "description": "Description for the phone number sharing setting row when the value is Nobody"
   },
   "icu:Preferences__pnp--page-title": {
@@ -5745,11 +5745,11 @@
     "description": "Title for the phone number discoverability setting row"
   },
   "icu:Preferences__pnp__discoverability--description--everyone": {
-    "messageformat": "Siapa pun yang punya nomor Anda dalam daftar kontak mereka dapat melihat Anda sebagai kontak di Signal. Pengguna lainnya bisa menghubungi Anda dengan nomor telepon Anda saat mereka memulai obrolan atau grup baru.",
+    "messageformat": "Siapa pun yang punya nomor Anda dalam daftar kontak mereka dapat melihat Anda sebagai kontak di Spartann. Pengguna lainnya bisa menghubungi Anda dengan nomor telepon Anda saat mereka memulai obrolan atau grup baru.",
     "description": "Description for the phone number discoverability setting row wth the value is everyone"
   },
   "icu:Preferences__pnp__discoverability--description--nobody": {
-    "messageformat": "Tidak seorang pun di Signal bisa menghubungi Anda dengan nomor telepon.",
+    "messageformat": "Tidak seorang pun di Spartann bisa menghubungi Anda dengan nomor telepon.",
     "description": "Description for the phone number discoverability setting row wth the value is nobody"
   },
   "icu:Preferences__pnp__discoverability__everyone": {
@@ -5837,16 +5837,16 @@
     "description": "Button to set language preference"
   },
   "icu:Preferences__LanguageModal__Restart__Title": {
-    "messageformat": "Mulai ulang Signal untuk menerapkan",
-    "description": "Title for restart Signal modal to apply language changes"
+    "messageformat": "Mulai ulang Spartann untuk menerapkan",
+    "description": "Title for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Description": {
     "messageformat": "Untuk mengubah bahasa, aplikasi perlu dimulai ulang.",
-    "description": "Description for restart Signal modal to apply language changes"
+    "description": "Description for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Button": {
     "messageformat": "Mulai ulang",
-    "description": "Button to restart Signal to apply language changes"
+    "description": "Button to restart Spartann to apply language changes"
   },
   "icu:DialogUpdate--version-available": {
     "messageformat": "Pembaruan {version} tersedia",
@@ -5865,7 +5865,7 @@
     "description": "The title of update dialog on install screen when user OS is unsupported"
   },
   "icu:InstallScreenUpdateDialog--auto-update__body": {
-    "messageformat": "Untuk terus menggunakan Signal, Anda harus memperbarui aplikasi ke versi terbaru.",
+    "messageformat": "Untuk terus menggunakan Spartann, Anda harus memperbarui aplikasi ke versi terbaru.",
     "description": "The body of update dialog on install screen when auto update is downloaded and available."
   },
   "icu:InstallScreenUpdateDialog--manual-update__action": {
@@ -5873,15 +5873,15 @@
     "description": "The text of a confirmation button in update dialog on install screen when manual update is ready to be downloaded."
   },
   "icu:InstallScreenUpdateDialog--downloaded__body": {
-    "messageformat": "Mulai ulang Signal untuk menginstal pembaruan.",
+    "messageformat": "Mulai ulang Spartann untuk menginstal pembaruan.",
     "description": "The body of the update dialog on install screen when manual update was downloaded."
   },
   "icu:InstallScreenUpdateDialog--cannot-update__body": {
-    "messageformat": "Signal Desktop gagal memperbarui, tetapi ada versi baru yang tersedia. Buka {downloadUrl} dan instal versi baru secara manual, lalu hubungi dukungan atau laporkan bug tentang masalah ini.",
+    "messageformat": "Spartann Desktop gagal memperbarui, tetapi ada versi baru yang tersedia. Buka {downloadUrl} dan instal versi baru secara manual, lalu hubungi dukungan atau laporkan bug tentang masalah ini.",
     "description": "The body of the update dialog on install screen when update cannot be installed."
   },
   "icu:NSIS__retry-dialog--first-line": {
-    "messageformat": "Signal tidak dapat ditutup.",
+    "messageformat": "Spartann tidak dapat ditutup.",
     "description": "First line of the dialog displayed when Windows installer can't close application automatically and needs user intervention to complete the installation."
   },
   "icu:NSIS__retry-dialog--second-line": {
@@ -5901,15 +5901,15 @@
     "description": "Displayed when Windows installer cannot uninstall the old application"
   },
   "icu:NSIS__semver-downgrade": {
-    "messageformat": "Versi Signal yang lebih baru telah diinstal. Anda yakin ingin melanjutkan?",
-    "description": "A text of the dialog displayed when user tries to overwrite Signal installation with an older version."
+    "messageformat": "Versi Spartann yang lebih baru telah diinstal. Anda yakin ingin melanjutkan?",
+    "description": "A text of the dialog displayed when user tries to overwrite Spartann installation with an older version."
   },
   "icu:CrashReportDialog__title": {
     "messageformat": "Aplikasi macet",
     "description": "A title of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__body": {
-    "messageformat": "Signal dimulai ulang setelah macet. Anda dapat mengirimkan laporan untuk membantu Signal menginvestigasi masalahnya.",
+    "messageformat": "Spartann dimulai ulang setelah macet. Anda dapat mengirimkan laporan untuk membantuSpartanan menginvestigasi masalahnya.",
     "description": "The body of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__submit": {
@@ -6108,29 +6108,29 @@
     "messageformat": "Periksa status pembayaran ini di perangkat utama Anda",
     "description": "Payment event notification check device label"
   },
-  "icu:SignalConnectionsModal__title": {
-    "messageformat": "Koneksi Signal",
-    "description": "The phrase/term: 'Signal Connections'"
+  "icu:SpartannConnectionsModal__title": {
+    "messageformat": "Koneksi Spartann",
+    "description": "The phrase/term: 'Spartann Connections'"
   },
-  "icu:SignalConnectionsModal__header": {
+  "icu:SpartannConnectionsModal__header": {
     "messageformat": "{connections} adalah orang yang Anda pilih untuk dipercayai, dengan:",
-    "description": "The beginning sentence to list the different ways a signal connection is formed"
+    "description": "The beginning sentence to list the different ways a Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--1": {
+  "icu:SpartannConnectionsModal__bullet--1": {
     "messageformat": "Mulai obrolan",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--2": {
+  "icu:SpartannConnectionsModal__bullet--2": {
     "messageformat": "Menerima permintaan pesan",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--3": {
+  "icu:SpartannConnectionsModal__bullet--3": {
     "messageformat": "Memiliki mereka di dalam kontak sistem Anda",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__footer": {
+  "icu:SpartannConnectionsModal__footer": {
     "messageformat": "Koneksi Anda bisa melihat nama dan foto Anda, dan bisa melihat postingan di \"Cerita Saya\" kecuali Anda menyembunyikannya dari mereka",
-    "description": "Additional information about signal connections and the stories they can see"
+    "description": "Additional information about Spartann connections and the stories they can see"
   },
   "icu:Stories__title": {
     "messageformat": "Cerita",
@@ -6289,8 +6289,8 @@
     "description": "Modal title when hiding people from my stories"
   },
   "icu:StoriesSettings__mine__all--label": {
-    "messageformat": "Semua koneksi Signal",
-    "description": "Input label to describe all signal connections"
+    "messageformat": "Semua koneksi Spartann",
+    "description": "Input label to describe all Spartann connections"
   },
   "icu:StoriesSettings__mine__all--description": {
     "messageformat": "Bagikan dengan semua koneksi",
@@ -6329,7 +6329,7 @@
     "description": "Label of view receipts checkbox in story settings"
   },
   "icu:StoriesSettings__view-receipts--description": {
-    "messageformat": "Untuk mengubah pengaturan ini, buka aplikasi Signal di perangkat seluler Anda dan masuk ke Pengaturan -> Cerita",
+    "messageformat": "Untuk mengubah pengaturan ini, buka aplikasi Spartann di perangkat seluler Anda dan masuk ke Pengaturan -> Cerita",
     "description": "Description of how view receipts can be changed in story settings"
   },
   "icu:GroupStorySettingsModal__members_title": {
@@ -6409,7 +6409,7 @@
     "description": "Modal title for setting privacy for My Story"
   },
   "icu:SendStoryModal__privacy-disclaimer--link": {
-    "messageformat": "Pilih siapa saja koneksi Signal yang bisa melihat cerita Anda. Anda bisa mengubah ini di pengaturan privasi. <learnMoreLink>Pelajari selengkapnya.</learnMoreLink>",
+    "messageformat": "Pilih siapa saja koneksi Spartann yang bisa melihat cerita Anda. Anda bisa mengubah ini di pengaturan privasi. <learnMoreLink>Pelajari selengkapnya.</learnMoreLink>",
     "description": "Disclaimer on how changes to story settings work"
   },
   "icu:SendStoryModal__delete-story": {
@@ -6425,11 +6425,11 @@
     "description": "Alert body for groups that non-admins cannot send stories to"
   },
   "icu:SendStoryModal__my-stories-description-all": {
-    "messageformat": "{viewersCount, plural, other {Semua Koneksi Signal · {viewersCount,number} Penonton}}",
+    "messageformat": "{viewersCount, plural, other {Semua Koneksi Spartann · {viewersCount,number} Penonton}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when not exluding anyone"
   },
   "icu:SendStoryModal__my-stories-description-excluding": {
-    "messageformat": "{excludedCount, plural, other {Semua Koneksi Signal · {excludedCount,number} Dikecualikan}}",
+    "messageformat": "{excludedCount, plural, other {Semua Koneksi Spartann · {excludedCount,number} Dikecualikan}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when excluding some"
   },
   "icu:SendStoryModal__private-story-description": {
@@ -6517,7 +6517,7 @@
     "description": "Context menu item to help debugging"
   },
   "icu:StoryViewsNRepliesModal__read-receipts-off": {
-    "messageformat": "Aktifkan bukti penayangan untuk mengetahui siapa yang melihat cerita Anda. Buka aplikasi Signal di perangkat seluler dan masuk ke Pengaturan > Cerita.",
+    "messageformat": "Aktifkan bukti penayangan untuk mengetahui siapa yang melihat cerita Anda. Buka aplikasi Spartann di perangkat seluler dan masuk ke Pengaturan > Cerita.",
     "description": "Instructions on how to enable read receipts"
   },
   "icu:StoryViewsNRepliesModal__no-replies": {
@@ -6793,7 +6793,7 @@
     "description": "Text of the confirmation dialog shown on username link error"
   },
   "icu:UsernameOnboardingModalBody__title": {
-    "messageformat": "Buat nama pengguna Signal Anda",
+    "messageformat": "Buat nama pengguna Spartann Anda",
     "description": "Title of username onboarding modal"
   },
   "icu:UsernameOnboardingModalBody__row__number": {
@@ -6817,15 +6817,15 @@
     "description": "Text of the primary button on username onboarding modal"
   },
   "icu:UnsupportedOSWarningDialog__body": {
-    "messageformat": "Signal Desktop tidak lagi mendukung versi {OS} di komputer Anda dalam waktu dekat. Untuk terus menggunakan Signal, perbarui sistem operasi komputer Anda paling lambat {expirationDate}. <learnMoreLink>Selengkapnya</learnMoreLink>",
+    "messageformat": "Spartann Desktop tidak lagi mendukung versi {OS} di komputer Anda dalam waktu dekat. Untuk terus menggunakanSpartanan, perbarui sistem operasi komputer Anda paling lambat {expirationDate}. <learnMoreLink>Selengkapnya</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorDialog__body": {
-    "messageformat": "Signal Desktop sudah tidak berfungsi di komputer ini. Untuk menggunakan Signal Desktop lagi, perbarui versi {OS} komputer Anda. <learnMoreLink>Selengkapnya</learnMoreLink>",
+    "messageformat": "Spartann Desktop sudah tidak berfungsi di komputer ini. Untuk menggunakanSpartanan Desktop lagi, perbarui versi {OS} komputer Anda. <learnMoreLink>Selengkapnya</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorToast": {
-    "messageformat": "Signal Desktop sudah tidak berfungsi di komputer ini. Untuk menggunakan Signal Desktop lagi, perbarui versi {OS} komputer Anda.",
+    "messageformat": "Spartann Desktop sudah tidak berfungsi di komputer ini. Untuk menggunakanSpartanan Desktop lagi, perbarui versi {OS} komputer Anda.",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:MessageMetadata__edited": {
@@ -6957,11 +6957,11 @@
     "description": "Title for the whats new modal"
   },
   "icu:WhatsNew__bugfixes": {
-    "messageformat": "Versi ini mengandung sejumlah perubahan kecil dan perbaikan bug agar Signal tetap berjalan lancar.",
+    "messageformat": "Versi ini mengandung sejumlah perubahan kecil dan perbaikan bug agar Spartann tetap berjalan lancar.",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--1": {
-    "messageformat": "Tambahan penyesuaian kecil, perbaikan bug, dan peningkatan performa. Terima kasih telah menggunakan Signal!",
+    "messageformat": "Tambahan penyesuaian kecil, perbaikan bug, dan peningkatan performa. Terima kasih telah menggunakan Spartann!",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--2": {
@@ -6981,11 +6981,11 @@
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--6": {
-    "messageformat": "Tambahan penyesuaian kecil, perbaikan bug, dan peningkatan performa. Terima kasih telah menggunakan Signal!",
+    "messageformat": "Tambahan penyesuaian kecil, perbaikan bug, dan peningkatan performa. Terima kasih telah menggunakan Spartann!",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__v6.39--0": {
-    "messageformat": "Sekarang Anda dapat mengubah bahasa pilihan di Signal tanpa mengubah pengaturan sistem (Pengaturan Signal > Tampilan > Bahasa)."
+    "messageformat": "Sekarang Anda dapat mengubah bahasa pilihan di Spartann tanpa mengubah pengaturan sistem (PengaturanSpartanan > Tampilan > Bahasa)."
   },
   "icu:WhatsNew__v6.39--1": {
     "messageformat": "Kami memperbaiki keterlambatan singkat yang kadang terjadi di macOS setelah bergabung di lobi panggilan."

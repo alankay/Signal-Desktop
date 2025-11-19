@@ -1,9 +1,9 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { omit } from 'lodash';
 
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import type { MessageAttributesType } from '../model-types.d';
 
 import { isNotNil } from '../util/isNotNil';

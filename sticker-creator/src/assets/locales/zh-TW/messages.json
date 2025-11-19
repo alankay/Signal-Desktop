@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "和其他 Signal 內容一樣，<linkToBlog>貼圖已經加密</linkToBlog>。使用此工具建立你的自訂貼圖包。",
+    "messageformat" : "和其他 spartan 內容一樣，<linkToBlog>貼圖已經加密</linkToBlog>。使用此工具建立你的自訂貼圖包。",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "開啟 Signal 桌面版即可開始",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "開啟 Spartann 桌面版即可開始",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "抱歉，系統不支援你的瀏覽器。請使用 Firefox 或 Chrome 開啟此連結",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal 藝術製作器",
+    "message" : "Spartann 藝術製作器",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal 貼圖包製作器",
+    "message" : "Spartann 貼圖包製作器",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal 標誌",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann 標誌",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "貼圖包製作器指南",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "查看我為 Signal 製作的新貼圖包。 #makeprivacystick",
+    "message" : "查看我為 Spartann 製作的新貼圖包。 #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "由於憑證過期，無法上載圖片。請於 Signal 桌面版重新開啟網站。",
+    "message" : "由於憑證過期，無法上載圖片。請於 Spartann 桌面版重新開啟網站。",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "請在手機和桌上型電腦設定 Signal 以使用貼圖包編輯器",
+    "message" : "請在手機和桌上型電腦設定 Spartann 以使用貼圖包編輯器",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

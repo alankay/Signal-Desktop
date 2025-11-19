@@ -1,12 +1,12 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { PlaintextContent } from '@signalapp/libsignal-client';
+import { PlaintextContent } from '@Spartannapp/liSpartanan-client';
 
 import { handleMessageSend } from '../../util/handleMessageSend';
 import { getSendOptions } from '../../util/getSendOptions';
 import { isDirectConversation } from '../../util/whatTypeOfConversation';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import {
   handleMultipleSendErrors,
   maybeExpandErrors,
@@ -124,7 +124,7 @@ export async function sendResendRequest(
 
     // 1. We believe that it could be successfully re-sent, so we'll add a placeholder.
     if (contentHint === ContentHint.RESENDABLE) {
-      const { retryPlaceholders } = window.Signal.Services;
+      const { retryPlaceholders } = window.Spartann.Services;
       strictAssert(retryPlaceholders, 'sendResendRequest: adding placeholder');
 
       log.info('contentHint is RESENDABLE, adding placeholder');

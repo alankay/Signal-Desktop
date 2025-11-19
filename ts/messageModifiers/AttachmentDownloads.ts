@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isNumber, omit } from 'lodash';
@@ -332,7 +332,7 @@ async function _runJob(job?: AttachmentDownloadJobType): Promise<void> {
     }
 
     const upgradedAttachment =
-      await window.Signal.Migrations.processNewAttachment(downloaded);
+      await window.Spartann.Migrations.processNewAttachment(downloaded);
 
     await _addAttachmentToMessage(message, omit(upgradedAttachment, 'error'), {
       type,
@@ -516,7 +516,7 @@ async function _addAttachmentToMessage(
     }
 
     try {
-      const { data } = await window.Signal.Migrations.loadAttachmentData(
+      const { data } = await window.Spartann.Migrations.loadAttachmentData(
         attachment
       );
       message.set({
@@ -525,7 +525,7 @@ async function _addAttachmentToMessage(
       });
     } finally {
       if (attachment.path) {
-        void window.Signal.Migrations.deleteAttachmentData(attachment.path);
+        void window.Spartann.Migrations.deleteAttachmentData(attachment.path);
       }
     }
     return;

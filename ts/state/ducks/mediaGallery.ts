@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ThunkAction } from 'redux-thunk';
@@ -75,7 +75,7 @@ function loadMediaItems(
 ): ThunkAction<void, RootStateType, unknown, LoadMediaItemslActionType> {
   return async dispatch => {
     const { getAbsoluteAttachmentPath, upgradeMessageSchema } =
-      window.Signal.Migrations;
+      window.Spartann.Migrations;
 
     // We fetch more documents than media as they don’t require to be loaded
     // into memory right away. Revisit this once we have infinite scrolling:

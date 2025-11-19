@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { createSelector } from 'reselect';
@@ -20,9 +20,10 @@ export const getBadgesById = createSelector(getBadgeState, state =>
         imageFile.localPath
           ? {
               ...imageFile,
-              localPath: window.Signal.Migrations.getAbsoluteBadgeImageFilePath(
-                imageFile.localPath
-              ),
+              localPath:Spartan
+                window.spartan.Migrations.getAbsoluteBadgeImageFilePath(
+                  imageFile.localPath
+                ),
             }
           : imageFile
       )

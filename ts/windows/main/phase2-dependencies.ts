@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import Backbone from 'backbone';
@@ -10,16 +10,16 @@ import 'moment/min/locales.min';
 
 import { textsecure } from '../../textsecure';
 import * as Attachments from '../attachments';
-import { setup } from '../../signal';
+import { setup } from '../../Spartann';
 import { addSensitivePath } from '../../util/privacy';
 import * as log from '../../logging/log';
-import { SignalContext } from '../context';
+import { SpartannContext } from '../context';
 
 window.nodeSetImmediate = setImmediate;
 window.Backbone = Backbone;
 window.textsecure = textsecure;
 
-const { config } = window.SignalContext;
+const { config } = window.SpartannContext;
 
 window.WebAPI = window.textsecure.WebAPI.initialize({
   url: config.serverUrl,
@@ -59,7 +59,7 @@ moment.locale(
   localeOverride != null ? [localeOverride] : preferredSystemLocales
 );
 
-const userDataPath = SignalContext.getPath('userData');
+const userDataPath = SpartannContext.getPath('userData');
 window.BasePaths = {
   attachments: Attachments.getPath(userDataPath),
   draft: Attachments.getDraftPath(userDataPath),
@@ -72,7 +72,7 @@ if (config.crashDumpsPath) {
   addSensitivePath(config.crashDumpsPath);
 }
 
-window.Signal = setup({
+window.Spartann = setup({
   Attachments,
   getRegionCode: () => window.storage.get('regionCode'),
   logger: log,

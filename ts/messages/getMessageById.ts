@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as log from '../logging/log';
@@ -16,7 +16,7 @@ export async function __DEPRECATED$getMessageById(
 
   let found: MessageAttributesType | undefined;
   try {
-    found = await window.Signal.Data.getMessageById(messageId);
+    found = await window.Spartann.Data.getMessageById(messageId);
   } catch (err: unknown) {
     log.error(
       `failed to load message with id ${messageId} ` +

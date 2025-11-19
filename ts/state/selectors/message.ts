@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { groupBy, isEmpty, isNumber, isObject, map, omit } from 'lodash';
@@ -56,7 +56,7 @@ import { hydrateRanges } from '../../types/BodyRange';
 import type { AssertProps } from '../../types/Util';
 import type { LinkPreviewType } from '../../types/message/LinkPreviews';
 import { getMentionsRegex } from '../../types/Message';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import type { AttachmentType } from '../../types/Attachment';
 import { isVoiceMessage, canBeDownloaded } from '../../types/Attachment';
 import type { DefaultConversationColorType } from '../../types/Colors';
@@ -125,7 +125,7 @@ import {
 } from '../../messages/helpers';
 
 import { calculateExpirationTimestamp } from '../../util/expirationTimer';
-import { isSignalConversation } from '../../util/isSignalConversation';
+import { isSpartannConversation } from '../../util/iSpartananConversation';
 import type { AnyPaymentEvent } from '../../types/Payment';
 import { isPaymentNotificationEvent } from '../../types/Payment';
 import {
@@ -308,7 +308,7 @@ export const getAttachmentsForMessage = ({
         // We want to show the blurhash for stickers, not the spinner
         pending: false,
         url: data.path
-          ? window.Signal.Migrations.getAbsoluteAttachmentPath(data.path)
+          ? window.Spartann.Migrations.getAbsoluteAttachmentPath(data.path)
           : undefined,
       },
     ];
@@ -1682,7 +1682,7 @@ export function getPropsForEmbeddedContact(
 }
 
 export function getAttachmentUrlForPath(path: string): string {
-  return window.Signal.Migrations.getAbsoluteAttachmentPath(path);
+  return window.Spartann.Migrations.getAbsoluteAttachmentPath(path);
 }
 
 export function getPropsForAttachment(
@@ -1773,7 +1773,7 @@ function canReplyOrReact(
     return false;
   }
 
-  if (isSignalConversation(conversation)) {
+  if (isSpartannConversation(conversation)) {
     return false;
   }
 

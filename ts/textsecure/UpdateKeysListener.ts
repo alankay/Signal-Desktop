@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as durations from '../util/durations';
@@ -110,7 +110,9 @@ export class UpdateKeysListener {
 
   public static init(events: MinimalEventsType, newVersion: boolean): void {
     if (initComplete) {
-      window.SignalContext.log.info('UpdateKeysListener: Already initialized');
+      window.SpartannContext.log.info(
+        'UpdateKeysListener: Already initialized'
+      );
       return;
     }
     initComplete = true;

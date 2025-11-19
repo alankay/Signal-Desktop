@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { omit } from 'lodash';
@@ -18,19 +18,19 @@ export async function writeDraftAttachment(
     throw new Error('writeDraftAttachment: Cannot write pending attachment');
   }
 
-  const path = await window.Signal.Migrations.writeNewDraftData(
+  const path = await window.Spartann.Migrations.writeNewDraftData(
     attachment.data
   );
 
   const screenshotPath = attachment.screenshotData
-    ? await window.Signal.Migrations.writeNewDraftData(
+    ? await window.Spartann.Migrations.writeNewDraftData(
         attachment.screenshotData
       )
     : undefined;
 
   let dimensions: { width?: number; height?: number } = {};
   if (isImageAttachment(attachment)) {
-    const url = window.Signal.Migrations.getAbsoluteDraftPath(path);
+    const url = window.Spartann.Migrations.getAbsoluteDraftPath(path);
 
     try {
       dimensions = await getImageDimensions({

@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable @typescript-eslint/no-non-null-assertion */
@@ -151,7 +151,7 @@ describe('updateConversationsWithUuidLookup', () => {
   beforeEach(() => {
     sinonSandbox = sinon.createSandbox();
 
-    sinonSandbox.stub(window.Signal.Data, 'updateConversation');
+    sinonSandbox.stub(window.Spartann.Data, 'updateConversation');
 
     fakeCdsLookup = sinonSandbox.stub().resolves(new Map());
     fakeCheckAccountExistence = sinonSandbox.stub().resolves(false);

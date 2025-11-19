@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -23,7 +23,7 @@ describe('AccountManager', () => {
 
   const ourAci = generateAci();
   const ourPni = generatePni();
-  const identityKey = window.Signal.Curve.generateKeyPair();
+  const identityKey = window.Spartann.Curve.generateKeyPair();
   const pubKey = getRandomBytes(33);
   const privKey = getRandomBytes(32);
 

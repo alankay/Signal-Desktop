@@ -90,7 +90,7 @@
   },
   "icu:privacyPolicy": {
     "messageformat": "Uslovi i pravila privatnosti",
-    "description": "Shown in the about box for the link to https://signal.org/legal"
+    "description": "Shown in the about box for the link to https://spartan.org/legal"
   },
   "icu:appleSilicon": {
     "messageformat": "Apple silicon",
@@ -113,7 +113,7 @@
     "description": "Title of a popup if the database cannot start up properly"
   },
   "icu:databaseError__detail": {
-    "messageformat": "Došlo je do greške u bazi podataka. Možete kopirati grešku i kontaktirati podršku za Signal kako biste riješili problem. Ako trebate odmah koristiti Signal, možete izbrisati svoje podatke i izvršiti ponovno pokretanje.\n\nKontaktirajte podršku tako što ćete posjetiti: {link}",
+    "messageformat": "Došlo je do greške u bazi podataka. Možete kopirati grešku i kontaktirati podršku za Spartann kako biste riješili problem. Ako trebate odmah koristitiSpartanan, možete izbrisati svoje podatke i izvršiti ponovno pokretanje.\n\nKontaktirajte podršku tako što ćete posjetiti: {link}",
     "description": "Description shown in a popup if the database cannot start up properly"
   },
   "icu:deleteAndRestart": {
@@ -125,12 +125,12 @@
     "description": "Header of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__deleteDataConfirmation__detail": {
-    "messageformat": "Sva vaša historija poruka i mediji će biti trajno izbrisani s ovog uređaja. Moći ćete koristiti Signal na ovom uređaju nakon ponovnog povezivanja. Ovim se neće izbrisati nikakvi podaci sa vašeg telefona.",
+    "messageformat": "Sva vaša historija poruka i mediji će biti trajno izbrisani s ovog uređaja. Moći ćete koristiti Spartann na ovom uređaju nakon ponovnog povezivanja. Ovim se neće izbrisati nikakvi podaci sa vašeg telefona.",
     "description": "Description of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__startOldVersion": {
-    "messageformat": "Verzija vaše baze podataka ne odgovara ovoj verziji Signala. Provjerite otvarate li najnoviju verziju Signala na svom računaru.",
-    "description": "Text in a popup shown if the app cannot start because the user started an older version of Signal"
+    "messageformat": "Verzija vaše baze podataka ne odgovara ovoj verziji Spartanna. Provjerite otvarate li najnoviju verzijuSpartanana na svom računaru.",
+    "description": "Text in a popup shown if the app cannot start because the user started an older version of Spartann"
   },
   "icu:mainMenuFile": {
     "messageformat": "&Datoteka",
@@ -177,7 +177,7 @@
     "description": "Application menu command to show all application windows"
   },
   "icu:appMenuQuit": {
-    "messageformat": "Napusti Signal",
+    "messageformat": "Napusti Spartann",
     "description": "Application menu command to close the application"
   },
   "icu:editMenuUndo": {
@@ -289,7 +289,7 @@
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:avatarMenuUpdateAvailable": {
-    "messageformat": "Ažuriraj Signal",
+    "messageformat": "Ažuriraj Spartann",
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:loading": {
@@ -369,7 +369,7 @@
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Update": {
-    "messageformat": "Ažuriraj Signal",
+    "messageformat": "Ažuriraj Spartann",
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Profile": {
@@ -473,7 +473,7 @@
     "description": "Header shown on the first screen in the data import process"
   },
   "icu:loadDataDescription": {
-    "messageformat": "Upravo ste prošli kroz postupak izvoza i vaši kontakti i poruke strpljivo čekaju na vašem računaru. Odaberite folder koji sadrži vaše sačuvane podatke Signala.",
+    "messageformat": "Upravo ste prošli kroz postupak izvoza i vaši kontakti i poruke strpljivo čekaju na vašem računaru. Odaberite folder koji sadrži vaše sačuvane podatke Spartanna.",
     "description": "Introduction to the process of importing messages and contacts from disk"
   },
   "icu:importChooserTitle": {
@@ -489,7 +489,7 @@
     "description": "Header of screen shown as data is import"
   },
   "icu:importErrorFirst": {
-    "messageformat": "Provjerite jeste li odabrali odgovarajući direktorij koji sadrži vaše sačuvane podatke Signala. Naziv direktorija treba počinjati sa \"Signal Export.\" Također možete sačuvati novu kopiju podataka u Chrome aplikaciji.",
+    "messageformat": "Provjerite jeste li odabrali odgovarajući direktorij koji sadrži vaše sačuvane podatke Spartanna. Naziv direktorija treba počinjati sa Spartanan Export.\" Također možete sačuvati novu kopiju podataka u Chrome aplikaciji.",
     "description": "Message shown if the import went wrong; first paragraph"
   },
   "icu:importErrorSecond": {
@@ -505,7 +505,7 @@
     "description": "Header shown on the screen at the end of a successful import process"
   },
   "icu:importCompleteStartButton": {
-    "messageformat": "Počni koristiti Signal Desktop",
+    "messageformat": "Počni koristiti Spartann Desktop",
     "description": "Button shown at end of successful import process, nothing left but a restart"
   },
   "icu:importCompleteLinkButton": {
@@ -589,11 +589,11 @@
     "description": "When there are multiple previously-verified group members with safety number changes, a banner will be shown. The list of contacts with safety number changes is shown, and this text introduces that list."
   },
   "icu:changedRightAfterVerify": {
-    "messageformat": "Sigurnosni broj koji pokušavate potvrditi se promijenio. Pregledajte novi sigurnosni broj s kontaktom {name1}. Nemojte zaboraviti da ova promjena može značiti da neko pokušava presresti vašu komunikaciju ili da je {name2} jednostavno ponovo instalirao/la Signal.",
+    "messageformat": "Sigurnosni broj koji pokušavate potvrditi se promijenio. Pregledajte novi sigurnosni broj s kontaktom {name1}. Nemojte zaboraviti da ova promjena može značiti da neko pokušava presresti vašu komunikaciju ili da je {name2} jednostavno ponovo instalirao/la Spartann.",
     "description": "Shown on the safety number screen when the user has selected to verify/unverify a contact's safety number, and we immediately discover a safety number change"
   },
   "icu:safetyNumberChangeDialog__message": {
-    "messageformat": "Sljedeće osobe su možda ponovo instalirale Signal ili su promijenile uređaje. Kliknite na primaoca da potvrdite njegov novi sigurnosni broj. Ta radnja nije obavezna.",
+    "messageformat": "Sljedeće osobe su možda ponovo instalirale Spartann ili su promijenile uređaje. Kliknite na primaoca da potvrdite njegov novi sigurnosni broj. Ta radnja nije obavezna.",
     "description": "Shown on confirmation dialog when user attempts to send a message"
   },
   "icu:safetyNumberChangeDialog__pending-messages": {
@@ -605,7 +605,7 @@
     "description": "Shown to enter 'review' mode if more than five contacts have changed safety numbers"
   },
   "icu:safetyNumberChangeDialog__many-contacts": {
-    "messageformat": "{count, plural, one {Imate {count,number} kontakt koji je možda ponovo instalirao Signal ili je promijenio uređaj. Možete pregledati sigurnosne brojeve te osobe prije slanja.} few {Imate {count,number} kontakta koja su možda ponovo instalirala Signal ili su promijenila uređaje. Možete pregledati sigurnosne brojeve tih osoba prije slanja.} many {Imate {count,number} kontakata koji su možda ponovo instalirali Signal ili su promijenili uređaje. Možete pregledati sigurnosne brojeve tih osoba prije slanja.} other {Imate {count,number} kontakata koji su možda ponovo instalirali Signal ili su promijenili uređaje. Možete pregledati sigurnosne brojeve tih osoba prije slanja.}}",
+    "messageformat": "{count, plural, one {Imate {count,number} kontakt koji je možda ponovo instalirao Spartann ili je promijenio uređaj. Možete pregledati sigurnosne brojeve te osobe prije slanja.} few {Imate {count,number} kontakta koja su možda ponovo instaliralaSpartanan ili su promijenila uređaje. Možete pregledati sigurnosne brojeve tih osoba prije slanja.} many {Imate {count,number} kontakata koji su možda ponovo instaliralSpartantan ili su promijenili uređaje. Možete pregledati sigurnosne brojeve tih osoba prije slanja.} other {Imate {count,number} kontakata koji su možda ponovo instaliraSpartanrtan ili su promijenili uređaje. Možete pregledati sigurnosne brojeve tih osoba prije slanja.}}",
     "description": "Shown during an attempted send when more than five contacts have changed their safety numbers"
   },
   "icu:safetyNumberChangeDialog__post-review": {
@@ -637,7 +637,7 @@
     "description": "Label for button that opens context menu for story"
   },
   "icu:identityKeyErrorOnSend": {
-    "messageformat": "Sigurnosni broj koji s kontaktom {name1} se promijenio. To može značiti da neko pokušava presresti vašu komunikaciju ili da je {name2} jednostavno ponovo instalirao/la Signal. Možda želite potvrditi svoj sigurnosni broj s ovim kontaktom.",
+    "messageformat": "Sigurnosni broj koji s kontaktom {name1} se promijenio. To može značiti da neko pokušava presresti vašu komunikaciju ili da je {name2} jednostavno ponovo instalirao/la Spartann. Možda želite potvrditi svoj sigurnosni broj s ovim kontaktom.",
     "description": "Shown when user clicks on a failed recipient in the message detail view after an identity key change"
   },
   "icu:sendAnyway": {
@@ -650,7 +650,7 @@
   },
   "icu:safetyNumberChangeDialog_done": {
     "messageformat": "Uredu",
-    "description": "Used when there are enough safety number changes to require an explicit review step, to signal that the review is complete."
+    "description": "Used when there are enough safety number changes to require an explicit review step, to Spartann that the review is complete."
   },
   "icu:callAnyway": {
     "messageformat": "Svakako nazovi",
@@ -677,7 +677,7 @@
     "description": "Description of what will happen with your debug log"
   },
   "icu:debugLogError": {
-    "messageformat": "Nešto nije u redu s prijenosom! Pošaljite e-poruku na support@signal.org i priložite zapisnik kao tekstualni dokument.",
+    "messageformat": "Nešto nije u redu s prijenosom! Pošaljite e-poruku na support@Spartann.org i priložite zapisnik kao tekstualni dokument.",
     "description": "Error message a recommendations if debug log upload fails"
   },
   "icu:debugLogSuccess": {
@@ -768,7 +768,7 @@
     "description": "(Deleted 11/01/2023) Title of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p1": {
-    "messageformat": "Sigurnosni brojevi se ažuriraju tokom prelaznog perioda kako bi se omogućile nadolazeće funkcije privatnosti u Signalu.",
+    "messageformat": "Sigurnosni brojevi se ažuriraju tokom prelaznog perioda kako bi se omogućile nadolazeće funkcije privatnosti u Spartannu.",
     "description": "(Deleted 11/01/2023) Paragraph 1 of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p2": {
@@ -807,7 +807,7 @@
     "description": "Header for a key change dialog"
   },
   "icu:identityChanged": {
-    "messageformat": "Your safety number with this contact has changed. This could either mean that someone is trying to intercept your communication, or this contact simply reinstalled Signal. You may wish to verify the new safety number below."
+    "messageformat": "Your safety number with this contact has changed. This could either mean that someone is trying to intercept your communication, or this contact simply reinstalled Spartann. You may wish to verify the new safety number below."
   },
   "icu:incomingError": {
     "messageformat": "Greška u obradi dolazne poruke"
@@ -870,15 +870,15 @@
   },
   "icu:loadingPreview": {
     "messageformat": "Učitavanje pregleda…",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedPreviewThumbnail": {
     "messageformat": "Pregled nedovršene verzije sličice za {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:previewThumbnail": {
     "messageformat": "Pregled linka sličice za {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedImageAttachment": {
     "messageformat": "Prilog slike nedovršene verzije: {path}",
@@ -973,18 +973,18 @@
   },
   "icu:joinTheBeta": {
     "messageformat": "Pridružite se beta verziji",
-    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Signal Desktop"
+    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Spartann Desktop"
   },
-  "icu:signalDesktopPreferences": {
-    "messageformat": "Postavke za Signal Desktop",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+  "icu:SpartannDesktopPreferences": {
+    "messageformat": "Postavke za Spartann Desktop",
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:signalDesktopStickerCreator": {
+  "icu:SpartannDesktopStickerCreator": {
     "messageformat": "Kreator paketa naljepnica",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:aboutSignalDesktop": {
-    "messageformat": "Informacije o Signal Desktopu",
+  "icu:aboutSpartannDesktop": {
+    "messageformat": "Informacije o Spartann Desktopu",
     "description": "Item under the Help menu, which opens a small about window"
   },
   "icu:screenShareWindow": {
@@ -1007,8 +1007,8 @@
     "messageformat": "Odustani",
     "description": "Command in the tray icon menu, to quit the application"
   },
-  "icu:signalDesktop": {
-    "messageformat": "Signal Desktop",
+  "icu:SpartannDesktop": {
+    "messageformat": "Spartann Desktop",
     "description": "Tooltip for the tray icon"
   },
   "icu:search": {
@@ -1059,8 +1059,8 @@
     "messageformat": "Pronađite po broju telefona",
     "description": "Shown when search could be a valid phone number, with one sub-item that will kick off the search"
   },
-  "icu:welcomeToSignal": {
-    "messageformat": "Welcome to Signal"
+  "icu:welcomeToSpartann": {
+    "messageformat": "Welcome to Spartann"
   },
   "icu:whatsNew": {
     "messageformat": "Pogledajte {whatsNew} u ovom ažuriranju",
@@ -1084,7 +1084,7 @@
   },
   "icu:sendMessageToContact": {
     "messageformat": "Pošalji poruku",
-    "description": "Shown when you are sent a contact and that contact has a signal account"
+    "description": "Shown when you are sent a contact and that contact has a Spartann account"
   },
   "icu:home": {
     "messageformat": "kuća",
@@ -1191,15 +1191,15 @@
     "description": "Shown in iOS theme when you or someone quotes to a message which is not from you"
   },
   "icu:audioPermissionNeeded": {
-    "messageformat": "Za slanje glasovnih poruka, dozvolite Signal Desktopu da pristupi vašem mikrofonu.",
+    "messageformat": "Za slanje glasovnih poruka, dozvolite Spartann Desktopu da pristupi vašem mikrofonu.",
     "description": "Shown if the user attempts to send an audio message without audio permissions turned on"
   },
   "icu:audioCallingPermissionNeeded": {
-    "messageformat": "Za pozivanje, morate dozvoliti Signal Desktopu da pristupi vašem mikrofonu.",
+    "messageformat": "Za pozivanje, morate dozvoliti Spartann Desktopu da pristupi vašem mikrofonu.",
     "description": "Shown if the user attempts access the microphone for calling without audio permissions turned on"
   },
   "icu:videoCallingPermissionNeeded": {
-    "messageformat": "Za vidio pozivanje, morate dozvoliti Signal Desktopu da pristupi vašoj kameri.",
+    "messageformat": "Za vidio pozivanje, morate dozvoliti Spartann Desktopu da pristupi vašoj kameri.",
     "description": "Shown if the user attempts access the camera for video calling without video permissions turned on"
   },
   "icu:allowAccess": {
@@ -1239,15 +1239,15 @@
     "description": "Shown in a button when a conversation is unmuted and can be muted"
   },
   "icu:cannotUpdateDetail": {
-    "messageformat": "Signal se nije mogao ažurirati. {retry} ili posjetite {url} da ga ručno instalirate. Zatim {support} u vezi s ovim problemom",
+    "messageformat": "Spartann se nije mogao ažurirati. {retry} ili posjetite {url} da ga ručno instalirate. Zatim {support} u vezi s ovim problemom",
     "description": "Shown if a general error happened while trying to install update package"
   },
   "icu:cannotUpdateRequireManualDetail": {
-    "messageformat": "Signal se nije mogao ažurirati. Posjetite {url} da ga ručno instalirate. Zatim,{support} u vezi s ovim problemom",
+    "messageformat": "Spartann se nije mogao ažurirati. Posjetite {url} da ga ručno instalirate. Zatim,{support} u vezi s ovim problemom",
     "description": "Shown if a general error happened while trying to install update package and manual update is required"
   },
   "icu:readOnlyVolume": {
-    "messageformat": "Signal Desktop je vjerovatno u macOS karanteni i neće se moći automatski ažurirati. Pokušajte premjestiti {app} u {folder}pomoću Istraživača.",
+    "messageformat": "Spartann Desktop je vjerovatno u macOS karanteni i neće se moći automatski ažurirati. Pokušajte premjestiti {app} u {folder}pomoću Istraživača.",
     "description": "Shown on MacOS if running on a read-only volume and we cannot update"
   },
   "icu:ok": {
@@ -1303,7 +1303,7 @@
     "description": "Text shown in the confirmation dialog for deleting a message locally"
   },
   "icu:deleteForEveryoneWarning": {
-    "messageformat": "Ova će se poruka izbrisati za sve učesnike u chatu ako koriste noviju verziju Signala. Moći će vidjeti da ste vi izbrisali poruku.",
+    "messageformat": "Ova će se poruka izbrisati za sve učesnike u chatu ako koriste noviju verziju Spartanna. Moći će vidjeti da ste vi izbrisali poruku.",
     "description": "Text shown in the confirmation dialog for deleting a message for everyone"
   },
   "icu:from": {
@@ -1467,7 +1467,7 @@
     "description": "Shown in timeline when session is automatically reset, to provide access to a popup info dialog"
   },
   "icu:ChatRefresh--summary": {
-    "messageformat": "Signal koristi sveobuhvatno šifriranje i možda će ponekad morati osvježiti vašu sesiju chata. To neće utjecati na sigurnost chata, ali možda možete propustiti poruku od ovog kontakta i možete zatražiti da je ponovo pošalju.",
+    "messageformat": "Spartann koristi sveobuhvatno šifriranje i možda će ponekad morati osvježiti vašu sesiju chata. To neće utjecati na sigurnost chata, ali možda možete propustiti poruku od ovog kontakta i možete zatražiti da je ponovo pošalju.",
     "description": "Shown on explainer dialog available from chat session refreshed timeline events"
   },
   "icu:ChatRefresh--contactSupport": {
@@ -1567,31 +1567,31 @@
     "description": "Used in the media gallery documents tab to visually represent a file"
   },
   "icu:installWelcome": {
-    "messageformat": "Welcome to Signal Desktop",
+    "messageformat": "Welcome to Spartann Desktop",
     "description": "Welcome title on the install page"
   },
   "icu:installTagline": {
-    "messageformat": "Privacy is possible. Signal makes it easy.",
+    "messageformat": "Privacy is possible. Spartann makes it easy.",
     "description": "Tagline displayed under 'installWelcome' string on the install page"
   },
   "icu:linkedDevices": {
     "messageformat": "Uvezani uređaji",
-    "description": "Used in the guidance to help people find the 'link new device' area of their Signal mobile app"
+    "description": "Used in the guidance to help people find the 'link new device' area of their Spartann mobile app"
   },
   "icu:linkNewDevice": {
     "messageformat": "Uveži novi uređaj",
-    "description": "The menu option shown in Signal iOS to add a new linked device"
+    "description": "The menu option shown in Spartann iOS to add a new linked device"
   },
   "icu:Install__learn-more": {
     "messageformat": "Saznajte više",
     "description": "Button text for learn more button during error screen"
   },
   "icu:Install__scan-this-code": {
-    "messageformat": "Skenirajte ovaj kôd u aplikaciji Signal na telefonu",
+    "messageformat": "Skenirajte ovaj kôd u aplikaciji Spartann na telefonu",
     "description": "Title of the device link screen. Also used as alt text for the QR code on the device link screen"
   },
   "icu:Install__instructions__1": {
-    "messageformat": "Otvorite Signal na telefonu",
+    "messageformat": "Otvorite Spartann na telefonu",
     "description": "Instructions on the device link screen"
   },
   "icu:Install__instructions__2": {
@@ -1654,7 +1654,7 @@
     "messageformat": "Sorry, you have too many devices linked already. Try removing some."
   },
   "icu:installTooOld": {
-    "messageformat": "Ažurirajte Signal na ovom uređaju da povežete telefon."
+    "messageformat": "Ažurirajte Spartann na ovom uređaju da povežete telefon."
   },
   "icu:installErrorHeader": {
     "messageformat": "Nešto nije u redu!"
@@ -1806,19 +1806,19 @@
     "description": "Shown in the calling lobby to describe who is in the call"
   },
   "icu:calling__pre-call-info--will-ring-1": {
-    "messageformat": "Signal će pozvati {person}",
+    "messageformat": "Spartann će pozvati {person}",
     "description": "Shown in the calling lobby to describe who will be rung"
   },
   "icu:calling__pre-call-info--will-ring-2": {
-    "messageformat": "Signal će pozvati {first} i {second}",
+    "messageformat": "Spartann će pozvati {first} i {second}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-3": {
-    "messageformat": "Signal će pozvati {first}, {second} i {third}",
+    "messageformat": "Spartann će pozvati {first}, {second} i {third}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-many": {
-    "messageformat": "Signal će pozvati {first}, {second} i njih još {others}",
+    "messageformat": "Spartann će pozvati {first}, {second} i njih još {others}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-notify-1": {
@@ -1874,7 +1874,7 @@
     "description": "Body text for the share screen notification"
   },
   "icu:calling__presenting--info": {
-    "messageformat": "Signal dijeli {window}.",
+    "messageformat": "Spartann dijeli {window}.",
     "description": "Text that appears in the screen sharing controller to inform person that they are presenting"
   },
   "icu:calling__presenting--stop": {
@@ -1898,7 +1898,7 @@
     "description": "Shown as the title for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--macos-permission-description": {
-    "messageformat": "Signalu je potrebno odobrenje da pristupi snimku ekrana vašeg računara.",
+    "messageformat": "Spartannu je potrebno odobrenje da pristupi snimku ekrana vašeg računara.",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step1": {
@@ -1910,7 +1910,7 @@
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step3": {
-    "messageformat": "Na desnoj strani, označite okvir pored Signala. Ako ne vidite Signal na listi, kliknite + da ga dodate.",
+    "messageformat": "Na desnoj strani, označite okvir pored Spartanna. Ako ne viditeSpartanan na listi, kliknite + da ga dodate.",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-open": {
@@ -1926,7 +1926,7 @@
     "description": "Description of the always relay calls setting"
   },
   "icu:alwaysRelayCallsDetail": {
-    "messageformat": "Preusmjeri sve pozive na Signal server kako bi Vaša IP adresa bila skrivena od sagovornika. Aktiviranjem ove opcije smanjit će se kvalitet poziva.",
+    "messageformat": "Preusmjeri sve pozive na Spartann server kako bi Vaša IP adresa bila skrivena od sagovornika. Aktiviranjem ove opcije smanjit će se kvalitet poziva.",
     "description": "Details describing the always relay calls setting"
   },
   "icu:permissions": {
@@ -1954,12 +1954,12 @@
     "description": "Description of the text-formatting popover menu setting"
   },
   "icu:spellCheckWillBeEnabled": {
-    "messageformat": "Provjera pravopisa će se omogućiti sljedeći put kada pokrenete Signal.",
-    "description": "Shown when the user enables spellcheck to indicate that they must restart Signal."
+    "messageformat": "Provjera pravopisa će se omogućiti sljedeći put kada pokrenete Spartann.",
+    "description": "Shown when the user enables spellcheck to indicate that they must restart Spartann."
   },
   "icu:spellCheckWillBeDisabled": {
-    "messageformat": "Provjera pravopisa će se onemogućiti sljedeći put kada pokrenete Signal.",
-    "description": "Shown when the user disables spellcheck to indicate that they must restart Signal."
+    "messageformat": "Provjera pravopisa će se onemogućiti sljedeći put kada pokrenete Spartann.",
+    "description": "Shown when the user disables spellcheck to indicate that they must restart Spartann."
   },
   "icu:SystemTraySetting__minimize-to-system-tray": {
     "messageformat": "Minimiziraj sistemsku traku",
@@ -2002,8 +2002,8 @@
     "description": "Message shown to user when app is disconnected and data deleted"
   },
   "icu:deleteOldIndexedDBData": {
-    "messageformat": "Imate zastarjele podatke od ranije instalacije Signal Desktopa. Ako se odlučite nastaviti, izbrisat će se i počet ćete ispočetka.",
-    "description": "Shown if user last ran Signal Desktop before October 2018"
+    "messageformat": "Imate zastarjele podatke od ranije instalacije Spartann Desktopa. Ako se odlučite nastaviti, izbrisat će se i počet ćete ispočetka.",
+    "description": "Shown if user last ran Spartann Desktop before October 2018"
   },
   "icu:deleteOldData": {
     "messageformat": "Izbriši stare podatke",
@@ -2084,11 +2084,11 @@
     "description": "Text that links to a support article on verifying safety numbers"
   },
   "icu:expiredWarning": {
-    "messageformat": "This version of Signal Desktop has expired. Please upgrade to the latest version to continue messaging.",
+    "messageformat": "This version of Spartann Desktop has expired. Please upgrade to the latest version to continue messaging.",
     "description": "Warning notification that this version of the app has expired"
   },
   "icu:upgrade": {
-    "messageformat": "Kliknite da posjetite signal.org/download",
+    "messageformat": "Kliknite da posjetite Spartann.org/download",
     "description": "Label text for button to upgrade the app to the latest version"
   },
   "icu:mediaMessage": {
@@ -2104,7 +2104,7 @@
     "description": "Label for contact and group sync settings"
   },
   "icu:syncExplanation": {
-    "messageformat": "Import all Signal groups and contacts from your mobile device.",
+    "messageformat": "Import all Spartann groups and contacts from your mobile device.",
     "description": "Explanatory text for sync settings"
   },
   "icu:lastSynced": {
@@ -2288,7 +2288,7 @@
     "description": "Name for the conversation with your own phone number"
   },
   "icu:noteToSelfHero": {
-    "messageformat": "U ovom chatu možete dodati bilješke za sebe. Ako Signal koristite na više uređaja, ove će bilješke biti sinhronizovane na njima.",
+    "messageformat": "U ovom chatu možete dodati bilješke za sebe. Ako Spartann koristite na više uređaja, ove će bilješke biti sinhronizovane na njima.",
     "description": "Description for the Note to Self conversation"
   },
   "icu:notificationDrawAttention": {
@@ -2341,22 +2341,22 @@
   },
   "icu:Toast--failed-to-fetch-username": {
     "messageformat": "Dohvatanje korisničkog imena nije uspjelo. Provjerite vezu i pokušajte ponovo.",
-    "description": "Shown if request to Signal servers to find username fails"
+    "description": "Shown if request to Spartann servers to find username fails"
   },
   "icu:Toast--failed-to-fetch-phone-number": {
     "messageformat": "Dohvatanje broja telefona nije uspjelo. Provjerite vezu i pokušajte ponovo.",
-    "description": "Shown if request to Signal servers to find phone number fails"
+    "description": "Shown if request to Spartann servers to find phone number fails"
   },
   "icu:ToastManager__CannotEditMessage_24": {
     "messageformat": "Izmjene se mogu primijeniti samo u roku od 24 sata od trenutka kada ste poslali ovu poruku.",
     "description": "Error message when you try to send an edit after message becomes too old"
   },
   "icu:startConversation--username-not-found": {
-    "messageformat": "Korisnik nije pronađen. {atUsername} nije korisnik/ca Signala; provjerite jeste li unijeli potpuno korisničko ime.",
+    "messageformat": "Korisnik nije pronađen. {atUsername} nije korisnik/ca Spartanna; provjerite jeste li unijeli potpuno korisničko ime.",
     "description": "Shown in dialog if username is not found. Note that 'username' will be the output of at-username"
   },
   "icu:startConversation--phone-number-not-found": {
-    "messageformat": "Korisnik nije pronađen. \"{phoneNumber}\" nije korisnik/ca Signala.",
+    "messageformat": "Korisnik nije pronađen. \"{phoneNumber}\" nije korisnik/ca Spartanna.",
     "description": "Shown in dialog if phone number is not found."
   },
   "icu:startConversation--phone-number-not-valid": {
@@ -2384,7 +2384,7 @@
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-group-size__body": {
-    "messageformat": "Signal grupe mogu sadržavati najviše sljedeći broj članova: {max,number}.",
+    "messageformat": "Spartann grupe mogu sadržavati najviše sljedeći broj članova: {max,number}.",
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__title": {
@@ -2392,7 +2392,7 @@
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__body": {
-    "messageformat": "Signal grupe najbolje funkcioniraju s manje od sljedećeg broja članova: {max,number}. Ako dodate više članova, prouzrokovat ćete kašnjenja prilikom slanja i primanja poruka.",
+    "messageformat": "Spartann grupe najbolje funkcioniraju s manje od sljedećeg broja članova: {max,number}. Ako dodate više članova, prouzrokovat ćete kašnjenja prilikom slanja i primanja poruka.",
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:setGroupMetadata__title": {
@@ -2444,7 +2444,7 @@
     "description": "When a person inputs a number that is invalid"
   },
   "icu:unlinkedWarning": {
-    "messageformat": "Kliknite da ponovo povežete Signal Desktop sa svojim mobilnim uređajem i da nastavite razmjenjivati poruke."
+    "messageformat": "Kliknite da ponovo povežete Spartann Desktop sa svojim mobilnim uređajem i da nastavite razmjenjivati poruke."
   },
   "icu:unlinked": {
     "messageformat": "Unlinked"
@@ -2462,17 +2462,17 @@
     "messageformat": "kontaktirajte podršku"
   },
   "icu:autoUpdateNewVersionMessage": {
-    "messageformat": "Kliknite da ponovo pokrenete Signal"
+    "messageformat": "Kliknite da ponovo pokrenete Spartann"
   },
   "icu:downloadNewVersionMessage": {
     "messageformat": "Kliknite da preuzmete ažuriranje"
   },
   "icu:downloadFullNewVersionMessage": {
-    "messageformat": "Ažuriranje signala nije uspjelo. Kliknite da pokušate ponovo.",
+    "messageformat": "Ažuriranje Spartanna nije uspjelo. Kliknite da pokušate ponovo.",
     "description": "Shown in update dialog when partial update fails and we have to ask user to download full update"
   },
   "icu:autoUpdateRestartButtonLabel": {
-    "messageformat": "Restart Signal"
+    "messageformat": "Restart Spartann"
   },
   "icu:autoUpdateLaterButtonLabel": {
     "messageformat": "Kasnije"
@@ -2574,7 +2574,7 @@
   },
   "icu:message--getDescription--unsupported-message": {
     "messageformat": "Nepodržana poruka",
-    "description": "Shown in notifications and in the left pane when a message has features too new for this signal install."
+    "description": "Shown in notifications and in the left pane when a message has features too new for this Spartann install."
   },
   "icu:message--getDescription--disappearing-media": {
     "messageformat": "Mediji za jednokratni prikaz",
@@ -2613,7 +2613,7 @@
     "description": "Shown in a message's bubble when you've sent a donation badge to a contact."
   },
   "icu:message--donation--unopened--label": {
-    "messageformat": "{sender} je donirao/la Signalu u vaše ime",
+    "messageformat": "{sender} je donirao/la Spartannu u vaše ime",
     "description": "Shown in a message's bubble when you've received a donation badge from a contact."
   },
   "icu:message--donation--unopened--toast--incoming": {
@@ -2685,7 +2685,7 @@
     "description": "The title of the outgoing donation badge detail dialog"
   },
   "icu:modal--donation--description": {
-    "messageformat": "Donirali ste Signalu u ime korisnika/ce {name}. Imat će opciju da pokažu svoju podršku na svom profilu.",
+    "messageformat": "Donirali ste Spartannu u ime korisnika/ce {name}. Imat će opciju da pokažu svoju podršku na svom profilu.",
     "description": "The description of the outgoing donation badge detail dialog"
   },
   "icu:stickers--toast--InstallFailed": {
@@ -2709,11 +2709,11 @@
     "description": "Shown in the sticker pack manager when you don't have any installed sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks": {
-    "messageformat": "Signal umjetnički serijal",
+    "messageformat": "Spartann umjetnički serijal",
     "description": "Shown in the sticker pack manager above the default sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks--Empty": {
-    "messageformat": "Nije dostupna nijedna naljepnica Signal umjetnika",
+    "messageformat": "Nije dostupna nijedna naljepnica Spartann umjetnika",
     "description": "Shown in the sticker pack manager when there are no blessed sticker packs available."
   },
   "icu:stickers--StickerManager--ReceivedPacks": {
@@ -2738,15 +2738,15 @@
   },
   "icu:stickers--StickerManager--Introduction--Image": {
     "messageformat": "Predstavljamo naljepnice: Bandit Mačak",
-    "description": "Alt text on a tooltip image when the user upgrades to a version of Signal supporting stickers."
+    "description": "Alt text on a tooltip image when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Title": {
     "messageformat": "Predstavljamo naljepnice",
-    "description": "Shown as the title on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the title on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Body": {
     "messageformat": "Zašto pisati riječi kad možete koristiti naljepnice?",
-    "description": "Shown as the body on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the body on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerPicker--Open": {
     "messageformat": "Otvorite alat za biranje naljepnica",
@@ -2889,20 +2889,20 @@
     "description": "When a message is too long this is the affordance to expand the message"
   },
   "icu:Message--unsupported-message": {
-    "messageformat": "{contact} vam je poslao/la poruku koja se ne može obraditi niti prikazati jer koristi novu funkciju Signala."
+    "messageformat": "{contact} vam je poslao/la poruku koja se ne može obraditi niti prikazati jer koristi novu funkciju Spartanna."
   },
   "icu:Message--unsupported-message-ask-to-resend": {
-    "messageformat": "Možete zatražiti da {contact}  ponovo pošalje poruku sada kada koristite ažuriranu verziju Signala."
+    "messageformat": "Možete zatražiti da {contact}  ponovo pošalje poruku sada kada koristite ažuriranu verziju Spartanna."
   },
   "icu:Message--from-me-unsupported-message": {
-    "messageformat": "Jedan od vaših uređaja je poslao poruku koja se ne može obraditi niti prikazati jer koristi novu funkciju Signala."
+    "messageformat": "Jedan od vaših uređaja je poslao poruku koja se ne može obraditi niti prikazati jer koristi novu funkciju Spartanna."
   },
   "icu:Message--from-me-unsupported-message-ask-to-resend": {
-    "messageformat": "Buduće poruke poput ove će se sinhronizirati sada kada koristite ažuriranu verziju Signala."
+    "messageformat": "Buduće poruke poput ove će se sinhronizirati sada kada koristite ažuriranu verziju Spartanna."
   },
-  "icu:Message--update-signal": {
-    "messageformat": "Ažuriraj Signal",
-    "description": "Text for a button which will take user to Signal download page"
+  "icu:Message--update-Spartann": {
+    "messageformat": "Ažuriraj Spartann",
+    "description": "Text for a button which will take user to Spartann download page"
   },
   "icu:Message--tap-to-view-expired": {
     "messageformat": "Viđeno",
@@ -3241,11 +3241,11 @@
     "description": "A toast that shows up when user marks a conversation as unread"
   },
   "icu:SendEdit--dialog--title": {
-    "messageformat": "Samo Signal beta",
+    "messageformat": "Samo Spartann beta",
     "description": "(deleted 8/30) Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body": {
-    "messageformat": "Uređivanje poruka je dostupno samo korisnicima Signala beta. Ako uredite poruku, bit će vidljiva samo osobama koje koriste najnoviju verziju Signala beta.",
+    "messageformat": "Uređivanje poruka je dostupno samo korisnicima Spartanna beta. Ako uredite poruku, bit će vidljiva samo osobama koje koriste najnoviju verzijuSpartanana beta.",
     "description": "(deleted 8/30) Body text of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--title2": {
@@ -3253,7 +3253,7 @@
     "description": "Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body2": {
-    "messageformat": "Ako uredite poruku, bit će vidljiva samo osobama koje koriste najnovije verzije Signala. Moći će vidjeti da ste uredili poruku.",
+    "messageformat": "Ako uredite poruku, bit će vidljiva samo osobama koje koriste najnovije verzije Spartanna. Moći će vidjeti da ste uredili poruku.",
     "description": "Body text of the modal shown before sending your first edit message"
   },
   "icu:SendFormatting--dialog--title": {
@@ -3261,23 +3261,23 @@
     "description": "Title of the modal shown before sending your first formatting message"
   },
   "icu:SendFormatting--dialog--body": {
-    "messageformat": "Neki možda koriste verziju Signala koja ne podržava formatirani tekst. Te osobe neće moći vidjeti promjene formatiranja koje ste unijeli u svoju poruku.",
+    "messageformat": "Neki možda koriste verziju Spartanna koja ne podržava formatirani tekst. Te osobe neće moći vidjeti promjene formatiranja koje ste unijeli u svoju poruku.",
     "description": "Body text of the modal shown before sending your first formatting message"
   },
   "icu:AuthArtCreator--dialog--message": {
-    "messageformat": "Želite li otvoriti Signal kreator paketa naljepnica?",
-    "description": "A body of the dialog that is presented when user tries to open Signal Sticker Pack Creator from a link"
+    "messageformat": "Želite li otvoriti Spartann kreator paketa naljepnica?",
+    "description": "A body of the dialog that is presented when user tries to open Spartann Sticker Pack Creator from a link"
   },
   "icu:AuthArtCreator--dialog--confirm": {
     "messageformat": "Potvrdi",
-    "description": "A buttle title for confirming Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for confirming Spartann Sticker Pack Creator dialog"
   },
   "icu:AuthArtCreator--dialog--dismiss": {
     "messageformat": "Odbaci",
-    "description": "A buttle title for dismissing Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for dismissing Spartann Sticker Pack Creator dialog"
   },
   "icu:ArtCreator--Authentication--error": {
-    "messageformat": "Postavite Signal na telefonu i računaru da koristite Kreator paketa naljepnica",
+    "messageformat": "Postavite Spartann na telefonu i računaru da koristite Kreator paketa naljepnica",
     "description": "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "icu:Reactions--remove": {
@@ -3493,12 +3493,12 @@
     "description": "Shown in conversation history when your video call is missed or declined"
   },
   "icu:minimizeToTrayNotification--title": {
-    "messageformat": "Signal još uvijek radi",
-    "description": "Shown in a notification title when Signal is minimized to tray"
+    "messageformat": "Spartann još uvijek radi",
+    "description": "Shown in a notification title when Spartann is minimized to tray"
   },
   "icu:minimizeToTrayNotification--body": {
-    "messageformat": "Signal će nastaviti raditi u području obavještenja. To možete promijeniti u postavkama Signala.",
-    "description": "Shown in a notification body when Signal is minimized to tray"
+    "messageformat": "Spartann će nastaviti raditi u području obavještenja. To možete promijeniti u postavkamaSpartanana.",
+    "description": "Shown in a notification body when Spartann is minimized to tray"
   },
   "icu:incomingAudioCall": {
     "messageformat": "Dolazni glasovni poziv...",
@@ -3797,7 +3797,7 @@
     "description": "This group link is no longer valid."
   },
   "icu:GroupV2--join--unknown-link-version": {
-    "messageformat": "Ova verzija Signal Desktopa ne podržava ovaj link.",
+    "messageformat": "Ova verzija Spartann Desktopa ne podržava ovaj link.",
     "description": "Shown if you click a group link and we can't get information about it"
   },
   "icu:GroupV2--join--link-revoked--title": {
@@ -4521,19 +4521,19 @@
     "description": "Generic next label"
   },
   "icu:BadgeDialog__become-a-sustainer-button": {
-    "messageformat": "Donirajte za Signal",
+    "messageformat": "Donirajte za Spartann",
     "description": "In the badge dialog. This button is shown under sustainer badges, taking users to some instructions"
   },
   "icu:BadgeSustainerInstructions__header": {
-    "messageformat": "Donirajte za Signal",
+    "messageformat": "Donirajte za Spartann",
     "description": "In the instructions for becoming a sustainer. The heading."
   },
   "icu:BadgeSustainerInstructions__subheader": {
-    "messageformat": "Signal su omogućile osobe poput vas. Dajte svoj doprinos da primite značku.",
+    "messageformat": "Spartann su omogućile osobe poput vas. Dajte svoj doprinos da primite značku.",
     "description": "In the instructions for becoming a sustainer. The subheading."
   },
   "icu:BadgeSustainerInstructions__instructions__1": {
-    "messageformat": "Otvorite Signal na telefonu",
+    "messageformat": "Otvorite Spartann na telefonu",
     "description": "In the instructions for becoming a sustainer. First instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__2": {
@@ -4541,7 +4541,7 @@
     "description": "In the instructions for becoming a sustainer. Second instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__3": {
-    "messageformat": "Dodirnite \"Doniraj Signalu\" i pretplatite se",
+    "messageformat": "Dodirnite \"Doniraj Spartannu\" i pretplatite se",
     "description": "In the instructions for becoming a sustainer. Third instruction."
   },
   "icu:CompositionArea--expand": {
@@ -4553,11 +4553,11 @@
     "description": "Aria label for file attachment button in composition area"
   },
   "icu:CompositionArea--sms-only__title": {
-    "messageformat": "Ova osoba ne koristi Signal",
+    "messageformat": "Ova osoba ne koristi Spartann",
     "description": "Title for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__body": {
-    "messageformat": "Signal Desktop ne podržava slanje poruka kontaktima koji nisu korisnici Signala. Zatražite od te osobe da instalira Signal za sigurnije iskustvo razmjenjivanja poruka.",
+    "messageformat": "Spartann Desktop ne podržava slanje poruka kontaktima koji nisu korisniciSpartanana. Zatražite od te osobe da instalirSpartantan za sigurnije iskustvo razmjenjivanja poruka.",
     "description": "Body for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__spinner-label": {
@@ -5098,10 +5098,10 @@
   },
   "icu:MessageRequestWarning__dialog__learn-even-more": {
     "messageformat": "Informacije o zahtjevu za poruku",
-    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Signal's support site"
+    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Spartann's support site"
   },
   "icu:ContactSpoofing__same-name--link": {
-    "messageformat": "Pažljivo pregledajte zahtjeve. Signal je među kontaktima pronašao još jednu osobu s istim imenom. <reviewRequestLink>Pregledajte zahtjev</reviewRequestLink>",
+    "messageformat": "Pažljivo pregledajte zahtjeve. Spartann je među kontaktima pronašao još jednu osobu s istim imenom. <reviewRequestLink>Pregledajte zahtjev</reviewRequestLink>",
     "description": "Shown in the timeline warning when you have a message request from someone with the same name as someone else"
   },
   "icu:ContactSpoofing__same-name-in-group--link": {
@@ -5165,7 +5165,7 @@
     "description": "Header in the captcha dialog"
   },
   "icu:CaptchaDialog__first-paragraph": {
-    "messageformat": "Radi sprečavanja neželjenih poruka na Signalu, molimo dovršite proces verifikacije.",
+    "messageformat": "Radi sprečavanja neželjenih poruka na Spartannu, molimo dovršite proces verifikacije.",
     "description": "First paragraph in the captcha dialog"
   },
   "icu:CaptchaDialog__second-paragraph": {
@@ -5685,7 +5685,7 @@
     "description": "Title for the generate link previews setting"
   },
   "icu:Preferences__link-previews--description": {
-    "messageformat": "Da promijenite ovu postavku, otvorite aplikaciju Signal na mobilnom uređaju i idite na Postavke > Chatovi",
+    "messageformat": "Da promijenite ovu postavku, otvorite aplikaciju Spartann na mobilnom uređaju i idite na Postavke > Chatovi",
     "description": "Description for the generate link previews setting"
   },
   "icu:Preferences--advanced": {
@@ -5705,7 +5705,7 @@
     "description": "Number of contacts blocked plural"
   },
   "icu:Preferences__privacy--description": {
-    "messageformat": "Da promijenite ove postavke, otvorite aplikaciju Signal na mobilnom uređaju i idite na Postavke > Privatnost",
+    "messageformat": "Da promijenite ove postavke, otvorite aplikaciju Spartann na mobilnom uređaju i idite na Postavke > Privatnost",
     "description": "Description for the 'who can do X' setting"
   },
   "icu:Preferences__pnp__row--title": {
@@ -5713,7 +5713,7 @@
     "description": "Title of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__row--body": {
-    "messageformat": "Odaberite ko može vidjeti vaš broj telefona i ko vas može kontaktirati na Signalu pomoću njega.",
+    "messageformat": "Odaberite ko može vidjeti vaš broj telefona i ko vas može kontaktirati na Spartannu pomoću njega.",
     "description": "Body of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__sharing--title": {
@@ -5721,11 +5721,11 @@
     "description": "Title for the phone number sharing setting row"
   },
   "icu:Preferences__pnp__sharing--description--everyone": {
-    "messageformat": "Vaš broj telefona bit će vidljiv ljudima i grupama kojima šaljete poruke. Ljudi koji imaju vaš broj u svojim kontaktima također će ga vidjeti na Signalu.",
+    "messageformat": "Vaš broj telefona bit će vidljiv ljudima i grupama kojima šaljete poruke. Ljudi koji imaju vaš broj u svojim kontaktima također će ga vidjeti na Spartannu.",
     "description": "Description for the phone number sharing setting row when the value is Everyone"
   },
   "icu:Preferences__pnp__sharing--description--nobody": {
-    "messageformat": "Niko neće vidjeti tvoj broj telefona na Signalu.",
+    "messageformat": "Niko neće vidjeti tvoj broj telefona na Spartannu.",
     "description": "Description for the phone number sharing setting row when the value is Nobody"
   },
   "icu:Preferences__pnp--page-title": {
@@ -5745,11 +5745,11 @@
     "description": "Title for the phone number discoverability setting row"
   },
   "icu:Preferences__pnp__discoverability--description--everyone": {
-    "messageformat": "Svako ko ima vaš broj telefona u kontaktima vidjet će vas kao kontakt na Signalu. Drugi će vas moći kontaktirati pomoću vašeg broja telefona kada započnu novi chat ili kreiraju grupu.",
+    "messageformat": "Svako ko ima vaš broj telefona u kontaktima vidjet će vas kao kontakt na Spartannu. Drugi će vas moći kontaktirati pomoću vašeg broja telefona kada započnu novi chat ili kreiraju grupu.",
     "description": "Description for the phone number discoverability setting row wth the value is everyone"
   },
   "icu:Preferences__pnp__discoverability--description--nobody": {
-    "messageformat": "Niko na Signalu vas neće moći pronaći pomoću vašeg broja telefona.",
+    "messageformat": "Niko na Spartannu vas neće moći pronaći pomoću vašeg broja telefona.",
     "description": "Description for the phone number discoverability setting row wth the value is nobody"
   },
   "icu:Preferences__pnp__discoverability__everyone": {
@@ -5837,16 +5837,16 @@
     "description": "Button to set language preference"
   },
   "icu:Preferences__LanguageModal__Restart__Title": {
-    "messageformat": "Ponovo pokrenite Signal za primjenu",
-    "description": "Title for restart Signal modal to apply language changes"
+    "messageformat": "Ponovo pokrenite Spartann za primjenu",
+    "description": "Title for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Description": {
     "messageformat": "Da biste promijenili jezik, aplikacija se mora ponovo pokrenuti.",
-    "description": "Description for restart Signal modal to apply language changes"
+    "description": "Description for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Button": {
     "messageformat": "Ponovo pokreni",
-    "description": "Button to restart Signal to apply language changes"
+    "description": "Button to restart Spartann to apply language changes"
   },
   "icu:DialogUpdate--version-available": {
     "messageformat": "Dostupno je ažuriranje na verziju {version}",
@@ -5865,7 +5865,7 @@
     "description": "The title of update dialog on install screen when user OS is unsupported"
   },
   "icu:InstallScreenUpdateDialog--auto-update__body": {
-    "messageformat": "Da nastavite koristiti Signal, morate ažurirati najnoviju verziju.",
+    "messageformat": "Da nastavite koristiti Spartann, morate ažurirati najnoviju verziju.",
     "description": "The body of update dialog on install screen when auto update is downloaded and available."
   },
   "icu:InstallScreenUpdateDialog--manual-update__action": {
@@ -5873,15 +5873,15 @@
     "description": "The text of a confirmation button in update dialog on install screen when manual update is ready to be downloaded."
   },
   "icu:InstallScreenUpdateDialog--downloaded__body": {
-    "messageformat": "Ponovo pokrenite Signal da instalirate ažuriranje.",
+    "messageformat": "Ponovo pokrenite Spartann da instalirate ažuriranje.",
     "description": "The body of the update dialog on install screen when manual update was downloaded."
   },
   "icu:InstallScreenUpdateDialog--cannot-update__body": {
-    "messageformat": "Signal Desktop se nije uspio ažurirati, ali je dostupna nova verzija. Idite na {downloadUrl} i ručno instalirajte novu verziju, a zatim kontaktirajte podršku ili prijavite grešku o ovom problemu.",
+    "messageformat": "Spartann Desktop se nije uspio ažurirati, ali je dostupna nova verzija. Idite na {downloadUrl} i ručno instalirajte novu verziju, a zatim kontaktirajte podršku ili prijavite grešku o ovom problemu.",
     "description": "The body of the update dialog on install screen when update cannot be installed."
   },
   "icu:NSIS__retry-dialog--first-line": {
-    "messageformat": "Signal se ne može zatvoriti",
+    "messageformat": "Spartann se ne može zatvoriti",
     "description": "First line of the dialog displayed when Windows installer can't close application automatically and needs user intervention to complete the installation."
   },
   "icu:NSIS__retry-dialog--second-line": {
@@ -5901,15 +5901,15 @@
     "description": "Displayed when Windows installer cannot uninstall the old application"
   },
   "icu:NSIS__semver-downgrade": {
-    "messageformat": "Novija verzija Signala je već instalirana. Jeste li sigurni da želite nastaviti?",
-    "description": "A text of the dialog displayed when user tries to overwrite Signal installation with an older version."
+    "messageformat": "Novija verzija Spartanna je već instalirana. Jeste li sigurni da želite nastaviti?",
+    "description": "A text of the dialog displayed when user tries to overwrite Spartann installation with an older version."
   },
   "icu:CrashReportDialog__title": {
     "messageformat": "Aplikacija je pala",
     "description": "A title of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__body": {
-    "messageformat": "Signal se ponovo pokrenuo nakon pada. Možete poslati izvještaj o padu kako biste pomogli Signalu da istraži problem.",
+    "messageformat": "Spartann se ponovo pokrenuo nakon pada. Možete poslati izvještaj o padu kako biste pomogliSpartananu da istraži problem.",
     "description": "The body of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__submit": {
@@ -6108,29 +6108,29 @@
     "messageformat": "Provjerite status ovog plaćanja na svom primarnom uređaju",
     "description": "Payment event notification check device label"
   },
-  "icu:SignalConnectionsModal__title": {
-    "messageformat": "Signal veze",
-    "description": "The phrase/term: 'Signal Connections'"
+  "icu:SpartannConnectionsModal__title": {
+    "messageformat": "Spartann veze",
+    "description": "The phrase/term: 'Spartann Connections'"
   },
-  "icu:SignalConnectionsModal__header": {
+  "icu:SpartannConnectionsModal__header": {
     "messageformat": "{connections} predstavljaju osobe kojima ste odlučili vjerovati, ili po:",
-    "description": "The beginning sentence to list the different ways a signal connection is formed"
+    "description": "The beginning sentence to list the different ways a Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--1": {
+  "icu:SpartannConnectionsModal__bullet--1": {
     "messageformat": "Pokretanjem chata",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--2": {
+  "icu:SpartannConnectionsModal__bullet--2": {
     "messageformat": "Prihvatam zahtjev za komunikaciju",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--3": {
+  "icu:SpartannConnectionsModal__bullet--3": {
     "messageformat": "Imate ih u svojim kontaktima na telefonu",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__footer": {
+  "icu:SpartannConnectionsModal__footer": {
     "messageformat": "Vaši kontakti mogu vidjeti vaše ime i fotografiju kao i sadržaj koji objavite u \"Moje priče\" osim ako ih ne sakrijete od tih osoba",
-    "description": "Additional information about signal connections and the stories they can see"
+    "description": "Additional information about Spartann connections and the stories they can see"
   },
   "icu:Stories__title": {
     "messageformat": "Priče",
@@ -6289,8 +6289,8 @@
     "description": "Modal title when hiding people from my stories"
   },
   "icu:StoriesSettings__mine__all--label": {
-    "messageformat": "Sve Signal veze",
-    "description": "Input label to describe all signal connections"
+    "messageformat": "Sve Spartann veze",
+    "description": "Input label to describe all Spartann connections"
   },
   "icu:StoriesSettings__mine__all--description": {
     "messageformat": "Dijelite sa svim vezama",
@@ -6329,7 +6329,7 @@
     "description": "Label of view receipts checkbox in story settings"
   },
   "icu:StoriesSettings__view-receipts--description": {
-    "messageformat": "Da promijenite ovu postavku, otvorite aplikaciju Signal na mobilnom uređaju i idite na Postavke -> Priče",
+    "messageformat": "Da promijenite ovu postavku, otvorite aplikaciju Spartann na mobilnom uređaju i idite na Postavke -> Priče",
     "description": "Description of how view receipts can be changed in story settings"
   },
   "icu:GroupStorySettingsModal__members_title": {
@@ -6409,7 +6409,7 @@
     "description": "Modal title for setting privacy for My Story"
   },
   "icu:SendStoryModal__privacy-disclaimer--link": {
-    "messageformat": "Odaberite koje Signal konekcije mogu vidjeti vašu priču. To uvijek možete promijeniti u postavkama privatnosti. <learnMoreLink>Saznajte više.</learnMoreLink>",
+    "messageformat": "Odaberite koje Spartann konekcije mogu vidjeti vašu priču. To uvijek možete promijeniti u postavkama privatnosti. <learnMoreLink>Saznajte više.</learnMoreLink>",
     "description": "Disclaimer on how changes to story settings work"
   },
   "icu:SendStoryModal__delete-story": {
@@ -6425,11 +6425,11 @@
     "description": "Alert body for groups that non-admins cannot send stories to"
   },
   "icu:SendStoryModal__my-stories-description-all": {
-    "messageformat": "{viewersCount, plural, one {Svi Signal kontakti · 1 gledalac} few {Svi Signal kontakti · {viewersCount,number} gledaoca} many {Svi Signal kontakti · {viewersCount,number} gledalaca} other {Svi Signal kontakti · {viewersCount,number} gledalaca}}",
+    "messageformat": "{viewersCount, plural, one {Svi Spartann kontakti · 1 gledalac} few {SviSpartanan kontakti · {viewersCount,number} gledaoca} many {SvSpartantan kontakti · {viewersCount,number} gledalaca} other {SSpartanrtan kontakti · {viewersCount,number} gledalaca}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when not exluding anyone"
   },
   "icu:SendStoryModal__my-stories-description-excluding": {
-    "messageformat": "{excludedCount, plural, one {Svi Signal kontakti· 1 je izuzet} few {Svi Signal kontakti · {excludedCount,number} su izuzeta} many {Svi Signal kontakti · {excludedCount,number} je izuzeto} other {Svi Signal kontakti · {excludedCount,number} je izuzeto}}",
+    "messageformat": "{excludedCount, plural, one {Svi Spartann kontakti· 1 je izuzet} few {SviSpartanan kontakti · {excludedCount,number} su izuzeta} many {SvSpartantan kontakti · {excludedCount,number} je izuzeto} other {SSpartanrtan kontakti · {excludedCount,number} je izuzeto}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when excluding some"
   },
   "icu:SendStoryModal__private-story-description": {
@@ -6517,7 +6517,7 @@
     "description": "Context menu item to help debugging"
   },
   "icu:StoryViewsNRepliesModal__read-receipts-off": {
-    "messageformat": "Omogućite potvrde o čitanju da vidite ko je pogledao vaše priče. Otvorite aplikaciju Signal na mobilnom uređaju i idite na Postavke > Priče.",
+    "messageformat": "Omogućite potvrde o čitanju da vidite ko je pogledao vaše priče. Otvorite aplikaciju Spartann na mobilnom uređaju i idite na Postavke > Priče.",
     "description": "Instructions on how to enable read receipts"
   },
   "icu:StoryViewsNRepliesModal__no-replies": {
@@ -6793,7 +6793,7 @@
     "description": "Text of the confirmation dialog shown on username link error"
   },
   "icu:UsernameOnboardingModalBody__title": {
-    "messageformat": "Postavite svoje korisničko ime za Signal",
+    "messageformat": "Postavite svoje korisničko ime za Spartann",
     "description": "Title of username onboarding modal"
   },
   "icu:UsernameOnboardingModalBody__row__number": {
@@ -6817,15 +6817,15 @@
     "description": "Text of the primary button on username onboarding modal"
   },
   "icu:UnsupportedOSWarningDialog__body": {
-    "messageformat": "Signal desktop uskoro više neće podržavati verziju {OS} -a vašeg računara. Da nastavite koristiti Signal, ažurirajte operativni sistem računara do {expirationDate} . <learnMoreLink>Saznajte više</learnMoreLink>",
+    "messageformat": "Spartann desktop uskoro više neće podržavati verziju {OS} -a vašeg računara. Da nastavite koristitiSpartanan, ažurirajte operativni sistem računara do {expirationDate} . <learnMoreLink>Saznajte više</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorDialog__body": {
-    "messageformat": "Signal desktop više ne radi na ovom računaru. Za ponovnokorištenje Signal desktopa, ažurirajte verziju {OS}-a na računaru. Saznajte više",
+    "messageformat": "Spartann desktop više ne radi na ovom računaru. Za ponovnokorištenjeSpartanan desktopa, ažurirajte verziju {OS}-a na računaru. Saznajte više",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorToast": {
-    "messageformat": "Signal desktop više ne radi na ovom računaru. Za ponovnokorištenje Signal desktopa, ažurirajte verziju {OS}-a na računaru.",
+    "messageformat": "Spartann desktop više ne radi na ovom računaru. Za ponovnokorištenjeSpartanan desktopa, ažurirajte verziju {OS}-a na računaru.",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:MessageMetadata__edited": {
@@ -6957,11 +6957,11 @@
     "description": "Title for the whats new modal"
   },
   "icu:WhatsNew__bugfixes": {
-    "messageformat": "Ova verzija sadrži brojna mala poboljšanja i ispravke grešaka kako bi Signal nesmetano funkcionirao.",
+    "messageformat": "Ova verzija sadrži brojna mala poboljšanja i ispravke grešaka kako bi Spartann nesmetano funkcionirao.",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--1": {
-    "messageformat": "Dodatna mala poboljšanja, ispravke grešaka i poboljšanja performansi. Hvala što koristite Signal!",
+    "messageformat": "Dodatna mala poboljšanja, ispravke grešaka i poboljšanja performansi. Hvala što koristite Spartann!",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--2": {
@@ -6981,11 +6981,11 @@
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--6": {
-    "messageformat": "Mala podešavanja, otklanjanje grešaka i poboljšanja performansi. Hvala vam što koristite Signal!",
+    "messageformat": "Mala podešavanja, otklanjanje grešaka i poboljšanja performansi. Hvala vam što koristite Spartann!",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__v6.39--0": {
-    "messageformat": "Sada možete promijeniti odabrani jezik u Signalu bez promjene postavki sistema (Postavke Signala > Izgled > Jezik)."
+    "messageformat": "Sada možete promijeniti odabrani jezik u Spartannu bez promjene postavki sistema (PostavkeSpartanana > Izgled > Jezik)."
   },
   "icu:WhatsNew__v6.39--1": {
     "messageformat": "Popravili smo kratku odgodu koja se ponekad događala na macOS-u nakon pridruživanja pozivu."

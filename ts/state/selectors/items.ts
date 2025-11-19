@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { createSelector } from 'reselect';
@@ -20,7 +20,7 @@ import { isBeta } from '../../util/version';
 import { DurationInSeconds } from '../../util/durations';
 import * as Bytes from '../../Bytes';
 import { getUserNumber, getUserACI } from './user';
-import { contactByEncryptedUsernameRoute } from '../../util/signalRoutes';
+import { contactByEncryptedUsernameRoute } from '../../util/SpartannRoutes';
 
 const DEFAULT_PREFERRED_LEFT_PANE_WIDTH = 320;
 

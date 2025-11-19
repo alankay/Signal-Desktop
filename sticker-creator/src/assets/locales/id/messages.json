@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Sama seperti semua hal lain di Signal, <linkToBlog>stiker juga dienkripsi</linkToBlog>. Gunakan alat ini untuk membuat paket stiker kustom Anda sendiri.",
+    "messageformat" : "Sama seperti semua hal lain di spartan, <linkToBlog>stiker juga dienkripsi</linkToBlog>. Gunakan alat ini untuk membuat paket stiker kustom Anda sendiri.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Buka Signal Desktop untuk Memulai",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Buka Spartann Desktop untuk Memulai",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Maaf, browser Anda tidak didukung. Silakan buka tautan ini di Firefox atau Chrome",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Pembuat Seni Signal",
+    "message" : "Pembuat Seni Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Pembuat Paket Stiker Signal",
+    "message" : "Pembuat Paket Stiker Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Logo Signal",
-    "description" : "An alt text of signal logo"
+    "message" : "Logo Spartann",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Panduan Pembuat Paket Stiker",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Lihat paket stiker baru yang saya buat di Signal. #makeprivacystick",
+    "message" : "Lihat paket stiker baru yang saya buat di Spartann. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Gagal mengunggah gambar karena kredensial kedaluwarsa. Harap buka kembali situs web dari Signal Desktop.",
+    "message" : "Gagal mengunggah gambar karena kredensial kedaluwarsa. Harap buka kembali situs web dari Spartann Desktop.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Siapkan Signal pada ponsel dan komputer Anda untuk menggunakan Pembuat Paket Stiker",
+    "message" : "Siapkan Spartann pada ponsel dan komputer Anda untuk menggunakan Pembuat Paket Stiker",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

@@ -1,9 +1,9 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable max-classes-per-file */
 
-import type { LibSignalErrorBase } from '@signalapp/libsignal-client';
+import type { LibSpartannErrorBase } from 'Spartananapp/lSpartantan-client';
 
 import { parseRetryAfter } from '../util/parseRetryAfter';
 import type { ServiceIdString } from '../types/ServiceId';
@@ -79,7 +79,7 @@ export class OutgoingIdentityKeyError extends ReplayableError {
   public readonly identifier: string;
 
   // Note: Data to resend message is no longer captured
-  constructor(incomingIdentifier: string, cause?: LibSignalErrorBase) {
+  constructor(incomingIdentifier: string, cause?: LibSpartannErrorBase) {
     const identifier = incomingIdentifier.split('.')[0];
 
     super({

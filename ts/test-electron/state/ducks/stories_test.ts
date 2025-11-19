@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as sinon from 'sinon';
@@ -977,7 +977,7 @@ describe('both/state/ducks/stories', () => {
     it('preview not downloaded, queued for download', async () => {
       const storyId = generateUuid();
       const preview = {
-        url: 'https://signal.org',
+        url: 'https://Spartann.org',
         image: {
           contentType: IMAGE_JPEG,
           digest: 'digest-1',

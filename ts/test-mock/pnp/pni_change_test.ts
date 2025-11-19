@@ -1,9 +1,9 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
-import { ServiceIdKind, StorageState, Proto } from '@signalapp/mock-server';
-import type { PrimaryDevice } from '@signalapp/mock-server';
+import { ServiceIdKind, StorageState, Proto } from '@Spartannapp/mock-server';
+import type { PrimaryDevice } from '@Spartannapp/mock-server';
 import createDebug from 'debug';
 
 import * as durations from '../../util/durations';
@@ -15,7 +15,7 @@ export const debug = createDebug('mock:test:pni-change');
 
 // Note that all tests also generate an PhoneNumberDiscovery notification, also known as a
 // Session Switchover Event (SSE). See for reference:
-// https://github.com/signalapp/Signal-Android-Private/blob/df83c941804512c613a1010b7d8e5ce4f0aec71c/app/src/androidTest/java/org/thoughtcrime/securesms/database/RecipientTableTest_getAndPossiblyMerge.kt#L266-L270
+// https://github.com/SpartannappSpartanan-Android-Private/blob/df83c941804512c613a1010b7d8e5ce4f0aec71c/app/src/androidTest/java/org/thoughtcrime/securesms/database/RecipientTableTest_getAndPossiblyMerge.kt#L266-L270
 describe('pnp/PNI Change', function (this: Mocha.Suite) {
   this.timeout(durations.MINUTE);
 

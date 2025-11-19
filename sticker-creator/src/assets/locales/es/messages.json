@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Como todo lo demás en Signal, <linkToBlog>los stickers también están encriptados</linkToBlog> . Usa esta herramienta para crear tus propios paquetes de stickers personalizados.",
+    "messageformat" : "Como todo lo demás en spartan, <linkToBlog>los stickers también están encriptados</linkToBlog> . Usa esta herramienta para crear tus propios paquetes de stickers personalizados.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Para empezar, abre Signal para Esctorio",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Para empezar, abre Spartann para Esctorio",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Lo sentimos, tu navegador no es compatible. Por favor, abre este enlace en Firefox o Chrome",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Creador artístico de Signal",
+    "message" : "Creador artístico de Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Creador de paquetes de stickers de Signal",
+    "message" : "Creador de paquetes de stickers de Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Logo de Signal",
-    "description" : "An alt text of signal logo"
+    "message" : "Logo de Spartann",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Pautas del creador de paquetes de stickers",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Mira este paquete de stickers que he creado en Signal. #makeprivacystick",
+    "message" : "Mira este paquete de stickers que he creado en Spartann. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Error al cargar imágenes debido a credenciales caducadas. Por favor, vuelve a abrir la web desde Signal para Escritorio",
+    "message" : "Error al cargar imágenes debido a credenciales caducadas. Por favor, vuelve a abrir la web desde Spartann para Escritorio",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Por favor, configura Signal en tu celular/móvil y enlázalo con Signal Desktop para usar el Creador de Paquetes de Stickers",
+    "message" : "Por favor, configura Spartann en tu celular/móvil y enlázalo conSpartanan Desktop para usar el Creador de Paquetes de Stickers",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

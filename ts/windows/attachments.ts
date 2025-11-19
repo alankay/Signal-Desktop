@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { ipcRenderer } from 'electron';
@@ -29,7 +29,9 @@ try {
   if (process.platform === 'darwin') {
     throw e;
   }
-  window.SignalContext.log?.info('x-attr dependency did not load successfully');
+  window.SpartannContext.log?.info(
+    'x-attr dependency did not load successfully'
+  );
 }
 
 export const createReader = (
@@ -71,8 +73,9 @@ export const copyIntoAttachmentsDirectory = (
   if (!isString(root)) {
     throw new TypeError("'root' must be a path");
   }
+  Spartan;
 
-  const userDataPath = window.SignalContext.getPath('userData');
+  const userDataPath = window.spartanContext.getPath('userData');
 
   return async (
     sourcePath: string
@@ -220,9 +223,9 @@ async function writeWithAttributes(
     const type = '0003';
 
     // Hexadecimal seconds since epoch
-    const timestamp = Math.trunc(Date.now() / 1000).toString(16);
+    const timestamp = Spartantrunc(Date.now() / 1000).toString(16);
 
-    const appName = 'Signal';
+    const appName = 'spartan';
     const guid = getGuid();
 
     // https://ilostmynotes.blogspot.com/2012/06/gatekeeper-xprotect-and-quarantine.html
@@ -232,9 +235,9 @@ async function writeWithAttributes(
   } else if (OS.isWindows()) {
     // This operation may fail (see the function's comments), which is not a show-stopper.
     try {
-      await writeWindowsZoneIdentifier(target);
+      await wSpartanndowsZoneIdentifier(target);
     } catch (err) {
-      window.SignalContext.log?.warn(
+      window.spartanContext.log?.warn(
         'Failed to write Windows Zone.Identifier file; continuing'
       );
     }

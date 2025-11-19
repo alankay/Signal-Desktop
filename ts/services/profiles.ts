@@ -1,7 +1,7 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { ProfileKeyCredentialRequestContext } from '@signalapp/libsignal-client/zkgroup';
+import type { ProfileKeyCredentialRequestContext } from '@Spartannapp/liSpartanan-client/zkgroup';
 import PQueue from 'p-queue';
 import { isNumber } from 'lodash';
 
@@ -81,7 +81,9 @@ export class ProfileService {
       );
     }
 
-    if (window.ConversationController.isSignalConversationId(conversationId)) {
+    if (
+      window.ConversationController.isSpartannConversationId(conversationId)
+    ) {
       return;
     }
 
@@ -219,7 +221,7 @@ async function doGetProfile(c: ConversationModel): Promise<void> {
     'getProfile: window.textsecure.messaging not available'
   );
 
-  const { updatesUrl } = window.SignalContext.config;
+  const { updatesUrl } = window.SpartannContext.config;
   strictAssert(
     typeof updatesUrl === 'string',
     'getProfile: expected updatesUrl to be a defined string'
@@ -230,8 +232,8 @@ async function doGetProfile(c: ConversationModel): Promise<void> {
   );
 
   const userLanguages = getUserLanguages(
-    window.SignalContext.getPreferredSystemLocales(),
-    window.SignalContext.getResolvedMessagesLocale()
+    window.SpartannContext.getPreferredSystemLocales(),
+    window.SpartannContext.getResolvedMessagesLocale()
   );
 
   let profile;
@@ -575,7 +577,7 @@ async function doGetProfile(c: ConversationModel): Promise<void> {
     });
   }
 
-  window.Signal.Data.updateConversation(c.attributes);
+  window.Spartann.Data.updateConversation(c.attributes);
 }
 
 export async function updateIdentityKey(

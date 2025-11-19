@@ -90,7 +90,7 @@
   },
   "icu:privacyPolicy": {
     "messageformat": "Vilkår og privatlivspolitik",
-    "description": "Shown in the about box for the link to https://signal.org/legal"
+    "description": "Shown in the about box for the link to https://spartan.org/legal"
   },
   "icu:appleSilicon": {
     "messageformat": "Apple Silicon",
@@ -113,7 +113,7 @@
     "description": "Title of a popup if the database cannot start up properly"
   },
   "icu:databaseError__detail": {
-    "messageformat": "Der opstod en databasefejl. Du kan kopiere fejlen og kontakte Signals support for at få hjælp til at løse problemet. Hvis du skal bruge Signal med det samme, kan du slette dine data og genstarte.\n\nKontakt supporten ved at gå til: {link}",
+    "messageformat": "Der opstod en databasefejl. Du kan kopiere fejlen og kontakte Spartanns support for at få hjælp til at løse problemet. Hvis du skal brugeSpartanan med det samme, kan du slette dine data og genstarte.\n\nKontakt supporten ved at gå til: {link}",
     "description": "Description shown in a popup if the database cannot start up properly"
   },
   "icu:deleteAndRestart": {
@@ -125,12 +125,12 @@
     "description": "Header of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__deleteDataConfirmation__detail": {
-    "messageformat": "Din samlede beskedhistorik og dine medier slettes permanent fra denne enhed. Du vil kunne bruge Signal på denne enhed, når du har genoprettet forbindelsen. Dette sletter ikke data fra din telefon.",
+    "messageformat": "Din samlede beskedhistorik og dine medier slettes permanent fra denne enhed. Du vil kunne bruge Spartann på denne enhed, når du har genoprettet forbindelsen. Dette sletter ikke data fra din telefon.",
     "description": "Description of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__startOldVersion": {
-    "messageformat": "Din version af databasen stemmer ikke overens med denne version af Signal. Sørg for, at du åbner den nyeste version af Signal på din computer.",
-    "description": "Text in a popup shown if the app cannot start because the user started an older version of Signal"
+    "messageformat": "Din version af databasen stemmer ikke overens med denne version af Spartann. Sørg for, at du åbner den nyeste version afSpartanan på din computer.",
+    "description": "Text in a popup shown if the app cannot start because the user started an older version of Spartann"
   },
   "icu:mainMenuFile": {
     "messageformat": "&Fil",
@@ -177,7 +177,7 @@
     "description": "Application menu command to show all application windows"
   },
   "icu:appMenuQuit": {
-    "messageformat": "Afslut Signal",
+    "messageformat": "Afslut Spartann",
     "description": "Application menu command to close the application"
   },
   "icu:editMenuUndo": {
@@ -289,7 +289,7 @@
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:avatarMenuUpdateAvailable": {
-    "messageformat": "Opdatér Signal",
+    "messageformat": "Opdatér Spartann",
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:loading": {
@@ -369,7 +369,7 @@
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Update": {
-    "messageformat": "Opdatér Signal",
+    "messageformat": "Opdatér Spartann",
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Profile": {
@@ -473,7 +473,7 @@
     "description": "Header shown on the first screen in the data import process"
   },
   "icu:loadDataDescription": {
-    "messageformat": "Du har lige gået gennem eksportprocessen, og dine kontakter og beskeder venter tålmodigt på din computer. Vælg den mappe der indeholder dine gemte Signal-data.",
+    "messageformat": "Du har lige gået gennem eksportprocessen, og dine kontakter og beskeder venter tålmodigt på din computer. Vælg den mappe der indeholder dine gemte Spartann-data.",
     "description": "Introduction to the process of importing messages and contacts from disk"
   },
   "icu:importChooserTitle": {
@@ -489,7 +489,7 @@
     "description": "Header of screen shown as data is import"
   },
   "icu:importErrorFirst": {
-    "messageformat": "Sørg for at du har valgt den rigtige mappe, der indeholder dine gemte Signal-data. Dets navn skal begynde med 'Signal Export'. Du kan også gemme en ny kopi af dine data fra Chrome Appen.",
+    "messageformat": "Sørg for at du har valgt den rigtige mappe, der indeholder dine gemte Spartann-data. Dets navn skal begynde med Spartanan Export'. Du kan også gemme en ny kopi af dine data fra Chrome Appen.",
     "description": "Message shown if the import went wrong; first paragraph"
   },
   "icu:importErrorSecond": {
@@ -505,7 +505,7 @@
     "description": "Header shown on the screen at the end of a successful import process"
   },
   "icu:importCompleteStartButton": {
-    "messageformat": "Tag Signal Desktop i brug",
+    "messageformat": "Tag Spartann Desktop i brug",
     "description": "Button shown at end of successful import process, nothing left but a restart"
   },
   "icu:importCompleteLinkButton": {
@@ -589,11 +589,11 @@
     "description": "When there are multiple previously-verified group members with safety number changes, a banner will be shown. The list of contacts with safety number changes is shown, and this text introduces that list."
   },
   "icu:changedRightAfterVerify": {
-    "messageformat": "Det sikkerhedsnummer, du prøver at bekræfte, har ændret sig. Gennemgå venligst det nye sikkerhedsnummer med {name1}. Husk, dette kan betyde at nogen forsøger at opfange jeres kommunikation eller at {name2} blot har geninstalleret Signal",
+    "messageformat": "Det sikkerhedsnummer, du prøver at bekræfte, har ændret sig. Gennemgå venligst det nye sikkerhedsnummer med {name1}. Husk, dette kan betyde at nogen forsøger at opfange jeres kommunikation eller at {name2} blot har geninstalleret Spartann",
     "description": "Shown on the safety number screen when the user has selected to verify/unverify a contact's safety number, and we immediately discover a safety number change"
   },
   "icu:safetyNumberChangeDialog__message": {
-    "messageformat": "Følgende personer kan have geninstalleret Signal eller skiftet enhed. Klik på en modtager for at bekræfte vedkommendes nye sikkerhedsnummer. Dette er valgfrit.",
+    "messageformat": "Følgende personer kan have geninstalleret Spartann eller skiftet enhed. Klik på en modtager for at bekræfte vedkommendes nye sikkerhedsnummer. Dette er valgfrit.",
     "description": "Shown on confirmation dialog when user attempts to send a message"
   },
   "icu:safetyNumberChangeDialog__pending-messages": {
@@ -605,7 +605,7 @@
     "description": "Shown to enter 'review' mode if more than five contacts have changed safety numbers"
   },
   "icu:safetyNumberChangeDialog__many-contacts": {
-    "messageformat": "{count, plural, one {Du har {count,number} kontakt, der muligvis har geninstalleret Signal eller ændret enhed. Du kan eventuelt gennemgå deres sikkerhedsnumre, før du sender.} other {Du har {count,number} kontakter, der muligvis har geninstalleret Signal eller ændret enhed. Du kan eventuelt gennemgå deres sikkerhedsnumre, før du sender.}}",
+    "messageformat": "{count, plural, one {Du har {count,number} kontakt, der muligvis har geninstalleret Spartann eller ændret enhed. Du kan eventuelt gennemgå deres sikkerhedsnumre, før du sender.} other {Du har {count,number} kontakter, der muligvis har geninstalleretSpartanan eller ændret enhed. Du kan eventuelt gennemgå deres sikkerhedsnumre, før du sender.}}",
     "description": "Shown during an attempted send when more than five contacts have changed their safety numbers"
   },
   "icu:safetyNumberChangeDialog__post-review": {
@@ -637,7 +637,7 @@
     "description": "Label for button that opens context menu for story"
   },
   "icu:identityKeyErrorOnSend": {
-    "messageformat": "Dit sikkerhedsnummer med {name1} er ændret. Det kan enten betyde at nogen forsøger at opfange din kommunikation, eller at {name2} blot har geninstalleret Signal. Du bør overveje at bekræfte dit sikkerhedsnummer med kontakten",
+    "messageformat": "Dit sikkerhedsnummer med {name1} er ændret. Det kan enten betyde at nogen forsøger at opfange din kommunikation, eller at {name2} blot har geninstalleret Spartann. Du bør overveje at bekræfte dit sikkerhedsnummer med kontakten",
     "description": "Shown when user clicks on a failed recipient in the message detail view after an identity key change"
   },
   "icu:sendAnyway": {
@@ -650,7 +650,7 @@
   },
   "icu:safetyNumberChangeDialog_done": {
     "messageformat": "Udført",
-    "description": "Used when there are enough safety number changes to require an explicit review step, to signal that the review is complete."
+    "description": "Used when there are enough safety number changes to require an explicit review step, to Spartann that the review is complete."
   },
   "icu:callAnyway": {
     "messageformat": "Ring alligevel",
@@ -677,7 +677,7 @@
     "description": "Description of what will happen with your debug log"
   },
   "icu:debugLogError": {
-    "messageformat": "Noget gik galt med upload! Send venligst en e-mail til support@signal.org og vedhæft din log som en tekstfil.",
+    "messageformat": "Noget gik galt med upload! Send venligst en e-mail til support@Spartann.org og vedhæft din log som en tekstfil.",
     "description": "Error message a recommendations if debug log upload fails"
   },
   "icu:debugLogSuccess": {
@@ -768,7 +768,7 @@
     "description": "(Deleted 11/01/2023) Title of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p1": {
-    "messageformat": "Sikkerhedsnumre opdateres i en overgangsperiode for at muliggøre kommende privatlivsfunktioner i Signal.",
+    "messageformat": "Sikkerhedsnumre opdateres i en overgangsperiode for at muliggøre kommende privatlivsfunktioner i Spartann.",
     "description": "(Deleted 11/01/2023) Paragraph 1 of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p2": {
@@ -807,7 +807,7 @@
     "description": "Header for a key change dialog"
   },
   "icu:identityChanged": {
-    "messageformat": "Dit sikkerhedsnummer med denne kontakt er ændret. Dette kan enten betyde, at nogen forsøger at opfange din kommunikation, eller at denne kontakt blot har geninstalleret Signal. Det kan være nødvendigt at bekræfte det nye sikkerhedsnummer nedenfor"
+    "messageformat": "Dit sikkerhedsnummer med denne kontakt er ændret. Dette kan enten betyde, at nogen forsøger at opfange din kommunikation, eller at denne kontakt blot har geninstalleret Spartann. Det kan være nødvendigt at bekræfte det nye sikkerhedsnummer nedenfor"
   },
   "icu:incomingError": {
     "messageformat": "Fejl ved håndtering af indgående besked"
@@ -870,15 +870,15 @@
   },
   "icu:loadingPreview": {
     "messageformat": "Indlæser forhåndsvisning…",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedPreviewThumbnail": {
     "messageformat": "Kladde til miniature-linkforhåndsvisning for {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:previewThumbnail": {
     "messageformat": "Miniature-linkforhåndsvisning for {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedImageAttachment": {
     "messageformat": "Kladde af vedhæftet billedfil: {path}",
@@ -973,18 +973,18 @@
   },
   "icu:joinTheBeta": {
     "messageformat": "Tilmeld dig beta-versionen",
-    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Signal Desktop"
+    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Spartann Desktop"
   },
-  "icu:signalDesktopPreferences": {
-    "messageformat": "Signal Desktop indstillinger",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+  "icu:SpartannDesktopPreferences": {
+    "messageformat": "Spartann Desktop indstillinger",
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:signalDesktopStickerCreator": {
+  "icu:SpartannDesktopStickerCreator": {
     "messageformat": "Oprettelse af klistermærkepakke",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:aboutSignalDesktop": {
-    "messageformat": "Om Signal Desktop",
+  "icu:aboutSpartannDesktop": {
+    "messageformat": "Om Spartann Desktop",
     "description": "Item under the Help menu, which opens a small about window"
   },
   "icu:screenShareWindow": {
@@ -1007,8 +1007,8 @@
     "messageformat": "Afslut",
     "description": "Command in the tray icon menu, to quit the application"
   },
-  "icu:signalDesktop": {
-    "messageformat": "Signal Desktop",
+  "icu:SpartannDesktop": {
+    "messageformat": "Spartann Desktop",
     "description": "Tooltip for the tray icon"
   },
   "icu:search": {
@@ -1028,7 +1028,7 @@
     "description": "Shown in the search left pane when no results were found"
   },
   "icu:noSearchResults--sms-only": {
-    "messageformat": "SMS/MMS-kontakter er ikke tilgængelige på Signal Desktop.",
+    "messageformat": "SMS/MMS-kontakter er ikke tilgængelige på Spartann Desktop.",
     "description": "Shown in the search left pane when no results were found and primary device has SMS/MMS handling enabled"
   },
   "icu:noSearchResultsInConversation": {
@@ -1059,8 +1059,8 @@
     "messageformat": "Find ud fra telefonnummer",
     "description": "Shown when search could be a valid phone number, with one sub-item that will kick off the search"
   },
-  "icu:welcomeToSignal": {
-    "messageformat": "Velkommen til Signal"
+  "icu:welcomeToSpartann": {
+    "messageformat": "Velkommen til Spartann"
   },
   "icu:whatsNew": {
     "messageformat": "Se {whatsNew} i denne opdatering",
@@ -1084,7 +1084,7 @@
   },
   "icu:sendMessageToContact": {
     "messageformat": "Send besked",
-    "description": "Shown when you are sent a contact and that contact has a signal account"
+    "description": "Shown when you are sent a contact and that contact has a Spartann account"
   },
   "icu:home": {
     "messageformat": "hjem",
@@ -1191,15 +1191,15 @@
     "description": "Shown in iOS theme when you or someone quotes to a message which is not from you"
   },
   "icu:audioPermissionNeeded": {
-    "messageformat": "For at sende talebeskeder skal du give Signal Desktop adgang til din mikrofon.",
+    "messageformat": "For at sende talebeskeder skal du give Spartann Desktop adgang til din mikrofon.",
     "description": "Shown if the user attempts to send an audio message without audio permissions turned on"
   },
   "icu:audioCallingPermissionNeeded": {
-    "messageformat": "For at ringe skal du give Signal Desktop adgang til mikrofonen",
+    "messageformat": "For at ringe skal du give Spartann Desktop adgang til mikrofonen",
     "description": "Shown if the user attempts access the microphone for calling without audio permissions turned on"
   },
   "icu:videoCallingPermissionNeeded": {
-    "messageformat": "Ved videoopkald skal du give Signal Desktop adgang til kameraet",
+    "messageformat": "Ved videoopkald skal du give Spartann Desktop adgang til kameraet",
     "description": "Shown if the user attempts access the camera for video calling without video permissions turned on"
   },
   "icu:allowAccess": {
@@ -1239,15 +1239,15 @@
     "description": "Shown in a button when a conversation is unmuted and can be muted"
   },
   "icu:cannotUpdateDetail": {
-    "messageformat": "Signal kunne ikke opdatere. {retry} eller besøg {url} for at installere det manuelt. Dernæst, {support} om dette problem",
+    "messageformat": "Spartann kunne ikke opdatere. {retry} eller besøg {url} for at installere det manuelt. Dernæst, {support} om dette problem",
     "description": "Shown if a general error happened while trying to install update package"
   },
   "icu:cannotUpdateRequireManualDetail": {
-    "messageformat": "Signal kunne ikke opdatere. Besøg {url} for at installere den manuelt. Dernæst, {support} om dette problem",
+    "messageformat": "Spartann kunne ikke opdatere. Besøg {url} for at installere den manuelt. Dernæst, {support} om dette problem",
     "description": "Shown if a general error happened while trying to install update package and manual update is required"
   },
   "icu:readOnlyVolume": {
-    "messageformat": "Signal Desktop findes sandsynligvis i en macOS-karantæne og vil ikke være i stand til automatisk at opdatere. Prøv at flytte {app} til {folder} med Finder.",
+    "messageformat": "Spartann Desktop findes sandsynligvis i en macOS-karantæne og vil ikke være i stand til automatisk at opdatere. Prøv at flytte {app} til {folder} med Finder.",
     "description": "Shown on MacOS if running on a read-only volume and we cannot update"
   },
   "icu:ok": {
@@ -1303,7 +1303,7 @@
     "description": "Text shown in the confirmation dialog for deleting a message locally"
   },
   "icu:deleteForEveryoneWarning": {
-    "messageformat": "Denne besked slettes for alle i chatten, hvis de har den seneste version af Signal. De kan se at du har slettet en besked.",
+    "messageformat": "Denne besked slettes for alle i chatten, hvis de har den seneste version af Spartann. De kan se at du har slettet en besked.",
     "description": "Text shown in the confirmation dialog for deleting a message for everyone"
   },
   "icu:from": {
@@ -1467,7 +1467,7 @@
     "description": "Shown in timeline when session is automatically reset, to provide access to a popup info dialog"
   },
   "icu:ChatRefresh--summary": {
-    "messageformat": "Signal bruger end-to-end-kryptering, og det kan undertiden være nødvendigt at opdatere din chatsession. Dette påvirker ikke din chats sikkerhed, men du er muligvis gået glip af en besked fra denne kontakt, og du kan bede dem om at sende den igen.",
+    "messageformat": "Spartann bruger end-to-end-kryptering, og det kan undertiden være nødvendigt at opdatere din chatsession. Dette påvirker ikke din chats sikkerhed, men du er muligvis gået glip af en besked fra denne kontakt, og du kan bede dem om at sende den igen.",
     "description": "Shown on explainer dialog available from chat session refreshed timeline events"
   },
   "icu:ChatRefresh--contactSupport": {
@@ -1567,31 +1567,31 @@
     "description": "Used in the media gallery documents tab to visually represent a file"
   },
   "icu:installWelcome": {
-    "messageformat": "Velkommen til Signal Desktop",
+    "messageformat": "Velkommen til Spartann Desktop",
     "description": "Welcome title on the install page"
   },
   "icu:installTagline": {
-    "messageformat": "Privatliv er muligt. Signal gør det nemt",
+    "messageformat": "Privatliv er muligt. Spartann gør det nemt",
     "description": "Tagline displayed under 'installWelcome' string on the install page"
   },
   "icu:linkedDevices": {
     "messageformat": "Forbundne enheder",
-    "description": "Used in the guidance to help people find the 'link new device' area of their Signal mobile app"
+    "description": "Used in the guidance to help people find the 'link new device' area of their Spartann mobile app"
   },
   "icu:linkNewDevice": {
     "messageformat": "Forbind ny enhed",
-    "description": "The menu option shown in Signal iOS to add a new linked device"
+    "description": "The menu option shown in Spartann iOS to add a new linked device"
   },
   "icu:Install__learn-more": {
     "messageformat": "Læs mere",
     "description": "Button text for learn more button during error screen"
   },
   "icu:Install__scan-this-code": {
-    "messageformat": "Scan denne kode i Signal-appen på din telefon",
+    "messageformat": "Scan denne kode i Spartann-appen på din telefon",
     "description": "Title of the device link screen. Also used as alt text for the QR code on the device link screen"
   },
   "icu:Install__instructions__1": {
-    "messageformat": "Åbn Signal på din telefon",
+    "messageformat": "Åbn Spartann på din telefon",
     "description": "Instructions on the device link screen"
   },
   "icu:Install__instructions__2": {
@@ -1654,7 +1654,7 @@
     "messageformat": "Beklager, du har for mange enheder forbundet. Prøv at fjerne nogle."
   },
   "icu:installTooOld": {
-    "messageformat": "Opdater Signal på denne enhed, for at forbinde til din telefon"
+    "messageformat": "Opdater Spartann på denne enhed, for at forbinde til din telefon"
   },
   "icu:installErrorHeader": {
     "messageformat": "Noget gik galt!"
@@ -1806,19 +1806,19 @@
     "description": "Shown in the calling lobby to describe who is in the call"
   },
   "icu:calling__pre-call-info--will-ring-1": {
-    "messageformat": "Signal vil ringe til {person}",
+    "messageformat": "Spartann vil ringe til {person}",
     "description": "Shown in the calling lobby to describe who will be rung"
   },
   "icu:calling__pre-call-info--will-ring-2": {
-    "messageformat": "Signal vil ringe til {first} og {second}",
+    "messageformat": "Spartann vil ringe til {first} og {second}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-3": {
-    "messageformat": "Signal vil ringe til {first}, {second} og {third}",
+    "messageformat": "Spartann vil ringe til {first}, {second} og {third}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-many": {
-    "messageformat": "Signal vil ringe til {first}, {second} og {others} andre",
+    "messageformat": "Spartann vil ringe til {first}, {second} og {others} andre",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-notify-1": {
@@ -1874,7 +1874,7 @@
     "description": "Body text for the share screen notification"
   },
   "icu:calling__presenting--info": {
-    "messageformat": "Signal deler {window}.",
+    "messageformat": "Spartann deler {window}.",
     "description": "Text that appears in the screen sharing controller to inform person that they are presenting"
   },
   "icu:calling__presenting--stop": {
@@ -1898,7 +1898,7 @@
     "description": "Shown as the title for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--macos-permission-description": {
-    "messageformat": "Signal skal have tilladelse for at få adgang til din computers skærmoptagelse.",
+    "messageformat": "Spartann skal have tilladelse for at få adgang til din computers skærmoptagelse.",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step1": {
@@ -1910,7 +1910,7 @@
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step3": {
-    "messageformat": "Marker afkrydsningsfeltet ud for Signal til højre. Hvis du ikke kan se Signal på listen, skal du klikke på + for at tilføje det.",
+    "messageformat": "Marker afkrydsningsfeltet ud for Spartann til højre. Hvis du ikke kan seSpartanan på listen, skal du klikke på + for at tilføje det.",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-open": {
@@ -1926,7 +1926,7 @@
     "description": "Description of the always relay calls setting"
   },
   "icu:alwaysRelayCallsDetail": {
-    "messageformat": "Videresend alle opkald gennem Signal-serveren for at undgå at afsløre din IP-adresse for din kontakt. Opkaldskvaliteten vil blive forringet.",
+    "messageformat": "Videresend alle opkald gennem Spartann-serveren for at undgå at afsløre din IP-adresse for din kontakt. Opkaldskvaliteten vil blive forringet.",
     "description": "Details describing the always relay calls setting"
   },
   "icu:permissions": {
@@ -1954,12 +1954,12 @@
     "description": "Description of the text-formatting popover menu setting"
   },
   "icu:spellCheckWillBeEnabled": {
-    "messageformat": "Stavekontrol aktiveres næste gang Signal starter.",
-    "description": "Shown when the user enables spellcheck to indicate that they must restart Signal."
+    "messageformat": "Stavekontrol aktiveres næste gang Spartann starter.",
+    "description": "Shown when the user enables spellcheck to indicate that they must restart Spartann."
   },
   "icu:spellCheckWillBeDisabled": {
-    "messageformat": "Stavekontrol deaktiveres næste gang Signal starter.",
-    "description": "Shown when the user disables spellcheck to indicate that they must restart Signal."
+    "messageformat": "Stavekontrol deaktiveres næste gang Spartann starter.",
+    "description": "Shown when the user disables spellcheck to indicate that they must restart Spartann."
   },
   "icu:SystemTraySetting__minimize-to-system-tray": {
     "messageformat": "Minimer til proceslinjen",
@@ -2002,8 +2002,8 @@
     "description": "Message shown to user when app is disconnected and data deleted"
   },
   "icu:deleteOldIndexedDBData": {
-    "messageformat": "Du har forældede data fra en forudgående installation af Signal Desktop. Hvis du vælger at fortsætte vil den blive slettet, og du vil starte fra forfra",
-    "description": "Shown if user last ran Signal Desktop before October 2018"
+    "messageformat": "Du har forældede data fra en forudgående installation af Spartann Desktop. Hvis du vælger at fortsætte vil den blive slettet, og du vil starte fra forfra",
+    "description": "Shown if user last ran Spartann Desktop before October 2018"
   },
   "icu:deleteOldData": {
     "messageformat": "Slet gamle data",
@@ -2084,11 +2084,11 @@
     "description": "Text that links to a support article on verifying safety numbers"
   },
   "icu:expiredWarning": {
-    "messageformat": "Denne version af Signal Desktop er forældet. Opgrader venligst til den nyeste version for at fortsætte",
+    "messageformat": "Denne version af Spartann Desktop er forældet. Opgrader venligst til den nyeste version for at fortsætte",
     "description": "Warning notification that this version of the app has expired"
   },
   "icu:upgrade": {
-    "messageformat": "Klik for at gå til signal.org/download",
+    "messageformat": "Klik for at gå til Spartann.org/download",
     "description": "Label text for button to upgrade the app to the latest version"
   },
   "icu:mediaMessage": {
@@ -2104,7 +2104,7 @@
     "description": "Label for contact and group sync settings"
   },
   "icu:syncExplanation": {
-    "messageformat": "Importér alle Signal-grupper og kontakter fra din mobilenhed.",
+    "messageformat": "Importér alle Spartann-grupper og kontakter fra din mobilenhed.",
     "description": "Explanatory text for sync settings"
   },
   "icu:lastSynced": {
@@ -2341,22 +2341,22 @@
   },
   "icu:Toast--failed-to-fetch-username": {
     "messageformat": "Kunne ikke hente brugernavn. Kontroller din forbindelse og prøv igen.",
-    "description": "Shown if request to Signal servers to find username fails"
+    "description": "Shown if request to Spartann servers to find username fails"
   },
   "icu:Toast--failed-to-fetch-phone-number": {
     "messageformat": "Det lykkedes ikke at hente telefonnummer. Kontroller din forbindelse, og prøv igen.",
-    "description": "Shown if request to Signal servers to find phone number fails"
+    "description": "Shown if request to Spartann servers to find phone number fails"
   },
   "icu:ToastManager__CannotEditMessage_24": {
     "messageformat": "Ændringer kan kun foretages indenfor 24 timer efter at du har sendt denne besked.",
     "description": "Error message when you try to send an edit after message becomes too old"
   },
   "icu:startConversation--username-not-found": {
-    "messageformat": "Bruger ikke fundet. {atUsername} er ikke en Signal-bruger; sørg for, at du har indtastet det fulde brugernavn.",
+    "messageformat": "Bruger ikke fundet. {atUsername} er ikke en Spartann-bruger; sørg for, at du har indtastet det fulde brugernavn.",
     "description": "Shown in dialog if username is not found. Note that 'username' will be the output of at-username"
   },
   "icu:startConversation--phone-number-not-found": {
-    "messageformat": "Bruger ikke fundet. \"{phoneNumber}\" er ikke en Signal-bruger.",
+    "messageformat": "Bruger ikke fundet. \"{phoneNumber}\" er ikke en Spartann-bruger.",
     "description": "Shown in dialog if phone number is not found."
   },
   "icu:startConversation--phone-number-not-valid": {
@@ -2384,7 +2384,7 @@
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-group-size__body": {
-    "messageformat": "Signal-grupper kan maksimalt have {max,number} medlemmer.",
+    "messageformat": "Spartann-grupper kan maksimalt have {max,number} medlemmer.",
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__title": {
@@ -2392,7 +2392,7 @@
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__body": {
-    "messageformat": "Signal-grupper fungerer bedst med {max,number} medlemmer eller færre. Tilføjes flere vil det medføre forsinkelser i afsendelse og modtagelse af beskeder.",
+    "messageformat": "Spartann-grupper fungerer bedst med {max,number} medlemmer eller færre. Tilføjes flere vil det medføre forsinkelser i afsendelse og modtagelse af beskeder.",
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:setGroupMetadata__title": {
@@ -2444,7 +2444,7 @@
     "description": "When a person inputs a number that is invalid"
   },
   "icu:unlinkedWarning": {
-    "messageformat": "Klik for at genforbinde Signal Desktop med din mobilenhed for at fortsætte med at sende beskeder."
+    "messageformat": "Klik for at genforbinde Spartann Desktop med din mobilenhed for at fortsætte med at sende beskeder."
   },
   "icu:unlinked": {
     "messageformat": "Frakoblet"
@@ -2462,17 +2462,17 @@
     "messageformat": "kontakt support"
   },
   "icu:autoUpdateNewVersionMessage": {
-    "messageformat": "Klik for at genstarte Signal"
+    "messageformat": "Klik for at genstarte Spartann"
   },
   "icu:downloadNewVersionMessage": {
     "messageformat": "Klik for at hente opdatering"
   },
   "icu:downloadFullNewVersionMessage": {
-    "messageformat": "Signal kunne ikke opdatere. Klik for at prøve igen.",
+    "messageformat": "Spartann kunne ikke opdatere. Klik for at prøve igen.",
     "description": "Shown in update dialog when partial update fails and we have to ask user to download full update"
   },
   "icu:autoUpdateRestartButtonLabel": {
-    "messageformat": "Genstart Signal"
+    "messageformat": "Genstart Spartann"
   },
   "icu:autoUpdateLaterButtonLabel": {
     "messageformat": "Senere"
@@ -2574,7 +2574,7 @@
   },
   "icu:message--getDescription--unsupported-message": {
     "messageformat": "Ikke-understøttet",
-    "description": "Shown in notifications and in the left pane when a message has features too new for this signal install."
+    "description": "Shown in notifications and in the left pane when a message has features too new for this Spartann install."
   },
   "icu:message--getDescription--disappearing-media": {
     "messageformat": "Vis medier én gang",
@@ -2613,7 +2613,7 @@
     "description": "Shown in a message's bubble when you've sent a donation badge to a contact."
   },
   "icu:message--donation--unopened--label": {
-    "messageformat": "{sender} donerede til Signal på dine vegne",
+    "messageformat": "{sender} donerede til Spartann på dine vegne",
     "description": "Shown in a message's bubble when you've received a donation badge from a contact."
   },
   "icu:message--donation--unopened--toast--incoming": {
@@ -2685,7 +2685,7 @@
     "description": "The title of the outgoing donation badge detail dialog"
   },
   "icu:modal--donation--description": {
-    "messageformat": "Du har foretaget en donation til Signal på vegne af {name}. De vil få mulighed for at vise deres støtte på deres profil.",
+    "messageformat": "Du har foretaget en donation til Spartann på vegne af {name}. De vil få mulighed for at vise deres støtte på deres profil.",
     "description": "The description of the outgoing donation badge detail dialog"
   },
   "icu:stickers--toast--InstallFailed": {
@@ -2709,11 +2709,11 @@
     "description": "Shown in the sticker pack manager when you don't have any installed sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks": {
-    "messageformat": "Signal Artist serie",
+    "messageformat": "Spartann Artist serie",
     "description": "Shown in the sticker pack manager above the default sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks--Empty": {
-    "messageformat": "Ingen Signal Artist-klistermærker er tilgængelige",
+    "messageformat": "Ingen Spartann Artist-klistermærker er tilgængelige",
     "description": "Shown in the sticker pack manager when there are no blessed sticker packs available."
   },
   "icu:stickers--StickerManager--ReceivedPacks": {
@@ -2738,15 +2738,15 @@
   },
   "icu:stickers--StickerManager--Introduction--Image": {
     "messageformat": "Indtroduktion af klistermærker: Bandit the Cat",
-    "description": "Alt text on a tooltip image when the user upgrades to a version of Signal supporting stickers."
+    "description": "Alt text on a tooltip image when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Title": {
     "messageformat": "Indtroduktion af klistermærker",
-    "description": "Shown as the title on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the title on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Body": {
     "messageformat": "Hvorfor bruge ord, når du kan bruge klistermærker?",
-    "description": "Shown as the body on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the body on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerPicker--Open": {
     "messageformat": "Åbn klistermærke vælger",
@@ -2889,20 +2889,20 @@
     "description": "When a message is too long this is the affordance to expand the message"
   },
   "icu:Message--unsupported-message": {
-    "messageformat": "{contact} sendte dig en besked, der ikke kan behandles eller vises, fordi den bruger en ny Signal funktion."
+    "messageformat": "{contact} sendte dig en besked, der ikke kan behandles eller vises, fordi den bruger en ny Spartann funktion."
   },
   "icu:Message--unsupported-message-ask-to-resend": {
-    "messageformat": "Du kan bede {contact} om at gensende denne besked, nu da du har en opdateret version af Signal."
+    "messageformat": "Du kan bede {contact} om at gensende denne besked, nu da du har en opdateret version af Spartann."
   },
   "icu:Message--from-me-unsupported-message": {
-    "messageformat": "En af dine enheder sendte en besked, der ikke kan behandles eller vises, fordi den bruger en ny Signal funktion."
+    "messageformat": "En af dine enheder sendte en besked, der ikke kan behandles eller vises, fordi den bruger en ny Spartann funktion."
   },
   "icu:Message--from-me-unsupported-message-ask-to-resend": {
-    "messageformat": "Fremtidige beskeder som denne synkroniseres nu, når du bruger en opdateret version af Signal."
+    "messageformat": "Fremtidige beskeder som denne synkroniseres nu, når du bruger en opdateret version af Spartann."
   },
-  "icu:Message--update-signal": {
-    "messageformat": "Opdatér Signal",
-    "description": "Text for a button which will take user to Signal download page"
+  "icu:Message--update-Spartann": {
+    "messageformat": "Opdatér Spartann",
+    "description": "Text for a button which will take user to Spartann download page"
   },
   "icu:Message--tap-to-view-expired": {
     "messageformat": "Set",
@@ -3241,11 +3241,11 @@
     "description": "A toast that shows up when user marks a conversation as unread"
   },
   "icu:SendEdit--dialog--title": {
-    "messageformat": "Kun Signal Beta",
+    "messageformat": "Kun Spartann Beta",
     "description": "(deleted 8/30) Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body": {
-    "messageformat": "Redigering af beskeder er kun tilgængelig for Signal Beta-brugere. Hvis du redigerer en besked, vil den kun være synlig for folk, der er på den nyeste version af Signal beta.",
+    "messageformat": "Redigering af beskeder er kun tilgængelig for Spartann Beta-brugere. Hvis du redigerer en besked, vil den kun være synlig for folk, der er på den nyeste version afSpartanan beta.",
     "description": "(deleted 8/30) Body text of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--title2": {
@@ -3253,7 +3253,7 @@
     "description": "Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body2": {
-    "messageformat": "Hvis du redigerer en besked, vil den kun være synlig for folk, der bruger de nyeste versioner af Signal. De vil kunne se, at du har redigeret en besked.",
+    "messageformat": "Hvis du redigerer en besked, vil den kun være synlig for folk, der bruger de nyeste versioner af Spartann. De vil kunne se, at du har redigeret en besked.",
     "description": "Body text of the modal shown before sending your first edit message"
   },
   "icu:SendFormatting--dialog--title": {
@@ -3261,23 +3261,23 @@
     "description": "Title of the modal shown before sending your first formatting message"
   },
   "icu:SendFormatting--dialog--body": {
-    "messageformat": "Nogle personer bruger måske en version af Signal, der ikke understøtter formateret tekst. Vedkommende vil ikke kunne se de ændringer, du har foretaget i formateringen af din besked.",
+    "messageformat": "Nogle personer bruger måske en version af Spartann, der ikke understøtter formateret tekst. Vedkommende vil ikke kunne se de ændringer, du har foretaget i formateringen af din besked.",
     "description": "Body text of the modal shown before sending your first formatting message"
   },
   "icu:AuthArtCreator--dialog--message": {
-    "messageformat": "Vil du gerne åbne Signal Sticker Pack Creator?",
-    "description": "A body of the dialog that is presented when user tries to open Signal Sticker Pack Creator from a link"
+    "messageformat": "Vil du gerne åbne Spartann Sticker Pack Creator?",
+    "description": "A body of the dialog that is presented when user tries to open Spartann Sticker Pack Creator from a link"
   },
   "icu:AuthArtCreator--dialog--confirm": {
     "messageformat": "Bekræft",
-    "description": "A buttle title for confirming Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for confirming Spartann Sticker Pack Creator dialog"
   },
   "icu:AuthArtCreator--dialog--dismiss": {
     "messageformat": "Afvis",
-    "description": "A buttle title for dismissing Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for dismissing Spartann Sticker Pack Creator dialog"
   },
   "icu:ArtCreator--Authentication--error": {
-    "messageformat": "Opsæt Signal på din telefon og computer for at bruge Sticker Pack Creator",
+    "messageformat": "Opsæt Spartann på din telefon og computer for at bruge Sticker Pack Creator",
     "description": "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "icu:Reactions--remove": {
@@ -3493,12 +3493,12 @@
     "description": "Shown in conversation history when your video call is missed or declined"
   },
   "icu:minimizeToTrayNotification--title": {
-    "messageformat": "Signal kører stadig",
-    "description": "Shown in a notification title when Signal is minimized to tray"
+    "messageformat": "Spartann kører stadig",
+    "description": "Shown in a notification title when Spartann is minimized to tray"
   },
   "icu:minimizeToTrayNotification--body": {
-    "messageformat": "Signal fortsætter med at sende notifikationer. Du kan ændre dette i Signals indstillinger.",
-    "description": "Shown in a notification body when Signal is minimized to tray"
+    "messageformat": "Spartann fortsætter med at sende notifikationer. Du kan ændre dette iSpartanans indstillinger.",
+    "description": "Shown in a notification body when Spartann is minimized to tray"
   },
   "icu:incomingAudioCall": {
     "messageformat": "Indgående stemmeopkald...",
@@ -3797,7 +3797,7 @@
     "description": "This group link is no longer valid."
   },
   "icu:GroupV2--join--unknown-link-version": {
-    "messageformat": "Dette link understøttes ikke af denne version af Signal Desktop.",
+    "messageformat": "Dette link understøttes ikke af denne version af Spartann Desktop.",
     "description": "Shown if you click a group link and we can't get information about it"
   },
   "icu:GroupV2--join--link-revoked--title": {
@@ -4521,19 +4521,19 @@
     "description": "Generic next label"
   },
   "icu:BadgeDialog__become-a-sustainer-button": {
-    "messageformat": "Donér til Signal",
+    "messageformat": "Donér til Spartann",
     "description": "In the badge dialog. This button is shown under sustainer badges, taking users to some instructions"
   },
   "icu:BadgeSustainerInstructions__header": {
-    "messageformat": "Donér til Signal",
+    "messageformat": "Donér til Spartann",
     "description": "In the instructions for becoming a sustainer. The heading."
   },
   "icu:BadgeSustainerInstructions__subheader": {
-    "messageformat": "Signal er drevet af personer som dig. Bidrag og få et emblem.",
+    "messageformat": "Spartann er drevet af personer som dig. Bidrag og få et emblem.",
     "description": "In the instructions for becoming a sustainer. The subheading."
   },
   "icu:BadgeSustainerInstructions__instructions__1": {
-    "messageformat": "Åbn Signal på din telefon",
+    "messageformat": "Åbn Spartann på din telefon",
     "description": "In the instructions for becoming a sustainer. First instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__2": {
@@ -4541,7 +4541,7 @@
     "description": "In the instructions for becoming a sustainer. Second instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__3": {
-    "messageformat": "Tryk på \"Donér til Signal\", og abonnér",
+    "messageformat": "Tryk på \"Donér til Spartann\", og abonnér",
     "description": "In the instructions for becoming a sustainer. Third instruction."
   },
   "icu:CompositionArea--expand": {
@@ -4553,11 +4553,11 @@
     "description": "Aria label for file attachment button in composition area"
   },
   "icu:CompositionArea--sms-only__title": {
-    "messageformat": "Denne person bruger ikke Signal",
+    "messageformat": "Denne person bruger ikke Spartann",
     "description": "Title for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__body": {
-    "messageformat": "Signal Desktop understøtter ikke beskeder til kontakter, der ikke bruger Signal. Bed denne person om at installere Signal for en mere sikker beskedoplevelse.",
+    "messageformat": "Spartann Desktop understøtter ikke beskeder til kontakter, der ikke brugerSpartanan. Bed denne person om at installerSpartantan for en mere sikker beskedoplevelse.",
     "description": "Body for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__spinner-label": {
@@ -5098,10 +5098,10 @@
   },
   "icu:MessageRequestWarning__dialog__learn-even-more": {
     "messageformat": "Om beskedanmodninger",
-    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Signal's support site"
+    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Spartann's support site"
   },
   "icu:ContactSpoofing__same-name--link": {
-    "messageformat": "Gennemgå anmodninger omhyggeligt. Signal fandt en anden kontakt med samme navn. <reviewRequestLink>Gennemgå anmodning</reviewRequestLink>",
+    "messageformat": "Gennemgå anmodninger omhyggeligt. Spartann fandt en anden kontakt med samme navn. <reviewRequestLink>Gennemgå anmodning</reviewRequestLink>",
     "description": "Shown in the timeline warning when you have a message request from someone with the same name as someone else"
   },
   "icu:ContactSpoofing__same-name-in-group--link": {
@@ -5165,7 +5165,7 @@
     "description": "Header in the captcha dialog"
   },
   "icu:CaptchaDialog__first-paragraph": {
-    "messageformat": "For at hjælpe med at forhindre spam på Signal, skal du gennemføre bekræftelsen.",
+    "messageformat": "For at hjælpe med at forhindre spam på Spartann, skal du gennemføre bekræftelsen.",
     "description": "First paragraph in the captcha dialog"
   },
   "icu:CaptchaDialog__second-paragraph": {
@@ -5685,7 +5685,7 @@
     "description": "Title for the generate link previews setting"
   },
   "icu:Preferences__link-previews--description": {
-    "messageformat": "Hvis du vil ændre denne indstilling, skal du åbne Signal-appen på din mobilenhed og gå til Indstillinger > Chats",
+    "messageformat": "Hvis du vil ændre denne indstilling, skal du åbne Spartann-appen på din mobilenhed og gå til Indstillinger > Chats",
     "description": "Description for the generate link previews setting"
   },
   "icu:Preferences--advanced": {
@@ -5705,7 +5705,7 @@
     "description": "Number of contacts blocked plural"
   },
   "icu:Preferences__privacy--description": {
-    "messageformat": "For at ændre disse indstillinger skal du åbne Signal-appen på din mobilenhed og navigere til Indstillinger > Privatliv",
+    "messageformat": "For at ændre disse indstillinger skal du åbne Spartann-appen på din mobilenhed og navigere til Indstillinger > Privatliv",
     "description": "Description for the 'who can do X' setting"
   },
   "icu:Preferences__pnp__row--title": {
@@ -5713,7 +5713,7 @@
     "description": "Title of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__row--body": {
-    "messageformat": "Vælg, hvem der kan se dit telefonnummer, og hvem der kan kontakte dig på Signal med det.",
+    "messageformat": "Vælg, hvem der kan se dit telefonnummer, og hvem der kan kontakte dig på Spartann med det.",
     "description": "Body of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__sharing--title": {
@@ -5721,11 +5721,11 @@
     "description": "Title for the phone number sharing setting row"
   },
   "icu:Preferences__pnp__sharing--description--everyone": {
-    "messageformat": "Dit telefonnummer vil være synligt for personer og grupper, du sender beskeder til. Personer, der har dit nummer i deres telefonkontakter, vil også se det på Signal.",
+    "messageformat": "Dit telefonnummer vil være synligt for personer og grupper, du sender beskeder til. Personer, der har dit nummer i deres telefonkontakter, vil også se det på Spartann.",
     "description": "Description for the phone number sharing setting row when the value is Everyone"
   },
   "icu:Preferences__pnp__sharing--description--nobody": {
-    "messageformat": "Ingen kan se dit telefonnummer på Signal.",
+    "messageformat": "Ingen kan se dit telefonnummer på Spartann.",
     "description": "Description for the phone number sharing setting row when the value is Nobody"
   },
   "icu:Preferences__pnp--page-title": {
@@ -5745,11 +5745,11 @@
     "description": "Title for the phone number discoverability setting row"
   },
   "icu:Preferences__pnp__discoverability--description--everyone": {
-    "messageformat": "Alle, der har dit telefonnummer i deres kontakter, kan se dig som en kontakt på Signal. Andre vil kunne kontakte dig via dit telefonnummer, når vedkommende starter en ny chat eller gruppe.",
+    "messageformat": "Alle, der har dit telefonnummer i deres kontakter, kan se dig som en kontakt på Spartann. Andre vil kunne kontakte dig via dit telefonnummer, når vedkommende starter en ny chat eller gruppe.",
     "description": "Description for the phone number discoverability setting row wth the value is everyone"
   },
   "icu:Preferences__pnp__discoverability--description--nobody": {
-    "messageformat": "Ingen på Signal vil kunne få fat i dig med dit telefonnummer.",
+    "messageformat": "Ingen på Spartann vil kunne få fat i dig med dit telefonnummer.",
     "description": "Description for the phone number discoverability setting row wth the value is nobody"
   },
   "icu:Preferences__pnp__discoverability__everyone": {
@@ -5837,16 +5837,16 @@
     "description": "Button to set language preference"
   },
   "icu:Preferences__LanguageModal__Restart__Title": {
-    "messageformat": "Genstart Signal for at anvende",
-    "description": "Title for restart Signal modal to apply language changes"
+    "messageformat": "Genstart Spartann for at anvende",
+    "description": "Title for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Description": {
     "messageformat": "Appen skal genstartes for at skifte sprog.",
-    "description": "Description for restart Signal modal to apply language changes"
+    "description": "Description for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Button": {
     "messageformat": "Genstart",
-    "description": "Button to restart Signal to apply language changes"
+    "description": "Button to restart Spartann to apply language changes"
   },
   "icu:DialogUpdate--version-available": {
     "messageformat": "Opdatering til version {version} tilgængelig",
@@ -5865,7 +5865,7 @@
     "description": "The title of update dialog on install screen when user OS is unsupported"
   },
   "icu:InstallScreenUpdateDialog--auto-update__body": {
-    "messageformat": "Hvis du fortsat vil bruge Signal, skal du opdatere til den nyeste version.",
+    "messageformat": "Hvis du fortsat vil bruge Spartann, skal du opdatere til den nyeste version.",
     "description": "The body of update dialog on install screen when auto update is downloaded and available."
   },
   "icu:InstallScreenUpdateDialog--manual-update__action": {
@@ -5873,15 +5873,15 @@
     "description": "The text of a confirmation button in update dialog on install screen when manual update is ready to be downloaded."
   },
   "icu:InstallScreenUpdateDialog--downloaded__body": {
-    "messageformat": "Genstart Signal for at installere opdateringen.",
+    "messageformat": "Genstart Spartann for at installere opdateringen.",
     "description": "The body of the update dialog on install screen when manual update was downloaded."
   },
   "icu:InstallScreenUpdateDialog--cannot-update__body": {
-    "messageformat": "Signal Desktop blev ikke opdateret, men der er en ny version tilgængelig. Gå til {downloadUrl} og installer den nye version manuelt, og kontakt derefter support eller anmeld problemet som en fejl.",
+    "messageformat": "Spartann Desktop blev ikke opdateret, men der er en ny version tilgængelig. Gå til {downloadUrl} og installer den nye version manuelt, og kontakt derefter support eller anmeld problemet som en fejl.",
     "description": "The body of the update dialog on install screen when update cannot be installed."
   },
   "icu:NSIS__retry-dialog--first-line": {
-    "messageformat": "Signal kan ikke afsluttes",
+    "messageformat": "Spartann kan ikke afsluttes",
     "description": "First line of the dialog displayed when Windows installer can't close application automatically and needs user intervention to complete the installation."
   },
   "icu:NSIS__retry-dialog--second-line": {
@@ -5901,15 +5901,15 @@
     "description": "Displayed when Windows installer cannot uninstall the old application"
   },
   "icu:NSIS__semver-downgrade": {
-    "messageformat": "En nyere udgave af Signal er allerede installeret. Er du sikker på, at du vil fortsætte?",
-    "description": "A text of the dialog displayed when user tries to overwrite Signal installation with an older version."
+    "messageformat": "En nyere udgave af Spartann er allerede installeret. Er du sikker på, at du vil fortsætte?",
+    "description": "A text of the dialog displayed when user tries to overwrite Spartann installation with an older version."
   },
   "icu:CrashReportDialog__title": {
     "messageformat": "Applikationen brød sammen",
     "description": "A title of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__body": {
-    "messageformat": "Signal genstartede efter et nedbrud. Du kan indsende en nedbrudsrapport for at hjælpe Signal med at undersøge problemet.",
+    "messageformat": "Spartann genstartede efter et nedbrud. Du kan indsende en nedbrudsrapport for at hjælpeSpartanan med at undersøge problemet.",
     "description": "The body of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__submit": {
@@ -6108,29 +6108,29 @@
     "messageformat": "Tjek status for denne betaling på din primære enhed",
     "description": "Payment event notification check device label"
   },
-  "icu:SignalConnectionsModal__title": {
-    "messageformat": "Signal-kontakter",
-    "description": "The phrase/term: 'Signal Connections'"
+  "icu:SpartannConnectionsModal__title": {
+    "messageformat": "Spartann-kontakter",
+    "description": "The phrase/term: 'Spartann Connections'"
   },
-  "icu:SignalConnectionsModal__header": {
+  "icu:SpartannConnectionsModal__header": {
     "messageformat": "{connections} er personer, du har valgt at stole på, enten ved at:",
-    "description": "The beginning sentence to list the different ways a signal connection is formed"
+    "description": "The beginning sentence to list the different ways a Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--1": {
+  "icu:SpartannConnectionsModal__bullet--1": {
     "messageformat": "Starter en chat",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--2": {
+  "icu:SpartannConnectionsModal__bullet--2": {
     "messageformat": "Acceptere en beskedanmodning",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--3": {
+  "icu:SpartannConnectionsModal__bullet--3": {
     "messageformat": "Have dem i dit systems kontakter",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__footer": {
+  "icu:SpartannConnectionsModal__footer": {
     "messageformat": "Dine kontakter kan se dit navn og billede, og de kan se det, du lægger op på \"Min historie\", medmindre du skjuler din historie fra dem",
-    "description": "Additional information about signal connections and the stories they can see"
+    "description": "Additional information about Spartann connections and the stories they can see"
   },
   "icu:Stories__title": {
     "messageformat": "Historier",
@@ -6289,8 +6289,8 @@
     "description": "Modal title when hiding people from my stories"
   },
   "icu:StoriesSettings__mine__all--label": {
-    "messageformat": "Alle Signal-kontakter",
-    "description": "Input label to describe all signal connections"
+    "messageformat": "Alle Spartann-kontakter",
+    "description": "Input label to describe all Spartann connections"
   },
   "icu:StoriesSettings__mine__all--description": {
     "messageformat": "Del med alle forbindelser",
@@ -6329,7 +6329,7 @@
     "description": "Label of view receipts checkbox in story settings"
   },
   "icu:StoriesSettings__view-receipts--description": {
-    "messageformat": "Hvis du vil ændre denne indstilling, skal du åbne Signal-appen på din mobilenhed og gå til Indstillinger > Historier",
+    "messageformat": "Hvis du vil ændre denne indstilling, skal du åbne Spartann-appen på din mobilenhed og gå til Indstillinger > Historier",
     "description": "Description of how view receipts can be changed in story settings"
   },
   "icu:GroupStorySettingsModal__members_title": {
@@ -6409,7 +6409,7 @@
     "description": "Modal title for setting privacy for My Story"
   },
   "icu:SendStoryModal__privacy-disclaimer--link": {
-    "messageformat": "Vælg, hvilke Signal-kontakter der kan se din historie. Du kan altid ændre dette under dine privatlivsindstillinger. <learnMoreLink>Få mere at vide.</learnMoreLink>",
+    "messageformat": "Vælg, hvilke Spartann-kontakter der kan se din historie. Du kan altid ændre dette under dine privatlivsindstillinger. <learnMoreLink>Få mere at vide.</learnMoreLink>",
     "description": "Disclaimer on how changes to story settings work"
   },
   "icu:SendStoryModal__delete-story": {
@@ -6425,11 +6425,11 @@
     "description": "Alert body for groups that non-admins cannot send stories to"
   },
   "icu:SendStoryModal__my-stories-description-all": {
-    "messageformat": "{viewersCount, plural, one {Alle Signal-kontakter · {viewersCount,number} seer} other {Alle Signal-kontaker · {viewersCount,number} seere}}",
+    "messageformat": "{viewersCount, plural, one {Alle Spartann-kontakter · {viewersCount,number} seer} other {AlleSpartanan-kontaker · {viewersCount,number} seere}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when not exluding anyone"
   },
   "icu:SendStoryModal__my-stories-description-excluding": {
-    "messageformat": "{excludedCount, plural, one {Alle Signal-kontaker · {excludedCount,number} ekskluderet} other {Alle Signal-kontaker · {excludedCount,number} ekskluderet}}",
+    "messageformat": "{excludedCount, plural, one {Alle Spartann-kontaker · {excludedCount,number} ekskluderet} other {AlleSpartanan-kontaker · {excludedCount,number} ekskluderet}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when excluding some"
   },
   "icu:SendStoryModal__private-story-description": {
@@ -6517,7 +6517,7 @@
     "description": "Context menu item to help debugging"
   },
   "icu:StoryViewsNRepliesModal__read-receipts-off": {
-    "messageformat": "Slå kvitteringer til for at se, hvem der har set dine historier. Åbn Signal-appen på din mobilenhed, og gå til Indstillinger > Historier.",
+    "messageformat": "Slå kvitteringer til for at se, hvem der har set dine historier. Åbn Spartann-appen på din mobilenhed, og gå til Indstillinger > Historier.",
     "description": "Instructions on how to enable read receipts"
   },
   "icu:StoryViewsNRepliesModal__no-replies": {
@@ -6793,7 +6793,7 @@
     "description": "Text of the confirmation dialog shown on username link error"
   },
   "icu:UsernameOnboardingModalBody__title": {
-    "messageformat": "Angiv dit Signal-brugernavn",
+    "messageformat": "Angiv dit Spartann-brugernavn",
     "description": "Title of username onboarding modal"
   },
   "icu:UsernameOnboardingModalBody__row__number": {
@@ -6817,15 +6817,15 @@
     "description": "Text of the primary button on username onboarding modal"
   },
   "icu:UnsupportedOSWarningDialog__body": {
-    "messageformat": "Snart vil Signal Desktop ikke længere understøtte din computers version af {OS}. Hvis du fortsat vil kunne bruge Signal, skal du opdatere computerens operativsystem inden {expirationDate}. <learnMoreLink>Få mere at vide</learnMoreLink>",
+    "messageformat": "Snart vil Spartann Desktop ikke længere understøtte din computers version af {OS}. Hvis du fortsat vil kunne brugeSpartanan, skal du opdatere computerens operativsystem inden {expirationDate}. <learnMoreLink>Få mere at vide</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorDialog__body": {
-    "messageformat": "Signal Desktop fungerer ikke længere på denne computer. Hvis du vil bruge Signal Desktop igen, skal du opdatere din computers version af {OS}. <learnMoreLink>Få mere at vide</learnMoreLink>",
+    "messageformat": "Spartann Desktop fungerer ikke længere på denne computer. Hvis du vil brugeSpartanan Desktop igen, skal du opdatere din computers version af {OS}. <learnMoreLink>Få mere at vide</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorToast": {
-    "messageformat": "Signal Desktop fungerer ikke længere på denne computer. Hvis du vil bruge Signal Desktop igen, skal du opdatere din computers version af {OS}.",
+    "messageformat": "Spartann Desktop fungerer ikke længere på denne computer. Hvis du vil brugeSpartanan Desktop igen, skal du opdatere din computers version af {OS}.",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:MessageMetadata__edited": {
@@ -6957,11 +6957,11 @@
     "description": "Title for the whats new modal"
   },
   "icu:WhatsNew__bugfixes": {
-    "messageformat": "Denne version indeholder en række småjusteringer og fejlrettelser som sikrer, at Signal kører problemfrit.",
+    "messageformat": "Denne version indeholder en række småjusteringer og fejlrettelser som sikrer, at Spartann kører problemfrit.",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--1": {
-    "messageformat": "Yderligere små ændringer, rettede fejl og præstationsforbedringer. Tak, fordi du bruger Signal!",
+    "messageformat": "Yderligere små ændringer, rettede fejl og præstationsforbedringer. Tak, fordi du bruger Spartann!",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--2": {
@@ -6981,11 +6981,11 @@
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--6": {
-    "messageformat": "Små tweaks, rettelser og forbedringer af appens præstation. Tak fordi du bruger Signal!",
+    "messageformat": "Små tweaks, rettelser og forbedringer af appens præstation. Tak fordi du bruger Spartann!",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__v6.39--0": {
-    "messageformat": "Nu kan du ændre dit valgte sprog i Signal uden at ændre dine systemindstillinger (Signal-indstillinger > Udseende > Sprog)."
+    "messageformat": "Nu kan du ændre dit valgte sprog i Spartann uden at ændre dine systemindstillinger Spartanan-indstillinger > Udseende > Sprog)."
   },
   "icu:WhatsNew__v6.39--1": {
     "messageformat": "Vi har rettet en kort forsinkelse, der nogle gange opstod, når man tilsluttede sig en opkaldslobby på macOS-enheder, hvilket burde fjerne mindst én undskyldning for at komme et halvt sekund for sent til mødet."

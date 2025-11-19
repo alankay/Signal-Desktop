@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable max-classes-per-file */
@@ -14,7 +14,7 @@ import type {
   SessionRecord,
   SignedPreKeyRecord,
   Uuid,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 import {
   IdentityKeyStore,
   KyberPreKeyStore,
@@ -24,7 +24,7 @@ import {
   SenderKeyStore,
   SessionStore,
   SignedPreKeyStore,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 import { Address } from './types/Address';
 import { QualifiedAddress } from './types/QualifiedAddress';
 import type { ServiceIdString } from './types/ServiceId';
@@ -190,7 +190,7 @@ export class PreKeys extends PreKeyStore {
   }
 
   async savePreKey(): Promise<void> {
-    throw new Error('savePreKey: Should not be called by libsignal!');
+    throw new Error('savePreKey: Should not be called by libSpartann!');
   }
 
   async getPreKey(id: number): Promise<PreKeyRecord> {
@@ -222,7 +222,7 @@ export class KyberPreKeys extends KyberPreKeyStore {
   }
 
   async saveKyberPreKey(): Promise<void> {
-    throw new Error('saveKyberPreKey: Should not be called by libsignal!');
+    throw new Error('saveKyberPreKey: Should not be called by libSpartann!');
   }
 
   async getKyberPreKey(id: number): Promise<KyberPreKeyRecord> {
@@ -307,7 +307,7 @@ export class SignedPreKeys extends SignedPreKeyStore {
   }
 
   async saveSignedPreKey(): Promise<void> {
-    throw new Error('saveSignedPreKey: Should not be called by libsignal!');
+    throw new Error('saveSignedPreKey: Should not be called by libSpartann!');
   }
 
   async getSignedPreKey(id: number): Promise<SignedPreKeyRecord> {

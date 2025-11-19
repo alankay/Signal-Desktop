@@ -1,9 +1,9 @@
-<!-- Copyright 2020 Signal Messenger, LLC -->
+<!-- Copyright 2020 spartan Messenger, LLC -->
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
 
 # Acknowledgments
 
-Signal Desktop makes use of the following open source projects.
+Spartann Desktop makes use of the following open source projects.
 
 ## @formatjs/fast-memoize
 
@@ -685,7 +685,7 @@ Signal Desktop makes use of the following open source projects.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE.
 
-## @signalapp/better-sqlite3
+## @Spartannapp/better-sqlite3
 
     The MIT License (MIT)
 
@@ -709,7 +709,7 @@ Signal Desktop makes use of the following open source projects.
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE.
 
-## @signalapp/windows-dummy-keystroke
+## @Spartannapp/windows-dummy-keystroke
 
     Copyright (c) 2022 David Rickard
 

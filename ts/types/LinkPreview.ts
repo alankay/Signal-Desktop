@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isNumber, compact, isEmpty, range } from 'lodash';
@@ -9,7 +9,7 @@ import { maybeParseUrl } from '../util/url';
 import { replaceEmojiWithSpaces } from '../util/emoji';
 
 import type { AttachmentWithHydratedData } from './Attachment';
-import { artAddStickersRoute, groupInvitesRoute } from '../util/signalRoutes';
+import { artAddStickersRoute, groupInvitesRoute } from '../util/SpartannRoutes';
 
 export type LinkPreviewImage = AttachmentWithHydratedData;
 

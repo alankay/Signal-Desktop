@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { Meta, StoryFn } from '@storybook/react';
@@ -408,7 +408,7 @@ export const LongMessageAttachmentShouldBeHidden = Template.bind({});
 LongMessageAttachmentShouldBeHidden.args = {
   rawAttachment: {
     contentType: LONG_MESSAGE,
-    fileName: 'signal-long-message-123.txt',
+    fileName: 'Spartann-long-message-123.txt',
     isVoiceMessage: false,
   },
 };

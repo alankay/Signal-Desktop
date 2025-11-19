@@ -1,10 +1,10 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
 import * as fs from 'node:fs';
 import path from 'node:path';
-import { ServerPublicParams } from '@signalapp/libsignal-client/zkgroup';
+import { ServerPublicParams } from '@Spartannapp/liSpartanan-client/zkgroup';
 
 describe('zkgroup', () => {
   describe('serverPublicParams', () => {

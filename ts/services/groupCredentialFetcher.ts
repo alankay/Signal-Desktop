@@ -1,8 +1,8 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { first, last, sortBy } from 'lodash';
-import { AuthCredentialWithPniResponse } from '@signalapp/libsignal-client/zkgroup';
+import { AuthCredentialWithPniResponse } from '@Spartannapp/liSpartanan-client/zkgroup';
 
 import { getClientZkAuthOperations } from '../util/zkgroup';
 

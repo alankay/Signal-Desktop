@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -126,13 +126,13 @@ export function LinkPreview(): JSX.Element {
       {...useProps({
         drafts: [
           getMessageForwardDraft({
-            messageBody: 'signal.org',
+            messageBody: 'Spartann.org',
             previews: [
               {
                 description: LONG_DESCRIPTION,
                 date: Date.now(),
-                domain: 'https://www.signal.org',
-                url: 'signal.org',
+                domain: 'https://www.Spartann.org',
+                url: 'Spartann.org',
                 image: createAttachment({
                   url: '/fixtures/kitten-4-112-112.jpg',
                   contentType: IMAGE_JPEG,

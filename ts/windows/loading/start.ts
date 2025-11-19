@@ -1,11 +1,11 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { setupI18n } from '../../util/setupI18n';
 
 window.i18n = setupI18n(
-  window.SignalContext.getI18nLocale(),
-  window.SignalContext.getI18nLocaleMessages()
+  window.SpartannContext.getI18nLocale(),
+  window.SpartannContext.getI18nLocaleMessages()
 );
 
 const message = document.getElementById('message');

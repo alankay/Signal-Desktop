@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useCallback, useEffect } from 'react';
@@ -118,7 +118,7 @@ export function SmartCallsTab(): JSX.Element {
       if (callHistoryFilter == null) {
         return 0;
       }
-      const count = await window.Signal.Data.getCallHistoryGroupsCount(
+      const count = await window.Spartann.Data.getCallHistoryGroupsCount(
         callHistoryFilter
       );
       return count;
@@ -139,7 +139,7 @@ export function SmartCallsTab(): JSX.Element {
       if (callHistoryFilter == null) {
         return [];
       }
-      const results = await window.Signal.Data.getCallHistoryGroups(
+      const results = await window.Spartann.Data.getCallHistoryGroups(
         callHistoryFilter,
         pagination
       );

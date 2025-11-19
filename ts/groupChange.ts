@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { LocalizerType } from './types/Util';
@@ -7,7 +7,7 @@ import type { ServiceIdString, AciString, PniString } from './types/ServiceId';
 import { missingCaseError } from './util/missingCaseError';
 
 import type { GroupV2ChangeDetailType, GroupV2ChangeType } from './groups';
-import { SignalService as Proto } from './protobuf';
+import { SpartannService as Proto } from './protobuf';
 import * as log from './logging/log';
 
 export type SmartContactRendererType<T> = (

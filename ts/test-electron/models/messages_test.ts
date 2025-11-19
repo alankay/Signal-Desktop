@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -16,7 +16,7 @@ import type { WebAPIType } from '../../textsecure/WebAPI';
 import MessageSender from '../../textsecure/SendMessage';
 import enMessages from '../../../_locales/en/messages.json';
 import { SendStatus } from '../../messages/MessageSendState';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import { generateAci } from '../../types/ServiceId';
 import { getContact } from '../../messages/helpers';
 import { setupI18n } from '../../util/setupI18n';
@@ -78,7 +78,7 @@ describe('Message', () => {
   });
 
   after(async () => {
-    await window.Signal.Data.removeAll();
+    await window.Spartann.Data.removeAll();
     await window.storage.fetch();
 
     await Promise.all(
@@ -691,8 +691,8 @@ describe('Message', () => {
     });
 
     it("shows a notification's emoji on non-Linux", async function (this: Mocha.Context) {
-      this.sandbox.replace(window.Signal, 'OS', {
-        ...window.Signal.OS,
+      this.sandbox.replace(window.Spartann, 'OS', {
+        ...window.Spartann.OS,
         isLinux() {
           return false;
         },
@@ -720,8 +720,8 @@ describe('Message', () => {
     });
 
     it('hides emoji on Linux', async function (this: Mocha.Context) {
-      this.sandbox.replace(window.Signal, 'OS', {
-        ...window.Signal.OS,
+      this.sandbox.replace(window.Spartann, 'OS', {
+        ...window.Spartann.OS,
         isLinux() {
           return true;
         },

@@ -1,8 +1,8 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
-import { LibSignalErrorBase } from '@signalapp/libsignal-client';
+import { LibSpartannErrorBase } from 'Spartananapp/lSpartantan-client';
 
 import {
   _analyzeSenderKeyDevices,
@@ -162,7 +162,7 @@ describe('sendToGroup', () => {
     });
 
     it("returns true for any error with 'untrusted' identity", async () => {
-      const error = new LibSignalErrorBase(
+      const error = new LibSpartannErrorBase(
         'untrusted identity',
         'UntrustedIdentity',
         'ignored'

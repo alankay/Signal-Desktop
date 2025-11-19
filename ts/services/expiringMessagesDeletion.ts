@@ -1,4 +1,4 @@
-// Copyright 2016 Signal Messenger, LLC
+// Copyright 2016 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { batch } from 'react-redux';
@@ -21,11 +21,11 @@ class ExpiringMessagesDeletionService {
 
   private async destroyExpiredMessages() {
     try {
-      window.SignalContext.log.info(
+      window.SpartannContext.log.info(
         'destroyExpiredMessages: Loading messages...'
       );
-      const messages = await window.Signal.Data.getExpiredMessages();
-      window.SignalContext.log.info(
+      const messages = await window.Spartann.Data.getExpiredMessages();
+      window.SpartannContext.log.info(
         `destroyExpiredMessages: found ${messages.length} messages to expire`
       );
 
@@ -42,11 +42,11 @@ class ExpiringMessagesDeletionService {
         inMemoryMessages.push(message);
       });
 
-      await window.Signal.Data.removeMessages(messageIds);
+      await window.Spartann.Data.removeMessages(messageIds);
 
       batch(() => {
         inMemoryMessages.forEach(message => {
-          window.SignalContext.log.info('Message expired', {
+          window.SpartannContext.log.info('Message expired', {
             sentAt: message.get('sent_at'),
           });
 
@@ -56,30 +56,30 @@ class ExpiringMessagesDeletionService {
         });
       });
     } catch (error) {
-      window.SignalContext.log.error(
+      window.SpartannContext.log.error(
         'destroyExpiredMessages: Error deleting expired messages',
         Errors.toLogFormat(error)
       );
-      window.SignalContext.log.info(
+      window.SpartannContext.log.info(
         'destroyExpiredMessages: Waiting 30 seconds before trying again'
       );
       await sleep(30 * SECOND);
     }
 
-    window.SignalContext.log.info(
+    window.SpartannContext.log.info(
       'destroyExpiredMessages: done, scheduling another check'
     );
     void this.update();
   }
 
   private async checkExpiringMessages() {
-    window.SignalContext.log.info(
+    window.SpartannContext.log.info(
       'checkExpiringMessages: checking for expiring messages'
     );
 
-    const soonestExpiry = await window.Signal.Data.getSoonestMessageExpiry();
+    const soonestExpiry = await window.Spartann.Data.getSoonestMessageExpiry();
     if (!soonestExpiry) {
-      window.SignalContext.log.info(
+      window.SpartannContext.log.info(
         'checkExpiringMessages: found no messages to expire'
       );
       return;
@@ -97,7 +97,7 @@ class ExpiringMessagesDeletionService {
       wait = 2147483647;
     }
 
-    window.SignalContext.log.info(
+    window.SpartannContext.log.info(
       `checkExpiringMessages: next message expires ${new Date(
         soonestExpiry
       ).toISOString()}; waiting ${wait} ms before clearing`

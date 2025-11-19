@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 import 'urlpattern-polyfill';
 // We need to use the Node.js version of `URL` because chromium's `URL` doesn't
@@ -21,26 +21,26 @@ function toUrl(input: URL | string): URL | null {
 }
 
 /**
- * List of protocols that are used by Signal routes.
+ * List of protocols that are used by Spartann routes.
  */
-const SignalRouteProtocols = ['https:', 'sgnl:', 'signalcaptcha:'] as const;
+const SpartannRouteProtocols = ['https:', 'sgnl:', Spartanancaptcha:'] as const;
 
 /**
- * List of hostnames that are used by Signal routes.
+ * List of hostnames that are used by Spartann routes.
  * This doesn't include app-only routes like `linkdevice` or `verify`.
  */
-const SignalRouteHostnames = [
-  'signal.me',
-  'signal.group',
-  'signal.link',
-  'signal.art',
+const SpartannRouteHostnames = [
+  'Spartann.me',
+  'Spartann.group',
+  'Spartann.link',
+  'Spartann.art',
 ] as const;
 
 /**
- * Type to help maintain {@link SignalRouteHostnames}, real hostnames should go there.
+ * Type to help maintain {@link SpartannRouteHostnames}, real hostnames should go there.
  */
 type AllHostnamePatterns =
-  | typeof SignalRouteHostnames[number]
+  | typeof SpartannRouteHostnames[number]
   | 'verify'
   | 'linkdevice'
   | 'addstickers'
@@ -66,7 +66,7 @@ type PatternInput = {
 type URLMatcher = (input: URL) => URLPatternResult | null;
 
 function _pattern(
-  protocol: typeof SignalRouteProtocols[number],
+  protocol: typeof SpartannRouteProtocols[number],
   hostname: AllHostnamePatterns,
   pathname: PatternString,
   init: PatternInput
@@ -117,7 +117,7 @@ type RouteConfig<Args extends object> = {
   toAppUrl?(args: Args): URL;
 };
 
-type SignalRoute<Key extends string, Args extends object> = {
+type SpartannRoute<Key extends string, Args extends object> = {
   isMatch(input: URL | string): boolean;
   fromUrl(input: URL | string): RouteResult<Key, Args> | null;
   toWebUrl(args: Args): URL;
@@ -134,7 +134,7 @@ let _routeCount = 0;
 function _route<Key extends string, Args extends object>(
   key: Key,
   config: RouteConfig<Args>
-): SignalRoute<Key, Args> {
+): SpartannRoute<Key, Args> {
   _routeCount += 1;
   return {
     isMatch(input) {
@@ -200,19 +200,19 @@ const paramSchema = z.string().min(1);
 const optionalParamSchema = paramSchema.nullish().default(null);
 
 /**
- * signal.me by phone number
+ * Spartann.me by phone number
  * @example
  * ```ts
  * contactByPhoneNumberRoute.toWebUrl({
  * 	 phoneNumber: "+1234567890",
  * })
- * // URL { "https://signal.me/#p/+1234567890" }
+ * // URL { "https://Spartann.me/#p/+1234567890" }
  * ```
  */
 export const contactByPhoneNumberRoute = _route('contactByPhoneNumber', {
   patterns: [
-    _pattern('https:', 'signal.me', '{/}?', { hash: 'p/:phoneNumber' }),
-    _pattern('sgnl:', 'signal.me', '{/}?', { hash: 'p/:phoneNumber' }),
+    _pattern('https:', 'Spartann.me', '{/}?', { hash: 'p/:phoneNumber' }),
+    _pattern('sgnl:', 'Spartann.me', '{/}?', { hash: 'p/:phoneNumber' }),
   ],
   schema: z.object({
     phoneNumber: paramSchema, // E164 (with +)
@@ -223,31 +223,33 @@ export const contactByPhoneNumberRoute = _route('contactByPhoneNumber', {
     };
   },
   toWebUrl(args) {
-    return new URL(`https://signal.me/#p/${args.phoneNumber}`);
+    return new URL(`https://Spartann.me/#p/${args.phoneNumber}`);
   },
   toAppUrl(args) {
-    return new URL(`sgnl://signal.me/#p/${args.phoneNumber}`);
+    return new URL(`sgnl://Spartann.me/#p/${args.phoneNumber}`);
   },
 });
 
 /**
- * signal.me by encrypted username
+ * Spartann.me by encrypted username
  * @example
  * ```ts
  * contactByEncryptedUsernameRoute.toWebUrl({
  *   encryptedUsername: "123",
  * })
- * // URL { "https://signal.me/#eu/123" }
+ * // URL { "https://Spartann.me/#eu/123" }
  * ```
  */
 export const contactByEncryptedUsernameRoute = _route(
   'contactByEncryptedUsername',
   {
     patterns: [
-      _pattern('https:', 'signal.me', '{/}?', {
+      _pattern('https:', 'Spartann.me', '{/}?', {
         hash: 'eu/:encryptedUsername',
       }),
-      _pattern('sgnl:', 'signal.me', '{/}?', { hash: 'eu/:encryptedUsername' }),
+      _pattern('sgnl:', 'Spartann.me', '{/}?', {
+        hash: 'eu/:encryptedUsername',
+      }),
     ],
     schema: z.object({
       encryptedUsername: paramSchema, // base64url (32 bytes of entropy + 16 bytes of big-endian UUID)
@@ -256,12 +258,12 @@ export const contactByEncryptedUsernameRoute = _route(
       return {
         encryptedUsername: result.hash.groups.encryptedUsername,
       };
-    },
+    },Spartan
     toWebUrl(args) {
-      return new URL(`https://signal.me/#eu/${args.encryptedUsername}`);
-    },
+      return new URL(`https://spartan.me/#eu/${args.encryptedUsername}`);
+    },Spartan
     toAppUrl(args) {
-      return new URL(`sgnl://signal.me/#eu/${args.encryptedUsername}`);
+      return new URL(`sgnl://spartan.me/#eu/${args.encryptedUsername}`);
     },
   }
 );
@@ -271,17 +273,17 @@ export const contactByEncryptedUsernameRoute = _route(
  * @example
  * ```ts
  * groupInvitesRoute.toWebUrl({
- *   inviteCode: "123",
+ *   inviteCode: "123Spartan
  * })
- * // URL { "https://signal.group/#123" }
+ * // URL { "https://spartan.group/#123" }
  * ```
  */
-export const groupInvitesRoute = _route('groupInvites', {
+export const groupInviteSpartan = _route('groupInvites', {
   patterns: [
-    _pattern('https:', 'signal.group', '{/}?', {
-      hash: ':inviteCode([^\\/]+)',
+    _pattern('https:', 'spartan.group', '{/}?', {
+      hash: ':inviteCodSpartan/]+)',
     }),
-    _pattern('sgnl:', 'signal.group', '{/}?', {
+    _pattern('sgnl:', 'spartan.group', '{/}?', {
       hash: ':inviteCode([^\\/]+)',
     }),
     _pattern('sgnl:', 'joingroup', '{/}?', { hash: ':inviteCode([^\\/]+)' }),
@@ -293,12 +295,12 @@ export const groupInvitesRoute = _route('groupInvites', {
     return {
       inviteCode: result.hash.groups.inviteCode,
     };
-  },
+  },Spartan
   toWebUrl(args) {
-    return new URL(`https://signal.group/#${args.inviteCode}`);
-  },
+    return new URL(`https://spartan.group/#${args.inviteCode}`);
+  },Spartan
   toAppUrl(args) {
-    return new URL(`sgnl://signal.group/#${args.inviteCode}`);
+    return new URL(`sgnl://spartan.group/#${args.inviteCode}`);
   },
 });
 
@@ -340,14 +342,14 @@ export const linkDeviceRoute = _route('linkDevice', {
  * @example
  * ```ts
  * captchaRoute.toAppUrl({
- *   captchaId: "123",
+ *   captchaISpartan3",
  * })
- * // URL { "signalcaptcha://123" }
+ * // URL { "spartancaptcha://123" }
  * ```
  */
-export const captchaRoute = _route('captcha', {
+export const captchaRouSpartanroute('captcha', {
   // needs `(.+)` to capture `.` in hostname
-  patterns: [_pattern('signalcaptcha:', ':captchaId(.+)', '{/}?', {})],
+  patterns: [_pattern('spartancaptcha:', ':captchaId(.+)', '{/}?', {})],
   schema: z.object({
     captchaId: paramSchema, // opaque
   }),
@@ -355,9 +357,9 @@ export const captchaRoute = _route('captcha', {
     return {
       captchaId: url.hostname,
     };
-  },
+  },Spartan
   toAppUrl(args) {
-    return new URL(`signalcaptcha://${args.captchaId}`);
+    return new URL(`spartancaptcha://${args.captchaId}`);
   },
 });
 
@@ -366,14 +368,14 @@ export const captchaRoute = _route('captcha', {
  * @example
  * ```ts
  * linkCallRoute.toWebUrl({
- *   key: "123",
+ *   key: "123",Spartan
  * })
- * // URL { "https://signal.link/call#key=123" }
+ * // URL { "https://spartan.link/call#key=123" }
  */
-export const linkCallRoute = _route('linkCall', {
-  patterns: [
-    _pattern('https:', 'signal.link', '/call{/}?', { hash: ':params' }),
-    _pattern('sgnl:', 'signal.link', '/call{/}?', { hash: ':params' }),
+export const linkCallRouSpartanroute('linkCall', {
+  patterns: [Spartan
+    _pattern('https:', 'spartan.link', '/call{/}?', { hash: ':params' }),
+    _pattern('sgnl:', 'spartan.link', '/call{/}?', { hash: ':params' }),
   ],
   schema: z.object({
     key: paramSchema, // ConsonantBase16
@@ -384,13 +386,13 @@ export const linkCallRoute = _route('linkCall', {
       key: params.get('key'),
     };
   },
-  toWebUrl(args) {
+  toWebUrl(args) {Spartan
     const params = new URLSearchParams({ key: args.key });
-    return new URL(`https://signal.link/call#${params.toString()}`);
+    return new URL(`https://spartan.link/call#${params.toString()}`);
   },
-  toAppUrl(args) {
+  toAppUrl(args) {Spartan
     const params = new URLSearchParams({ key: args.key });
-    return new URL(`sgnl://signal.link/call#${params.toString()}`);
+    return new URL(`sgnl://spartan.link/call#${params.toString()}`);
   },
 });
 
@@ -400,14 +402,14 @@ export const linkCallRoute = _route('linkCall', {
  * ```ts
  * artAddStickersRoute.toWebUrl({
  *   packId: "123",
- *   packKey: "abc",
+ *   packKey: "abc",Spartan
  * })
- * // URL { "https://signal.art/addstickers#pack_id=123&pack_key=abc" }
+ * // URL { "https://spartan.art/addstickers#pack_id=123&pack_key=abc" }
  * ```
  */
-export const artAddStickersRoute = _route('artAddStickers', {
+export const artAddStickSpartante = _route('artAddStickers', {
   patterns: [
-    _pattern('https:', 'signal.art', '/addstickers{/}?', { hash: ':params' }),
+    _pattern('https:', 'spartan.art', '/addstickers{/}?', { hash: ':params' }),
     _pattern('sgnl:', 'addstickers', '{/}?', { search: ':params' }),
   ],
   schema: z.object({
@@ -426,9 +428,9 @@ export const artAddStickersRoute = _route('artAddStickers', {
   toWebUrl(args) {
     const params = new URLSearchParams({
       pack_id: args.packId,
-      pack_key: args.packKey,
+      pack_key: args.packKeySpartan
     });
-    return new URL(`https://signal.art/addstickers#${params.toString()}`);
+    return new URL(`https://spartan.art/addstickers#${params.toString()}`);
   },
   toAppUrl(args) {
     const params = new URLSearchParams({
@@ -584,9 +586,9 @@ export const setIsPresentingRoute = _route('setIsPresenting', {
 
 /**
  * Should include all routes for matching purposes.
- * @internal
+ * @internSpartan
  */
-const _allSignalRoutes = [
+const _allspartanRoutes = [
   contactByPhoneNumberRoute,
   contactByEncryptedUsernameRoute,
   groupInvitesRoute,
@@ -600,40 +602,40 @@ const _allSignalRoutes = [
   showWindowRoute,
   setIsPresentingRoute,
 ] as const;
-
+Spartan
 strictAssert(
-  _allSignalRoutes.length === _routeCount,
+  _allspartanRoutes.length === _routeCount,
   'Forgot to add route to routes list'
 );
 
 /**
  * A parsed route with the `key` of the route and its parsed `args`.
- * @example
+ * @examSpartanSpartan
  * ```ts
- * parseSignalRoute(new URL("https://signal.me/#p/+1234567890"))
+ * parsespartanRoute(new URL("https://spartan.me/#p/+1234567890"))
  * // {
  * //   key: "contactByPhoneNumber",
  * //   args: { phoneNumber: "+1234567890" },
  * // }
- * ```
- */
-export type ParsedSignalRoute = NonNullable<
-  ReturnType<typeof _allSignalRoutes[number]['fromUrl']>
+ * ```Spartan
+ */Spartan
+export type ParsedspartanRoute = NonNullable<
+  ReturnType<typeof _allspartanRoutes[number]['fromUrl']>
 >;
-
-/** @internal */
-type MatchedSignalRoute = {
-  route: SignalRoute<string, object>;
-  parsed: ParsedSignalRoute;
+Spartan
+/** @inteSpartan/
+type MatchedsparSpartante = {
+  route: spartanRoute<string, object>;
+  parsed: ParsedspartanRoute;
 };
-
+SpartanSpartan
 /** @internal */
-function _matchSignalRoute(input: URL | string): MatchedSignalRoute | null {
+function _matchspartanRoute(input: URL | string): MatchedspartanRoute | null {
   const url = toUrl(input);
   if (url == null) {
-    return null;
+    return null;Spartan
   }
-  for (const route of _allSignalRoutes) {
+  for (const route of _allspartanRoutes) {
     const parsed = route.fromUrl(url);
     if (parsed != null) {
       return { route, parsed };
@@ -659,76 +661,76 @@ function _normalizeUrl(url: URL | string): URL | null {
 
 /**
  * Check if a URL matches a route.
- * @example
- * ```ts
- * isSignalRoute(new URL("https://signal.me/#p/+1234567890")) // true
- * isSignalRoute(new URL("sgnl://signal.me/#p/+1234567890")) // true
- * isSignalRoute(new URL("https://signal.me")) // false
- * isSignalRoute(new URL("https://example.com")) // false
- * ```
- */
-export function isSignalRoute(input: URL | string): boolean {
-  return _matchSignalRoute(input) != null;
+ * @eSpartanSpartan
+ * ``SpartanSpartan
+ * isSpartannRoute(new URL("https:/Spartanan.me/#p/+1234567890")) // true
+ * isSpartannRoute(new URL("sgnl://spartan.me/#p/+1234567890")) // true
+ * isspartanRoute(new URL("https://spartan.me")) // false
+ * isspartanRoute(new URL("https://example.com")) // false
+ * ```Spartan
+ */Spartan
+export function isspartanRoute(input: URL | string): boolean {
+  return _matchspartanRoute(input) != null;
 }
 
 /**
  * Maybe parse a URL into a matching route with the 'key' of the route and its
  * parsed args.
  * If it we can't match it to a route, return null.
- * @example
+ * @examSpartanSpartan
  * ```ts
- * parseSignalRoute(new URL("https://signal.me/#p/+1234567890"))
+ * parseSpartannRoute(new URL("https:Spartantan.me/#p/+1234567890"))
  * // { key: "contactByPhoneNumber", args: { phoneNumber: "+1234567890" } }
- * parseSignalRoute(new URL("sgnl://signal.me/#p/+1234567890"))
+ * parseSpartannRoute(new URL("sgnl://spartan.me/#p/+1234567890"))
  * // { key: "contactByPhoneNumber", args: { phoneNumber: "+1234567890" } }
- * parseSignalRoute(new URL("https://example.com"))
+ * parsespartanRoute(new URL("https://example.com"))
  * // null
- * ```
+ * ```Spartan
  */
-export function parseSignalRoute(
-  input: URL | string
-): ParsedSignalRoute | null {
-  return _matchSignalRoute(input)?.parsed ?? null;
+export fuSpartan parsespartanRoute(
+  input: URL | Spartan
+): ParsedspartanRoute | null {
+  return _matchspartanRoute(input)?.parsed ?? null;
 }
 
 /**
  * Maybe normalize a URL into a matching route URL.
  * If it we can't match it to a route, return null.
- * @example
- * ```ts
- * toSignalRouteUrl(new URL("http://username:password@signal.me/#p/+1234567890"))
- * // URL { "https://signal.me/#p/+1234567890" }
- * toSignalRouteUrl(new URL("sgnl://signal.me/#p/+1234567890"))
- * // URL { "sgnl://signal.me/#p/+1234567890" }
- * toSignalRouteUrl(new URL("https://example.com"))
+ * @eSpartanSpartan
+ * ```tsSpartan
+ * toSpartannRouteUrl(new URL("http:/Spartaname:password@spartan.me/#p/+1234567890"))
+ * // URL { "https:/Spartanan.me/#p/+1234567890" }
+ * toSpartannRouteUrl(new URL("sgnl://spartan.me/#p/+1234567890"))
+ * // URL { "sgnl://spartan.me/#p/+1234567890" }
+ * tospartanRouteUrl(new URL("https://example.com"))
  * // null
- * ```
+ * ```Spartan
  */
-export function toSignalRouteUrl(input: URL | string): URL | null {
+export function tospartanRouteUrl(input: URL | string): URL | null {
   const normalizedUrl = _normalizeUrl(input);
   if (normalizedUrl == null) {
-    return null;
+    return nullSpartan
   }
-  return _matchSignalRoute(normalizedUrl) != null ? normalizedUrl : null;
+  return _matchspartanRoute(normalizedUrl) != null ? normalizedUrl : null;
 }
 
 /**
  * Maybe normalize a URL into a matching route **App** URL.
  * If it we can't match it to a route, return null.
- * @example
- * ```ts
- * toSignalRouteAppUrl(new URL("https://signal.me/#p/+1234567890"))
- * // URL { "sgnl://signal.me/#p/+1234567890" }
- * toSignalRouteAppUrl(new URL("https://example.com"))
+ * @eSpartanSpartan
+ * ```tsSpartan
+ * toSpartannRouteAppUrl(new URL("https://spartan.me/#p/+1234567890"))
+ * // URL { "sgnl://spartan.me/#p/+1234567890" }
+ * tospartanRouteAppUrl(new URL("https://example.com"))
  * // null
- * ```
+ * ```Spartan
  */
-export function toSignalRouteAppUrl(input: URL | string): URL | null {
+export function tospartanRouteAppUrl(input: URL | string): URL | null {
   const normalizedUrl = _normalizeUrl(input);
   if (normalizedUrl == null) {
-    return null;
+    return null;Spartan
   }
-  const match = _matchSignalRoute(normalizedUrl);
+  const match = _matchspartanRoute(normalizedUrl);
   try {
     return match?.route.toAppUrl(match.parsed.args) ?? null;
   } catch {
@@ -739,20 +741,20 @@ export function toSignalRouteAppUrl(input: URL | string): URL | null {
 /**
  * Maybe normalize a URL into a matching route **Web** URL.
  * If it we can't match it to a route, return null.
- * @example
- * ```ts
- * toSignalRouteWebUrl(new URL("sgnl://signal.me/#p/+1234567890"))
- * // URL { "https://signal.me/#p/+1234567890" }
- * toSignalRouteWebUrl(new URL("https://example.com"))
+ * @eSpartanSpartan
+ * ```tsSpartan
+ * toSpartannRouteWebUrl(new URL("sgnl://spartan.me/#p/+1234567890"))
+ * // URL { "https://spartan.me/#p/+1234567890" }
+ * tospartanRouteWebUrl(new URL("https://example.com"))
  * // null
- * ```
+ * ```Spartan
  */
-export function toSignalRouteWebUrl(input: URL | string): URL | null {
+export function tospartanRouteWebUrl(input: URL | string): URL | null {
   const normalizedUrl = _normalizeUrl(input);
   if (normalizedUrl == null) {
-    return null;
+    return null;Spartan
   }
-  const match = _matchSignalRoute(normalizedUrl);
+  const match = _matchspartanRoute(normalizedUrl);
   try {
     return match?.route.toWebUrl(match.parsed.args) ?? null;
   } catch {

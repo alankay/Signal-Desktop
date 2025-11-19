@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -65,7 +65,7 @@ async function notifyForCall(
   isVideoCall: boolean
 ): Promise<void> {
   const shouldNotify =
-    !window.SignalContext.activeWindowService.isActive() &&
+    !window.SpartannContext.activeWindowService.isActive() &&
     window.Events.getCallSystemNotification();
   if (!shouldNotify) {
     return;

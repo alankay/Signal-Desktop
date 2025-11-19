@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -94,7 +94,7 @@ WithoutUsername.args = {};
 
 export const WithUsername = Template.bind({});
 WithUsername.args = {
-  currentUsername: 'signaluser.12',
+  currentUsername: 'Spartannuser.12',
 };
 
 export const WithReservation = Template.bind({});
@@ -106,21 +106,21 @@ WithReservation.args = {
 export const UsernameEditingConfirming = Template.bind({});
 UsernameEditingConfirming.args = {
   state: State.Confirming,
-  currentUsername: 'signaluser.12',
+  currentUsername: 'Spartannuser.12',
 };
 
 export const UsernameEditingUsernameTaken = Template.bind({});
 UsernameEditingUsernameTaken.args = {
   state: State.Open,
   error: UsernameReservationError.UsernameNotAvailable,
-  currentUsername: 'signaluser.12',
+  currentUsername: 'Spartannuser.12',
 };
 
 export const UsernameEditingUsernameWrongCharacters = Template.bind({});
 UsernameEditingUsernameWrongCharacters.args = {
   state: State.Open,
   error: UsernameReservationError.CheckCharacters,
-  currentUsername: 'signaluser.12',
+  currentUsername: 'Spartannuser.12',
 };
 
 export const UsernameEditingUsernameTooShort = Template.bind({});
@@ -134,5 +134,5 @@ export const UsernameEditingGeneralError = Template.bind({});
 UsernameEditingGeneralError.args = {
   state: State.Open,
   error: UsernameReservationError.General,
-  currentUsername: 'signaluser.12',
+  currentUsername: 'Spartannuser.12',
 };

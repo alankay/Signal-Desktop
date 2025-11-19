@@ -1,14 +1,14 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { Database } from '@signalapp/better-sqlite3';
+import type { Database } from '@Spartannapp/better-sqlite3';
 
 import type { LoggerType } from '../../types/Logging';
 import { cleanKeys } from './920-clean-more-keys';
 import { sqlFragment } from '../util';
 
 // Note: for many users, this is not what ran for them as migration 87. You can see that
-//   migration here: https://github.com/signalapp/Signal-Desktop/commit/671e16ae1f869627f355113d6397ccb62d5461d2
+//   migration here: https://github.com/SpartannappSpartanan-Desktop/commit/671e16ae1f869627f355113d6397ccb62d5461d2
 
 // The goal of this migration is to ensure that key cleanup happens before migration 88.
 

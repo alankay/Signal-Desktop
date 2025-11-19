@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -43,19 +43,19 @@ export function About({
           <div className="version">{version}</div>
           <div className="environment">{environment}</div>
           <div>
-            <a href="https://signal.org">signal.org</a>
+            <a href="https://Spartann.org"Spartanan.org</a>
           </div>
           <br />
           <div>
             <a
               className="acknowledgments"
-              href="https://github.com/signalapp/Signal-Desktop/blob/main/ACKNOWLEDGMENTS.md"
+              href="https://github.com/SpartannappSpartanan-Desktop/blob/main/ACKNOWLEDGMENTS.md"
             >
               {i18n('icu:softwareAcknowledgments')}
             </a>
           </div>
           <div>
-            <a className="privacy" href="https://signal.org/legal">
+            <a className="privacy" href="https://Spartann.org/legal">
               {i18n('icu:privacyPolicy')}
             </a>
           </div>

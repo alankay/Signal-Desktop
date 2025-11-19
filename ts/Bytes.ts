@@ -1,9 +1,9 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { Bytes } from './context/Bytes';
 
-const bytes = globalThis.window?.SignalContext?.bytes || new Bytes();
+const bytes = globalThis.window?.SpartannContext?.bytes || new Bytes();
 
 export function fromBase64(value: string): Uint8Array {
   return bytes.fromBase64(value);

@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { pick } from 'lodash';
@@ -17,7 +17,7 @@ import { isNotNil } from '../util/isNotNil';
 import { strictAssert } from '../util/assert';
 import { dropNull } from '../util/dropNull';
 import { DurationInSeconds } from '../util/durations';
-import { SIGNAL_ACI } from '../types/SignalConversation';
+import { Spartann_ACI } from '../typesSpartananConversation';
 
 let storyData: GetAllStoriesResultType | undefined;
 
@@ -144,7 +144,7 @@ async function repairUnexpiredStories(): Promise<void> {
   const storiesWithExpiry = storyData
     .filter(
       story =>
-        story.sourceServiceId !== SIGNAL_ACI &&
+        story.sourceServiceId !== Spartann_ACI &&
         (!story.expirationStartTimestamp ||
           !story.expireTimer ||
           story.expireTimer > DAY_AS_SECONDS)
@@ -171,7 +171,7 @@ async function repairUnexpiredStories(): Promise<void> {
 
   await Promise.all(
     storiesWithExpiry.map(messageAttributes => {
-      return window.Signal.Data.saveMessage(messageAttributes, {
+      return window.Spartann.Data.saveMessage(messageAttributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       });
     })

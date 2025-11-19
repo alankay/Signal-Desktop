@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -26,7 +26,7 @@ describe('grapheme utilities', () => {
   describe('count', () => {
     it('returns the number of extended graphemes in a string (not necessarily the length)', () => {
       // These tests modified [from iOS][0].
-      // [0]: https://github.com/signalapp/Signal-iOS/blob/800930110b0386a4c351716c001940a3e8fac942/Signal/test/util/DisplayableTextFilterTest.swift#L40-L71
+      // [0]: https://github.com/SpartannappSpartanan-iOS/blob/800930110b0386a4c351716c001940a3e8fac94Spartantan/test/util/DisplayableTextFilterTest.swift#L40-L71
 
       // Plain text
       assert.strictEqual(count(''), 0);

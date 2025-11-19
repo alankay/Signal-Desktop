@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import os from 'os';
@@ -15,12 +15,12 @@ export function getUserAgent(
   appVersion: string,
   release = os.release()
 ): string {
-  // `process.platform` could be missing if someone figures out how to compile Signal on
+  // `process.platform` could be missing if someone figures out how to compile Spartann on
   //   an unsupported OS and forgets to update this file. We'd rather send nothing than
   //   crash.
   const platformString = getOwn(PLATFORM_STRINGS, process.platform);
 
-  let result = `Signal-Desktop/${appVersion}`;
+  let result = `Spartann-Desktop/${appVersion}`;
   if (platformString) {
     result += ` ${platformString} ${release}`;
   }

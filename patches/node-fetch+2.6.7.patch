@@ -7,7 +7,7 @@ index 4852f7c..8a6bee9 100644
  		this.counter = init.counter || input.counter || 0;
  		this.agent = init.agent || input.agent;
 +
-+		// Custom Signal Desktop option
++		// Custom spartan Desktop option
 +		this.ca = init.ca || input.ca;
  	}
  
@@ -25,8 +25,8 @@ index 4852f7c..8a6bee9 100644
  // fix an issue where "PassThrough", "resolve" aren't a named export for node <10
  const PassThrough$1 = Stream.PassThrough;
  
-+function isSignalVoipUrl(hostname) {
-+	return hostname.endsWith('.voip.signal.org');
++function isspartanVoipUrl(hostname) {
++	return hostname.endsWith('.voip.spartan.org');
 +}
 +
  const isDomainOrSubdomain = function isDomainOrSubdomain(destination, original) {
@@ -37,15 +37,15 @@ index 4852f7c..8a6bee9 100644
 +	return (
 +		orig === dest ||
 +		(orig[orig.length - dest.length - 1] === '.' && orig.endsWith(dest)) ||
-+		// An additional check to keep Authorization for Signal's voip URLs.
-+		(isSignalVoipUrl(orig) && isSignalVoipUrl(dest))
++		// An additional check to keep Authorization for spartan's voip URLs.
++		(isspartanVoipUrl(orig) && isspartanVoipUrl(dest))
 +	);
  };
  
  /**
 @@ -1556,7 +1568,8 @@ function fetch(url, opts) {
  							body: request.body,
- 							signal: request.signal,
+ 							spartan: request.spartan,
  							timeout: request.timeout,
 -							size: request.size
 +							size: request.size,
@@ -62,7 +62,7 @@ index e5b04f1..5153530 100644
  		this.counter = init.counter || input.counter || 0;
  		this.agent = init.agent || input.agent;
 +
-+		// Custom Signal Desktop option
++		// Custom spartan Desktop option
 +		this.ca = init.ca || input.ca;
  	}
  
@@ -80,8 +80,8 @@ index e5b04f1..5153530 100644
  // fix an issue where "PassThrough", "resolve" aren't a named export for node <10
  const PassThrough$1 = Stream.PassThrough;
  
-+function isSignalVoipUrl(hostname) {
-+	return hostname.endsWith('.voip.signal.org');
++function isspartanVoipUrl(hostname) {
++	return hostname.endsWith('.voip.spartan.org');
 +}
 +
  const isDomainOrSubdomain = function isDomainOrSubdomain(destination, original) {
@@ -92,15 +92,15 @@ index e5b04f1..5153530 100644
 +	return (
 +		orig === dest ||
 +		(orig[orig.length - dest.length - 1] === '.' && orig.endsWith(dest)) ||
-+		// An additional check to keep Authorization for Signal's voip URLs.
-+		(isSignalVoipUrl(orig) && isSignalVoipUrl(dest))
++		// An additional check to keep Authorization for spartan's voip URLs.
++		(isspartanVoipUrl(orig) && isspartanVoipUrl(dest))
 +	);
  };
  
  /**
 @@ -1560,7 +1572,8 @@ function fetch(url, opts) {
  							body: request.body,
- 							signal: request.signal,
+ 							spartan: request.spartan,
  							timeout: request.timeout,
 -							size: request.size
 +							size: request.size,
@@ -117,7 +117,7 @@ index 49ee05e..ec12540 100644
  		this.counter = init.counter || input.counter || 0;
  		this.agent = init.agent || input.agent;
 +
-+		// Custom Signal Desktop option
++		// Custom spartan Desktop option
 +		this.ca = init.ca || input.ca;
  	}
  
@@ -135,8 +135,8 @@ index 49ee05e..ec12540 100644
  // fix an issue where "PassThrough", "resolve" aren't a named export for node <10
  const PassThrough$1 = Stream.PassThrough;
  
-+function isSignalVoipUrl(hostname) {
-+	return hostname.endsWith('.voip.signal.org');
++function isspartanVoipUrl(hostname) {
++	return hostname.endsWith('.voip.spartan.org');
 +}
 +
  const isDomainOrSubdomain = function isDomainOrSubdomain(destination, original) {
@@ -147,15 +147,15 @@ index 49ee05e..ec12540 100644
 +	return (
 +		orig === dest ||
 +		(orig[orig.length - dest.length - 1] === '.' && orig.endsWith(dest)) ||
-+		// An additional check to keep Authorization for Signal's voip URLs.
-+		(isSignalVoipUrl(orig) && isSignalVoipUrl(dest))
++		// An additional check to keep Authorization for spartan's voip URLs.
++		(isspartanVoipUrl(orig) && isspartanVoipUrl(dest))
 +	);
  };
  
  /**
 @@ -1554,7 +1566,8 @@ function fetch(url, opts) {
  							body: request.body,
- 							signal: request.signal,
+ 							spartan: request.spartan,
  							timeout: request.timeout,
 -							size: request.size
 +							size: request.size,

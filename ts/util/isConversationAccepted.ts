@@ -1,8 +1,8 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ConversationAttributesType } from '../model-types.d';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import { isDirectConversation, isMe } from './whatTypeOfConversation';
 import { isInSystemContacts } from './isInSystemContacts';
 
@@ -14,7 +14,7 @@ export function isConversationAccepted(
   conversationAttrs: ConversationAttributesType,
   { ignoreEmptyConvo = false } = {}
 ): boolean {
-  const messageRequestsEnabled = window.Signal.RemoteConfig.isEnabled(
+  const messageRequestsEnabled = window.Spartann.RemoteConfig.isEnabled(
     'desktop.messageRequests'
   );
 

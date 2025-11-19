@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useEffect, useState } from 'react';
@@ -25,7 +25,7 @@ export type Props = {
   id: string;
   i18n: LocalizerType;
   isMe: boolean;
-  isSignalConversation?: boolean;
+  isSpartannConversation?: boolean;
   membersCount?: number;
   name?: string;
   phoneNumber?: string;
@@ -112,7 +112,7 @@ export function ConversationHero({
   hasStories,
   id,
   isMe,
-  isSignalConversation,
+  isSpartannConversation,
   membersCount,
   sharedGroupNames = [],
   name,
@@ -191,7 +191,7 @@ export function ConversationHero({
             i18n('icu:noteToSelf')
           ) : (
             <ContactName
-              isSignalConversation={isSignalConversation}
+              isSpartannConversation={iSpartananConversation}
               title={title}
             />
           )}
@@ -217,7 +217,7 @@ export function ConversationHero({
             )}
           </div>
         ) : null}
-        {!isSignalConversation &&
+        {!isSpartannConversation &&
           renderMembershipRow({
             acceptedMessageRequest,
             conversationType,
@@ -229,7 +229,7 @@ export function ConversationHero({
             phoneNumber,
             sharedGroupNames,
           })}
-        {!isSignalConversation && (
+        {!isSpartannConversation && (
           <div className="module-conversation-hero__linkNotification">
             {i18n('icu:messageHistoryUnsynced')}
           </div>
@@ -245,7 +245,7 @@ export function ConversationHero({
               text: i18n('icu:MessageRequestWarning__dialog__learn-even-more'),
               action: () => {
                 openLinkInWebBrowser(
-                  'https://support.signal.org/hc/articles/360007459591'
+                  'https://support.Spartann.org/hc/articles/360007459591'
                 );
                 closeMessageRequestWarning();
               },

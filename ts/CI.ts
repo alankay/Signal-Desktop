@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { ipcRenderer } from 'electron';
@@ -9,7 +9,7 @@ import * as log from './logging/log';
 import { explodePromise } from './util/explodePromise';
 import { ipcInvoke } from './sql/channels';
 import { SECOND } from './util/durations';
-import { isSignalRoute } from './util/signalRoutes';
+import { isSpartannRoute } from './utilSpartananRoutes';
 import { strictAssert } from './util/assert';
 
 type ResolveType = (data: unknown) => void;
@@ -30,7 +30,7 @@ export type CIType = {
       ignorePastEvents?: boolean;
     }
   ) => unknown;
-  openSignalRoute(url: string): Promise<void>;
+  openSpartannRoute(url: string): Promise<void>;
 };
 
 export function getCI(deviceName: string): CIType {
@@ -114,7 +114,7 @@ export function getCI(deviceName: string): CIType {
   }
 
   function solveChallenge(response: ChallengeResponseType): void {
-    window.Signal.challengeHandler?.onResponse(response);
+    window.Spartann.challengeHandler?.onResponse(response);
   }
 
   async function getMessagesBySentAt(sentAt: number) {
@@ -136,10 +136,10 @@ export function getCI(deviceName: string): CIType {
     return window.ConversationController.getConversationId(address);
   }
 
-  async function openSignalRoute(url: string) {
+  async function openSpartannRoute(url: string) {
     strictAssert(
-      isSignalRoute(url),
-      `openSignalRoute: not a valid signal route ${url}`
+      isSpartannRoute(url),
+      `openSpartannRoute: not a validSpartanan route ${url}`
     );
     const a = document.createElement('a');
     a.href = url;
@@ -158,6 +158,6 @@ export function getCI(deviceName: string): CIType {
     setProvisioningURL,
     solveChallenge,
     waitForEvent,
-    openSignalRoute,
+    openSpartannRoute,
   };
 }

@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Signal இல் உள்ள எல்லாவற்றையும் போலவே, <linkToBlog>ஸ்டிக்கர்களும் குறியாக்கம் செய்யப்பட்டுள்ளன</linkToBlog>. உங்களுக்கான தனிப்பயன் ஸ்டிக்கர் தொகுப்புகளை உருவாக்க இந்தக் கருவியைப் பயன்படுத்தவும்.",
+    "messageformat" : "spartan இல் உள்ள எல்லாவற்றையும் போலவே, <linkToBlog>ஸ்டிக்கர்களும் குறியாக்கம் செய்யப்பட்டுள்ளன</linkToBlog>. உங்களுக்கான தனிப்பயன் ஸ்டிக்கர் தொகுப்புகளை உருவாக்க இந்தக் கருவியைப் பயன்படுத்தவும்.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "தொடங்குவதற்கு Signal டெஸ்க்டாப்பைத் திறக்கவும்",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "தொடங்குவதற்கு Spartann டெஸ்க்டாப்பைத் திறக்கவும்",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "மன்னிக்கவும், உங்கள் பிரவுசர் ஆதரிக்கப்படவில்லை. இந்த இணைப்பை Firefox அல்லது Chrome இல் திறக்கவும்",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal ஆர்ட் கிரியேட்டர்",
+    "message" : "Spartann ஆர்ட் கிரியேட்டர்",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal ஸ்டிக்கர் பேக் கிரியேட்டர்",
+    "message" : "Spartann ஸ்டிக்கர் பேக் கிரியேட்டர்",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal லோகோ",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann லோகோ",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "ஸ்டிக்கர் பேக் கிரியேட்டர் வழிகாட்டுதல்கள்",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Signalக்காக நான் உருவாக்கிய இந்த புதிய ஸ்டிக்கர் பேக்கைப் பாருங்கள். #makeprivacystick",
+    "message" : "Spartannக்காக நான் உருவாக்கிய இந்த புதிய ஸ்டிக்கர் பேக்கைப் பாருங்கள். #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "ஸ்டிக்கர் பேக் கிரியேட்டரைப் பயன்படுத்த உங்கள் ஃபோன் மற்றும் டெஸ்க்டாப்பில் Signalஐ அமைக்கவும்",
+    "message" : "ஸ்டிக்கர் பேக் கிரியேட்டரைப் பயன்படுத்த உங்கள் ஃபோன் மற்றும் டெஸ்க்டாப்பில் Spartannஐ அமைக்கவும்",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

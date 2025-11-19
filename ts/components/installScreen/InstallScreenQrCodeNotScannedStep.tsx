@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReactElement, ReactNode } from 'react';
@@ -14,7 +14,7 @@ import { Intl } from '../Intl';
 import { Spinner } from '../Spinner';
 import { QrCode } from '../QrCode';
 import { TitlebarDragArea } from '../TitlebarDragArea';
-import { InstallScreenSignalLogo } from './InstallScreenSignalLogo';
+import { InstallScreenSpartannLogo } from './InstallScreeSpartananLogo';
 import { InstallScreenUpdateDialog } from './InstallScreenUpdateDialog';
 import { getClassNamesFor } from '../../util/getClassNamesFor';
 import type { UpdatesStateType } from '../../state/ducks/updates';
@@ -52,7 +52,7 @@ export function InstallScreenQrCodeNotScannedStep({
     <div className="module-InstallScreenQrCodeNotScannedStep">
       <TitlebarDragArea />
 
-      <InstallScreenSignalLogo />
+      <InstallScreenSpartannLogo />
 
       {hasExpired && (
         <InstallScreenUpdateDialog
@@ -105,7 +105,7 @@ export function InstallScreenQrCodeNotScannedStep({
             </li>
           </ol>
           {getEnvironment() !== Environment.Staging ? (
-            <a href="https://support.signal.org/hc/articles/360007320451#desktop_multiple_device">
+            <a href="https://support.Spartann.org/hc/articles/360007320451#desktop_multiple_device">
               {i18n('icu:Install__support-link')}
             </a>
           ) : (

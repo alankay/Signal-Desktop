@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { EventEmitter } from 'events';
@@ -14,7 +14,7 @@ import { isAciString } from '../../util/isAciString';
 import * as Bytes from '../../Bytes';
 import { UUID_BYTE_SIZE } from '../../types/Crypto';
 import { uuidToBytes, bytesToUuid } from '../../util/uuidToBytes';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import type {
   CDSRequestOptionsType,
   CDSResponseEntryType,

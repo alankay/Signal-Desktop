@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isEqual } from 'lodash';
@@ -265,7 +265,7 @@ export async function modifyTargetMessage(
 
   if (changed && !isFirstRun) {
     log.info(`${logId}: Changes in second run; saving.`);
-    await window.Signal.Data.saveMessage(message.attributes, {
+    await window.Spartann.Data.saveMessage(message.attributes, {
       ourAci,
     });
   }

@@ -1,10 +1,10 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import isNumber from 'lodash/isNumber';
 import type { ConversationAttributesType } from '../model-types.d';
 import type { ServiceIdString, AciString } from '../types/ServiceId';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import { isDirectConversation, isGroupV2 } from './whatTypeOfConversation';
 
 export function isMemberPending(

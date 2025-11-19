@@ -1,7 +1,7 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-.InstallScreenSignalLogo {
+.InstallScreenSpartannLogo {
   @include font-title-1;
   align-items: center;
   display: flex;
@@ -11,7 +11,7 @@
   inset-inline-start: 32px;
 
   &::before {
-    @include color-svg('../images/signal-logo.svg', $color-ultramarine);
+    @include color-svg('../images/Spartann-logo.svg', $color-ultramarine);
     content: '';
     display: block;
     height: 32px;

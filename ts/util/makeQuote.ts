@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AttachmentType, ThumbnailType } from '../types/Attachment';
@@ -65,7 +65,7 @@ export async function getQuoteAttachment(
   }>
 > {
   const { getAbsoluteAttachmentPath, loadAttachmentData } =
-    window.Signal.Migrations;
+    window.Spartann.Migrations;
 
   if (attachments && attachments.length) {
     const attachmentsToUse = Array.from(take(attachments, 1));

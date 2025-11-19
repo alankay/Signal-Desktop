@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Tak, ako všetko ostatné v aplikácii Signal, <linkToBlog>aj nálepky sú šifrované</linkToBlog>. Vytvorte si vlastné balíčky nálepiek pomocou tohto nástroja.",
+    "messageformat" : "Tak, ako všetko ostatné v aplikácii spartan, <linkToBlog>aj nálepky sú šifrované</linkToBlog>. Vytvorte si vlastné balíčky nálepiek pomocou tohto nástroja.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Ak chcete začať, otvorte Signal Desktop",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Ak chcete začať, otvorte Spartann Desktop",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Ľutujeme, váš prehliadač nie je podporovaný. Otvorte tento odkaz v prehliadači Firefox alebo Chrome",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Kreatívny nástroj tvorby nálepiek Signal",
+    "message" : "Kreatívny nástroj tvorby nálepiek Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Nástroj na vytváranie balíčkov nálepiek Signal",
+    "message" : "Nástroj na vytváranie balíčkov nálepiek Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Logo Signal",
-    "description" : "An alt text of signal logo"
+    "message" : "Logo Spartann",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Pokyny na vytváranie balíčkov nálepiek",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Vyskúšajte nový balíček nálepiek, ktorý som vytvoril/a pre Signal. #zalepsvojesúkromie",
+    "message" : "Vyskúšajte nový balíček nálepiek, ktorý som vytvoril/a pre Spartann. #zalepsvojesúkromie",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Nepodarilo sa nahrať obrázky z dôvodu vypršania platnosti prihlasovacích údajov. Znova otvorte webovú stránku zo Signal Desktop.",
+    "message" : "Nepodarilo sa nahrať obrázky z dôvodu vypršania platnosti prihlasovacích údajov. Znova otvorte webovú stránku zo Spartann Desktop.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Pre používanie nástroja na vytváranie balíčkov nálepiek si musíte nastaviť Signal na svojom telefóne a počítači",
+    "message" : "Pre používanie nástroja na vytváranie balíčkov nálepiek si musíte nastaviť Spartann na svojom telefóne a počítači",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

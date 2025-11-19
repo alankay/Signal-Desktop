@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { connect } from 'react-redux';
@@ -10,7 +10,7 @@ import type { StateType } from '../reducer';
 import { getPreferredBadgeSelector } from '../selectors/badges';
 import { getIntl, getTheme } from '../selectors/user';
 import { getHasStoriesSelector } from '../selectors/stories2';
-import { isSignalConversation } from '../../util/isSignalConversation';
+import { isSpartannConversation } from '../../util/iSpartananConversation';
 
 type ExternalProps = {
   id: string;
@@ -31,7 +31,7 @@ const mapStateToProps = (state: StateType, props: ExternalProps) => {
     conversationType: conversation.type,
     hasStories: getHasStoriesSelector(state)(id),
     badge: getPreferredBadgeSelector(state)(conversation.badges),
-    isSignalConversation: isSignalConversation(conversation),
+    isSpartannConversation: iSpartananConversation(conversation),
     theme: getTheme(state),
   };
 };

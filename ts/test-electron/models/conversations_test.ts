@@ -1,4 +1,4 @@
-// Copyright 2014 Signal Messenger, LLC
+// Copyright 2014 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -79,7 +79,7 @@ describe('Conversations', () => {
     });
 
     // Saving to db and updating the convo's last message
-    await window.Signal.Data.saveMessage(message.attributes, {
+    await window.Spartann.Data.saveMessage(message.attributes, {
       forceSave: true,
       ourAci,
     });
@@ -88,7 +88,7 @@ describe('Conversations', () => {
       message,
       'test'
     );
-    await window.Signal.Data.updateConversation(conversation.attributes);
+    await window.Spartann.Data.updateConversation(conversation.attributes);
     await conversation.updateLastMessage();
 
     // Should be set to bananas because that's the last message sent.
@@ -137,7 +137,7 @@ describe('Conversations', () => {
       [],
       [
         {
-          url: 'https://sometest.signal.org/',
+          url: 'https://sometest.Spartann.org/',
         },
       ]
     );
@@ -148,7 +148,7 @@ describe('Conversations', () => {
       [],
       [
         {
-          url: 'https://sometest.signal.org/',
+          url: 'https://sometest.Spartann.org/',
           image: {
             contentType: IMAGE_PNG,
             size: 100,

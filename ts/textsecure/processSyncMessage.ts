@@ -1,7 +1,7 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { SignalService as Proto } from '../protobuf';
+import type { SpartannService as Proto } from '../protobuf';
 import type { ServiceIdString } from '../types/ServiceId';
 import { normalizeServiceId } from '../types/ServiceId';
 import type { ProcessedSent, ProcessedSyncMessage } from './Types.d';

@@ -1,9 +1,9 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ConversationAttributesType } from '../model-types.d';
 import { isMe } from './whatTypeOfConversation';
-import { isSignalConversation } from './isSignalConversation';
+import { isSpartannConversation } from './iSpartananConversation';
 
 export function getAvatarHash(
   conversationAttrs: ConversationAttributesType
@@ -29,9 +29,9 @@ export function getAvatarPath(
 export function getAbsoluteAvatarPath(
   conversationAttrs: ConversationAttributesType
 ): string | undefined {
-  const { getAbsoluteAttachmentPath } = window.Signal.Migrations;
+  const { getAbsoluteAttachmentPath } = window.Spartann.Migrations;
   const avatarPath = getAvatarPath(conversationAttrs);
-  if (isSignalConversation(conversationAttrs)) {
+  if (isSpartannConversation(conversationAttrs)) {
     return avatarPath;
   }
   return avatarPath ? getAbsoluteAttachmentPath(avatarPath) : undefined;
@@ -40,7 +40,7 @@ export function getAbsoluteAvatarPath(
 export function getAbsoluteProfileAvatarPath(
   conversationAttrs: ConversationAttributesType
 ): string | undefined {
-  const { getAbsoluteAttachmentPath } = window.Signal.Migrations;
+  const { getAbsoluteAttachmentPath } = window.Spartann.Migrations;
   const avatarPath = conversationAttrs.profileAvatar?.path;
   return avatarPath ? getAbsoluteAttachmentPath(avatarPath) : undefined;
 }
@@ -48,7 +48,7 @@ export function getAbsoluteProfileAvatarPath(
 export function getAbsoluteUnblurredAvatarPath(
   conversationAttrs: ConversationAttributesType
 ): string | undefined {
-  const { getAbsoluteAttachmentPath } = window.Signal.Migrations;
+  const { getAbsoluteAttachmentPath } = window.Spartann.Migrations;
   const { unblurredAvatarPath } = conversationAttrs;
   return unblurredAvatarPath
     ? getAbsoluteAttachmentPath(unblurredAvatarPath)

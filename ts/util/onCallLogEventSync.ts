@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { CallLogEventSyncEvent } from '../textsecure/messageReceiverEvents';
@@ -19,7 +19,7 @@ export async function onCallLogEventSync(
   if (event === CallLogEvent.Clear) {
     log.info(`onCallLogEventSync: Clearing call history before ${timestamp}`);
     try {
-      await window.Signal.Data.clearCallHistory(timestamp);
+      await window.Spartann.Data.clearCallHistory(timestamp);
     } finally {
       // We want to reset the call history even if the clear fails.
       window.reduxActions.callHistory.resetCallHistory();

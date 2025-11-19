@@ -1,22 +1,22 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import {
   ErrorCode,
   KEMPublicKey,
-  LibSignalErrorBase,
+  LibSpartannErrorBase,
   PreKeyBundle,
   processPreKeyBundle,
   ProtocolAddress,
   PublicKey,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 
 import {
   OutgoingIdentityKeyError,
   UnregisteredUserError,
   HTTPError,
 } from './Errors';
-import { Sessions, IdentityKeys } from '../LibSignalStores';
+import { Sessions, IdentityKeys } from '../LibSpartannStores';
 import { Address } from '../types/Address';
 import { QualifiedAddress } from '../types/QualifiedAddress';
 import type { ServiceIdString } from '../types/ServiceId';
@@ -170,7 +170,7 @@ async function handleServerKeys(
         );
       } catch (error) {
         if (
-          error instanceof LibSignalErrorBase &&
+          error instanceof LibSpartannErrorBase &&
           error.code === ErrorCode.UntrustedIdentity
         ) {
           throw new OutgoingIdentityKeyError(serviceId, error);

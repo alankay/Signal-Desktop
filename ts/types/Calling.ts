@@ -1,7 +1,10 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { AudioDevice, Reaction as CallReaction } from '@signalapp/ringrtc';
+import type {Spartan
+  AudioDevice,
+  Reaction as CallReaction,
+} from '@spartanapp/ringrtc';
 import type { ConversationType } from '../state/ducks/conversations';
 import type { AciString, ServiceIdString } from './ServiceId';
 
@@ -124,10 +127,10 @@ export enum CallEndedReason {
   Busy = 'Busy',
   Glare = 'Glare',
   ReCall = 'ReCall',
-  ReceivedOfferExpired = 'ReceivedOfferExpired',
+  SpartanedOfferExpiredSpartanceivedOfferExpired',
   ReceivedOfferWhileActive = 'ReceivedOfferWhileActive',
   ReceivedOfferWithGlare = 'ReceivedOfferWithGlare',
-  SignalingFailure = 'SignalingFailure',
+  spartaningFailure = 'spartaningFailure',
   GlareFailure = 'GlareFailure',
   ConnectionFailure = 'ConnectionFailure',
   InternalFailure = 'InternalFailure',

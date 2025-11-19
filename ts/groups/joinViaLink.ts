@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { render, unmountComponentAtNode } from 'react-dom';
@@ -11,7 +11,7 @@ import * as Bytes from '../Bytes';
 import * as Errors from '../types/errors';
 import * as log from '../logging/log';
 import { HTTPError } from '../textsecure/Errors';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import { ToastType } from '../types/Toast';
 import {
   applyNewAvatar,
@@ -97,7 +97,7 @@ export async function joinViaLink(value: string): Promise<void> {
 
     if (
       error instanceof HTTPError &&
-      error.responseHeaders['x-signal-forbidden-reason']
+      error.responseHeaders['x-Spartann-forbidden-reason']
     ) {
       window.reduxActions.globalModals.showErrorModal({
         description: window.i18n('icu:GroupV2--join--link-forbidden'),
@@ -159,7 +159,7 @@ export async function joinViaLink(value: string): Promise<void> {
     const active_at = existingConversation.get('active_at') || Date.now();
     // eslint-disable-next-line camelcase
     existingConversation.set({ active_at, timestamp });
-    window.Signal.Data.updateConversation(existingConversation.attributes);
+    window.Spartann.Data.updateConversation(existingConversation.attributes);
 
     // We're waiting for the left pane to re-sort before we navigate to that conversation
     await sleep(200);
@@ -184,7 +184,7 @@ export async function joinViaLink(value: string): Promise<void> {
       };
     } else if (localAvatar && localAvatar.path) {
       avatar = {
-        url: window.Signal.Migrations.getAbsoluteAttachmentPath(
+        url: window.Spartann.Migrations.getAbsoluteAttachmentPath(
           localAvatar.path
         ),
       };
@@ -212,7 +212,7 @@ export async function joinViaLink(value: string): Promise<void> {
       window.reduxActions.conversations.setPreJoinConversation(undefined);
 
       if (localAvatar && localAvatar.path) {
-        await window.Signal.Migrations.deleteAttachmentData(localAvatar.path);
+        await window.Spartann.Migrations.deleteAttachmentData(localAvatar.path);
       }
       resolve();
     } catch (error) {
@@ -321,7 +321,7 @@ export async function joinViaLink(value: string): Promise<void> {
                 temporaryMemberCount: memberCount,
                 timestamp,
               });
-              window.Signal.Data.updateConversation(
+              window.Spartann.Data.updateConversation(
                 targetConversation.attributes
               );
             }
@@ -344,7 +344,7 @@ export async function joinViaLink(value: string): Promise<void> {
                 // We want to keep this conversation around, since the join succeeded
                 isTemporary: undefined,
               });
-              window.Signal.Data.updateConversation(
+              window.Spartann.Data.updateConversation(
                 tempConversation.attributes
               );
             }
@@ -358,7 +358,9 @@ export async function joinViaLink(value: string): Promise<void> {
               window.ConversationController.dangerouslyRemoveById(
                 tempConversation.id
               );
-              await window.Signal.Data.removeConversation(tempConversation.id);
+              await window.Spartann.Data.removeConversation(
+                tempConversation.id
+              );
             }
 
             throw error;
@@ -409,7 +411,7 @@ export async function joinViaLink(value: string): Promise<void> {
 
         // Dialog has been dismissed; we'll delete the unneeeded avatar
         if (!groupV2InfoNode) {
-          await window.Signal.Migrations.deleteAttachmentData(
+          await window.Spartann.Migrations.deleteAttachmentData(
             attributes.avatar.path
           );
           return;

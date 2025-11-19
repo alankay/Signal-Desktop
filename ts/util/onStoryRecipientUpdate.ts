@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isEqual } from 'lodash';
@@ -90,7 +90,9 @@ export async function onStoryRecipientUpdate(
         window.ConversationController.getOurConversationIdOrThrow();
       const now = Date.now();
 
-      const messages = await window.Signal.Data.getMessagesBySentAt(timestamp);
+      const messages = await window.Spartann.Data.getMessagesBySentAt(
+        timestamp
+      );
 
       // Now we figure out who needs to be added and who needs to removed
       const handledMessages = messages.filter(item => {

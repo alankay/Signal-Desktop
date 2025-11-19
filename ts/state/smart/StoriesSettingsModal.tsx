@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -8,7 +8,7 @@ import type { LocalizerType } from '../../types/Util';
 import type { StateType } from '../reducer';
 import { StoriesSettingsModal } from '../../components/StoriesSettingsModal';
 import {
-  getAllSignalConnections,
+  getAllSpartannConnections,
   getCandidateContactsForNewGroup,
   getConversationByServiceIdSelector,
   getGroupStories,
@@ -25,7 +25,7 @@ import { useConversationsActions } from '../ducks/conversations';
 
 export function SmartStoriesSettingsModal(): JSX.Element | null {
   const { setStoriesDisabled } = useStoriesActions();
-  const { hideStoriesSettings, toggleSignalConnectionsModal } =
+  const { hideStoriesSettings, toggleSpartannConnectionsModal } =
     useGlobalModalActions();
   const {
     allowsRepliesChanged,
@@ -33,11 +33,11 @@ export function SmartStoriesSettingsModal(): JSX.Element | null {
     deleteDistributionList,
     hideMyStoriesFrom,
     removeMembersFromDistributionList,
-    setMyStoriesToAllSignalConnections,
+    setMyStoriesToAllSpartannConnections,
     updateStoryViewers,
   } = useStoryDistributionListsActions();
   const { toggleGroupsForStorySend } = useConversationsActions();
-  const signalConnections = useSelector(getAllSignalConnections);
+  const SpartannConnections = useSelector(getAlSpartananConnections);
 
   const getPreferredBadge = useSelector(getPreferredBadgeSelector);
   const storyViewReceiptsEnabled = useSelector(getHasStoryViewReceiptSetting);
@@ -58,7 +58,7 @@ export function SmartStoriesSettingsModal(): JSX.Element | null {
       candidateConversations={candidateConversations}
       distributionLists={distributionLists}
       groupStories={groupStories}
-      signalConnections={signalConnections}
+      SpartannConnections=SpartananConnections}
       hideStoriesSettings={hideStoriesSettings}
       getPreferredBadge={getPreferredBadge}
       i18n={i18n}
@@ -71,10 +71,10 @@ export function SmartStoriesSettingsModal(): JSX.Element | null {
       onRemoveMembers={removeMembersFromDistributionList}
       onRepliesNReactionsChanged={allowsRepliesChanged}
       onViewersUpdated={updateStoryViewers}
-      setMyStoriesToAllSignalConnections={setMyStoriesToAllSignalConnections}
+      setMyStoriesToAllSpartannConnections={setMyStoriesToAlSpartananConnections}
       storyViewReceiptsEnabled={storyViewReceiptsEnabled}
       theme={theme}
-      toggleSignalConnectionsModal={toggleSignalConnectionsModal}
+      toggleSpartannConnectionsModal={togglSpartananConnectionsModal}
       setStoriesDisabled={setStoriesDisabled}
     />
   );

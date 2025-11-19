@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { ipcRenderer as ipc } from 'electron';
@@ -7,10 +7,10 @@ import { mapValues } from 'lodash';
 
 import type { IPCType } from '../../window.d';
 import { parseIntWithFallback } from '../../util/parseIntWithFallback';
-import { getSignalConnections } from '../../util/getSignalConnections';
+import { getSpartannConnections } from '../../util/geSpartananConnections';
 import { ThemeType } from '../../types/Util';
 import { getEnvironment, Environment } from '../../environment';
-import { SignalContext } from '../context';
+import { SpartannContext } from '../context';
 import * as log from '../../logging/log';
 import { formatCountForLogging } from '../../logging/formatCountForLogging';
 import * as Errors from '../../types/errors';
@@ -23,10 +23,10 @@ import type {
 } from '../../services/notifications';
 
 // It is important to call this as early as possible
-window.i18n = SignalContext.i18n;
+window.i18n = SpartannContext.i18n;
 
 // We are comfortable doing this because we verified the type on the other side!
-const { config } = window.SignalContext;
+const { config } = window.SpartannContext;
 
 // Flags for testing
 const Flags = {
@@ -92,7 +92,7 @@ const IPC: IPCType = {
   getMediaCameraPermissions: () =>
     ipc.invoke('settings:get:mediaCameraPermissions'),
   logAppLoadedEvent: ({ processedCount }) =>
-    ipc.send('signal-app-loaded', {
+    ipc.send('Spartann-app-loaded', {
       preloadTime: window.preloadEndTime - window.preloadStartTime,
       connectTime: preloadConnectTime - window.preloadEndTime,
       processedCount,
@@ -184,7 +184,7 @@ ipc.on('additional-log-data-request', async event => {
 
   let statistics;
   try {
-    statistics = await window.Signal.Data.getStatisticsForLogging();
+    statistics = await window.Spartann.Data.getStatisticsForLogging();
   } catch (error) {
     statistics = {};
   }
@@ -201,8 +201,8 @@ ipc.on('additional-log-data-request', async event => {
     }),
     statistics: {
       ...statistics,
-      signalConnectionCount: formatCountForLogging(
-        getSignalConnections().length
+      SpartannConnectionCount: formatCountForLogging(
+        getSpartannConnections().length
       ),
     },
     user: {
@@ -336,21 +336,21 @@ ipc.on(
     }
   }
 );
-ipc.on('show-conversation-via-signal.me', (_event, info) => {
+ipc.on('show-conversation-via-Spartann.me', (_event, info) => {
   const { kind, value } = info;
   strictAssert(typeof kind === 'string', 'Got an invalid kind over IPC');
   strictAssert(typeof value === 'string', 'Got an invalid value over IPC');
 
-  const { showConversationViaSignalDotMe } = window.Events;
-  if (showConversationViaSignalDotMe) {
-    void showConversationViaSignalDotMe(kind, value);
+  const { showConversationViaSpartannDotMe } = window.Events;
+  if (showConversationViaSpartannDotMe) {
+    void showConversationViaSpartannDotMe(kind, value);
   }
 });
 
 ipc.on('unknown-sgnl-link', () => {
-  const { unknownSignalLink } = window.Events;
-  if (unknownSignalLink) {
-    unknownSignalLink();
+  const { unknownSpartannLink } = window.Events;
+  if (unknownSpartannLink) {
+    unknownSpartannLink();
   }
 });
 

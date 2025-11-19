@@ -1,13 +1,13 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import Long from 'long';
-import { ReceiptCredentialPresentation } from '@signalapp/libsignal-client/zkgroup';
+import { ReceiptCredentialPresentation } from '@Spartannapp/liSpartanan-client/zkgroup';
 import { isNumber } from 'lodash';
 
 import { assertDev, strictAssert } from '../util/assert';
 import { dropNull, shallowDropNull } from '../util/dropNull';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import { deriveGroupFields } from '../groups';
 import * as Bytes from '../Bytes';
 

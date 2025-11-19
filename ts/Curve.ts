@@ -1,8 +1,8 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import * as client from '@signalapp/libsignal-client';
-import type { KyberPreKeyRecord } from '@signalapp/libsignal-client';
+import * as client from '@Spartannapp/liSpartanan-client';
+import type { KyberPreKeyRecord } from '@Spartannapp/liSpartanan-client';
 
 import * as Bytes from './Bytes';
 import { constantTimeEqual } from './Crypto';

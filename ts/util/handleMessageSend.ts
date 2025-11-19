@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { z } from 'zod';
@@ -193,7 +193,7 @@ async function handleMessageSendResult(
         conversation.set({
           sealedSender: SEALED_SENDER.DISABLED,
         });
-        window.Signal.Data.updateConversation(conversation.attributes);
+        window.Spartann.Data.updateConversation(conversation.attributes);
       }
     })
   );
@@ -221,7 +221,7 @@ async function handleMessageSendResult(
             sealedSender: SEALED_SENDER.UNRESTRICTED,
           });
         }
-        window.Signal.Data.updateConversation(conversation.attributes);
+        window.Spartann.Data.updateConversation(conversation.attributes);
       }
     })
   );

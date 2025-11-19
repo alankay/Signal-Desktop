@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { chunk } from 'lodash';
@@ -143,7 +143,7 @@ export async function sendReceipts({
             { messageIds, sendType: type }
           );
 
-          window.SignalCI?.handleEvent('receipts', {
+          window.SpartannCI?.handleEvent('receipts', {
             type,
             timestamps,
           });

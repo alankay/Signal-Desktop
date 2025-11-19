@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { Meta } from '@storybook/react';
@@ -55,13 +55,13 @@ export default {
     onMediaPlaybackStart: action('onMediaPlaybackStart'),
     onSend: action('onSend'),
     onViewersUpdated: action('onViewersUpdated'),
-    setMyStoriesToAllSignalConnections: action(
-      'setMyStoriesToAllSignalConnections'
+    setMyStoriesToAllSpartannConnections: action(
+      'setMyStoriesToAllSpartannConnections'
     ),
     mostRecentActiveStoryTimestampByGroupOrDistributionList: {},
-    signalConnections: Array.from(Array(42), getDefaultConversation),
+    SpartannConnections: Array.from(Array(42), getDefaultConversation),
     toggleGroupsForStorySend: () => Promise.resolve(),
-    toggleSignalConnectionsModal: action('toggleSignalConnectionsModal'),
+    toggleSpartannConnectionsModal: action('togglSpartananConnectionsModal'),
   },
 } satisfies Meta<PropsType>;
 

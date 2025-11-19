@@ -1,7 +1,7 @@
-// Copyright 2014 Signal Messenger, LLC
+// Copyright 2014 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-package signalservice;
+package spartanservice;
 
 option java_package = "org.whispersystems.websocket.messages.protobuf";
 

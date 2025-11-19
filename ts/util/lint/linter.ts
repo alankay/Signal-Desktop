@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable no-console */
@@ -51,8 +51,8 @@ const excludedFilesRegexp = RegExp(
     '^ts/textsecure/MessageReceiver.ts',
     '^ts/ConversationController.js',
     '^ts/ConversationController.ts',
-    '^ts/SignalProtocolStore.ts',
-    '^ts/SignalProtocolStore.js',
+    '^ts/SpartannProtocolStore.ts',
+    '^ts/SpartannProtocolStore.js',
     '^ts/textsecure/[^./]+.ts',
     '^ts/textsecure/[^./]+.js',
 
@@ -79,7 +79,7 @@ const excludedFilesRegexp = RegExp(
     // Modules we trust
     '^node_modules/@react-aria/.+',
     '^node_modules/@react-stately/.+',
-    '^node_modules/@signalapp/libsignal-client/.+',
+    '^node_modules/@Spartannapp/liSpartanan-client/.+',
     '^node_modules/core-js-pure/.+',
     '^node_modules/core-js/.+',
     '^node_modules/fbjs/.+',
@@ -114,7 +114,7 @@ const excludedFilesRegexp = RegExp(
     '^node_modules/@humanwhocodes/config-array/.+',
     '^node_modules/@mixer/parallel-prettier/.+',
     '^node_modules/@eslint/.+',
-    '^node_modules/@signalapp/mock-server/.+',
+    '^node_modules/@Spartannapp/mock-server/.+',
     '^node_modules/@svgr/.+',
     '^node_modules/@types/.+',
     '^node_modules/@webassemblyjs/.+',

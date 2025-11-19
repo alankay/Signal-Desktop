@@ -1,11 +1,11 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReactNode } from 'react';
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { isEqual, noop } from 'lodash';
 import classNames from 'classnames';
-import type { VideoFrameSource } from '@signalapp/ringrtc';
+import type { VideoFrameSource } from '@Spartannapp/ringrtc';
 import type {
   ActiveCallStateType,
   SendGroupCallReactionType,

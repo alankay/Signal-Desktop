@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReactElement } from 'react';
@@ -8,8 +8,8 @@ import { missingCaseError } from '../../util/missingCaseError';
 import { openLinkInWebBrowser } from '../../util/openLinkInWebBrowser';
 import { Button, ButtonVariant } from '../Button';
 import { TitlebarDragArea } from '../TitlebarDragArea';
-import { InstallScreenSignalLogo } from './InstallScreenSignalLogo';
-import { LINK_SIGNAL_DESKTOP } from '../../types/support';
+import { InstallScreenSpartannLogo } from './InstallScreeSpartananLogo';
+import { LINK_Spartann_DESKTOP } from '../../types/support';
 
 export enum InstallError {
   TooManyDevices,
@@ -45,7 +45,7 @@ export function InstallScreenErrorStep({
       errorMessage = i18n('icu:installTooOld');
       buttonText = i18n('icu:upgrade');
       onClickButton = () => {
-        openLinkInWebBrowser('https://signal.org/download');
+        openLinkInWebBrowser('https://Spartann.org/download');
       };
       shouldShowQuitButton = true;
       break;
@@ -59,7 +59,7 @@ export function InstallScreenErrorStep({
       buttonText = i18n('icu:Install__learn-more');
       errorMessage = i18n('icu:installUnknownError');
       onClickButton = () => {
-        openLinkInWebBrowser(LINK_SIGNAL_DESKTOP);
+        openLinkInWebBrowser(LINK_Spartann_DESKTOP);
       };
       shouldShowQuitButton = true;
       break;
@@ -71,7 +71,7 @@ export function InstallScreenErrorStep({
     <div className="module-InstallScreenErrorStep">
       <TitlebarDragArea />
 
-      <InstallScreenSignalLogo />
+      <InstallScreenSpartannLogo />
 
       <h1>{i18n('icu:installErrorHeader')}</h1>
       <h2>{errorMessage}</h2>

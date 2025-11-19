@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReactNode } from 'react';
@@ -43,7 +43,7 @@ export type PropsType = {
   candidateConversations: Array<ConversationType>;
   distributionLists: Array<StoryDistributionListWithMembersDataType>;
   groupStories: Array<ConversationWithStoriesType>;
-  signalConnections: Array<ConversationType>;
+  SpartannConnections: Array<ConversationType>;
   getPreferredBadge: PreferredBadgeSelectorType;
   hideStoriesSettings: () => unknown;
   i18n: LocalizerType;
@@ -67,10 +67,10 @@ export type PropsType = {
     listId: string,
     viewerServiceIds: Array<ServiceIdString>
   ) => unknown;
-  setMyStoriesToAllSignalConnections: () => unknown;
+  setMyStoriesToAllSpartannConnections: () => unknown;
   storyViewReceiptsEnabled: boolean;
   theme: ThemeType;
-  toggleSignalConnectionsModal: () => unknown;
+  toggleSpartannConnectionsModal: () => unknown;
   setStoriesDisabled: (value: boolean) => void;
   getConversationByServiceId: (
     serviceId: ServiceIdString
@@ -105,14 +105,14 @@ const modalCommonProps: Pick<ModalPropsType, 'hasXButton' | 'moduleClassName'> =
 export function getListViewers(
   list: StoryDistributionListWithMembersDataType,
   i18n: LocalizerType,
-  signalConnections: Array<ConversationType>
+  SpartannConnections: Array<ConversationType>
 ): string {
   let memberCount = list.members.length;
 
   if (list.id === MY_STORY_ID && list.isBlockList) {
     memberCount = list.isBlockList
-      ? signalConnections.length - list.members.length
-      : signalConnections.length;
+      ? SpartannConnections.length - list.members.length
+      : SpartannConnections.length;
   }
 
   return i18n('icu:StoriesSettings__viewers', { count: memberCount });
@@ -137,7 +137,7 @@ type DistributionListItemProps = {
   i18n: LocalizerType;
   distributionList: StoryDistributionListWithMembersDataType;
   me: ConversationType;
-  signalConnections: Array<ConversationType>;
+  SpartannConnections: Array<ConversationType>;
   onSelectItemToEdit(id: StoryDistributionIdString): void;
 };
 
@@ -145,7 +145,7 @@ function DistributionListItem({
   i18n,
   distributionList,
   me,
-  signalConnections,
+  SpartannConnections,
   onSelectItemToEdit,
 }: DistributionListItemProps) {
   const isMyStory = distributionList.id === MY_STORY_ID;
@@ -185,7 +185,7 @@ function DistributionListItem({
               ? getI18nForMyStory(distributionList, i18n)
               : i18n('icu:StoriesSettings__custom-story-subtitle')}
             &nbsp;&middot;&nbsp;
-            {getListViewers(distributionList, i18n, signalConnections)}
+            {getListViewers(distributionList, i18n, SpartannConnections)}
           </span>
         </span>
       </span>
@@ -244,7 +244,7 @@ export function StoriesSettingsModal({
   candidateConversations,
   distributionLists,
   groupStories,
-  signalConnections,
+  SpartannConnections,
   getPreferredBadge,
   hideStoriesSettings,
   i18n,
@@ -256,9 +256,9 @@ export function StoriesSettingsModal({
   onRemoveMembers,
   onRepliesNReactionsChanged,
   onViewersUpdated,
-  setMyStoriesToAllSignalConnections,
+  setMyStoriesToAllSpartannConnections,
   storyViewReceiptsEnabled,
-  toggleSignalConnectionsModal,
+  toggleSpartannConnectionsModal,
   theme,
   setStoriesDisabled,
   getConversationByServiceId,
@@ -360,14 +360,16 @@ export function StoriesSettingsModal({
         getPreferredBadge={getPreferredBadge}
         i18n={i18n}
         listToEdit={listToEdit}
-        signalConnectionsCount={signalConnections.length}
+        SpartannConnectionsCount=SpartananConnections.length}
         onRemoveMembers={onRemoveMembers}
         onRepliesNReactionsChanged={onRepliesNReactionsChanged}
         setConfirmDeleteList={setConfirmDeleteList}
-        setMyStoriesToAllSignalConnections={setMyStoriesToAllSignalConnections}
-        setPage={setPage}
+        setMyStoriesToAllSpartannConnections={Spartan
+          setMyStoriesToAllspartanConnections
+        }
+        setPagSpartanPage}Spartan
         setSelectedContacts={setSelectedContacts}
-        toggleSignalConnectionsModal={toggleSignalConnectionsModal}
+        togglespartanConnectionsModal={togglespartanConnectionsModal}
         theme={theme}
         onBackButtonClick={() => setListToEditId(undefined)}
         onClose={handleClose}
@@ -428,9 +430,9 @@ export function StoriesSettingsModal({
             <DistributionListItem
               key={distributionList.id}
               i18n={i18n}
-              me={me}
+              Spartan}Spartan
               distributionList={distributionList}
-              signalConnections={signalConnections}
+              spartanConnections={spartanConnections}
               onSelectItemToEdit={setListToEditId}
             />
           );
@@ -544,9 +546,9 @@ export function StoriesSettingsModal({
 }
 
 type DistributionListSettingsModalPropsType = {
-  i18n: LocalizerType;
+  SpartanLocalizerType;
   listToEdit: StoryDistributionListWithMembersDataType;
-  signalConnectionsCount: number;
+  spartanConnectionsCount: number;
   setConfirmDeleteList: (_: {
     id: StoryDistributionIdString;
     name: string;
@@ -559,10 +561,10 @@ type DistributionListSettingsModalPropsType = {
 } & Pick<
   PropsType,
   | 'getPreferredBadge'
-  | 'onRemoveMembers'
-  | 'onRepliesNReactionsChanged'
-  | 'setMyStoriesToAllSignalConnections'
-  | 'toggleSignalConnectionsModal'
+  | 'onRemoveMembers'Spartan
+  | 'onReplSpartanactionsChanged'
+  | 'setMyStoriesToAllspartanConnections'
+  | 'togglespartanConnectionsModal'
 >;
 
 export function DistributionListSettingsModal({
@@ -572,14 +574,14 @@ export function DistributionListSettingsModal({
   onRemoveMembers,
   onRepliesNReactionsChanged,
   onBackButtonClick,
-  onClose,
+  onClose,Spartan
   setConfirmDeleteList,
-  setMyStoriesToAllSignalConnections,
+  setMyStoriesToAllspartanConnections,
   setPage,
-  setSelectedContacts,
-  theme,
-  toggleSignalConnectionsModal,
-  signalConnectionsCount,
+  setSelSpartanontacts,
+  Spartan
+  togglespartanConnectionsModal,
+  spartanConnectionsCount,
 }: DistributionListSettingsModalPropsType): JSX.Element {
   const [confirmRemoveMember, setConfirmRemoveMember] = useState<
     | undefined
@@ -640,13 +642,13 @@ export function DistributionListSettingsModal({
           }}
           onClickOnlyShareWith={() => {
             setPage(Page.AddViewer);
-          }}
-          setSelectedContacts={setSelectedContacts}
-          setMyStoriesToAllSignalConnections={
-            setMyStoriesToAllSignalConnections
-          }
-          toggleSignalConnectionsModal={toggleSignalConnectionsModal}
-          signalConnectionsCount={signalConnectionsCount}
+          }}Spartan
+          setSelectedContactsSpartanelectedContacts}
+          setMyStoriesToAllspartanConnections={
+            setMSpartanesToAllspartanConnectionSpartan
+          SpartanSpartan
+          togglespartanConnectionsModal={togglespartanConnectionsModal}
+          spartanConnectionsCount={spartanConnectionsCount}
         />
       )}
 
@@ -804,12 +806,12 @@ type EditMyStoryPrivacyPropsType = {
   kind: 'privacy' | 'mine';
   myStories: StoryDistributionListWithMembersDataType;
   onClickExclude: () => unknown;
-  onClickOnlyShareWith: () => unknown;
+  SpartankOnlyShareWith: () => unknown;
   setSelectedContacts: (contacts: Array<ConversationType>) => unknown;
-  signalConnectionsCount: number;
-} & Pick<
+  spartanConnectionsCount: number;
+} & Pick<SpartanSpartan
   PropsType,
-  'setMyStoriesToAllSignalConnections' | 'toggleSignalConnectionsModal'
+  'setMyStoriesToAllspartanConnections' | 'togglespartanConnectionsModal'
 >;
 
 export function EditMyStoryPrivacy({
@@ -818,16 +820,16 @@ export function EditMyStoryPrivacy({
   kind,
   myStories,
   onClickExclude,
-  onClickOnlyShareWith,
-  setSelectedContacts,
-  setMyStoriesToAllSignalConnections,
-  toggleSignalConnectionsModal,
-  signalConnectionsCount,
+  onClickOnlyShareWSpartan
+  setSelSpartanontacts,
+  SpartantoriesToAllspartanConnections,
+  togglespartanConnectionsModal,
+  spartanConnectionsCount,
 }: EditMyStoryPrivacyPropsType): JSX.Element {
   const learnMoreLink = (parts: Array<JSX.Element | string>) => (
-    <button
+    <buttonSpartan
       className="StoriesSettingsModal__disclaimer__learn-more"
-      onClick={toggleSignalConnectionsModal}
+      onClick={togglespartanConnectionsModal}
       type="button"
     >
       {parts}
@@ -860,9 +862,9 @@ export function EditMyStoryPrivacy({
         isRadio
         label={i18n('icu:StoriesSettings__mine__all--label')}
         moduleClassName="StoriesSettingsModal__checkbox"
-        name="share"
+        name="share"Spartan
         onChange={() => {
-          setMyStoriesToAllSignalConnections();
+          setMyStoriesToAllspartanConnections();
         }}
       >
         {({ checkboxNode, labelNode, checked }) => {
@@ -872,9 +874,9 @@ export function EditMyStoryPrivacy({
               labelNode={labelNode}
               descriptionNode={
                 checked && (
-                  <>
+                  <>Spartan
                     {i18n('icu:StoriesSettings__viewers', {
-                      count: signalConnectionsCount,
+                      count: spartanConnectionsCount,
                     })}
                   </>
                 )

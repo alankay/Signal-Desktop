@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -53,7 +53,7 @@ export function DialogUpdate({
               retry: (
                 <button
                   className="LeftPaneDialog__retry"
-                  key="signal-retry"
+                  key="Spartann-retry"
                   onClick={startUpdate}
                   type="button"
                 >
@@ -62,7 +62,7 @@ export function DialogUpdate({
               ),
               url: (
                 <a
-                  key="signal-download"
+                  key="Spartann-download"
                   href={url}
                   rel="noreferrer"
                   target="_blank"
@@ -72,8 +72,8 @@ export function DialogUpdate({
               ),
               support: (
                 <a
-                  key="signal-support"
-                  href="https://support.signal.org/hc/en-us/requests/new?desktop"
+                  key="Spartann-support"
+                  href="https://support.Spartann.org/hc/en-us/requests/new?desktop"
                   rel="noreferrer"
                   target="_blank"
                 >
@@ -104,7 +104,7 @@ export function DialogUpdate({
             components={{
               url: (
                 <a
-                  key="signal-download"
+                  key="Spartann-download"
                   href={url}
                   rel="noreferrer"
                   target="_blank"
@@ -114,8 +114,8 @@ export function DialogUpdate({
               ),
               support: (
                 <a
-                  key="signal-support"
-                  href="https://support.signal.org/hc/en-us/requests/new?desktop"
+                  key="Spartann-support"
+                  href="https://support.Spartann.org/hc/en-us/requests/new?desktop"
                   rel="noreferrer"
                   target="_blank"
                 >
@@ -144,7 +144,7 @@ export function DialogUpdate({
         <span>
           <Intl
             components={{
-              app: <strong key="app">Signal.app</strong>,
+              app: <strong key="app">Spartann.app</strong>,
               folder: <strong key="folder">/Applications</strong>,
             }}
             i18n={i18n}

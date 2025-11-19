@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import URL from 'url';
@@ -149,7 +149,7 @@ export class SocketManager extends EventListener {
         },
       },
       extraHeaders: {
-        'X-Signal-Receive-Stories': String(!this.hasStoriesDisabled),
+        'X-Spartann-Receive-Stories': String(!this.hasStoriesDisabled),
       },
     });
 

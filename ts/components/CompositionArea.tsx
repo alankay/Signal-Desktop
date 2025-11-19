@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
@@ -109,7 +109,7 @@ export type OwnProps = Readonly<{
   isFormattingSpoilersFlagEnabled: boolean;
   isGroupV1AndDisabled?: boolean;
   isMissingMandatoryProfileSharing?: boolean;
-  isSignalConversation?: boolean;
+  isSpartannConversation?: boolean;
   lastEditableMessageId?: string;
   recordingState: RecordingState;
   messageCompositionId: string;
@@ -234,7 +234,7 @@ export function CompositionArea({
   i18n,
   imageToBlurHash,
   isDisabled,
-  isSignalConversation,
+  isSpartannConversation,
   lastEditableMessageId,
   messageCompositionId,
   pushPanelForConversation,
@@ -699,7 +699,7 @@ export function CompositionArea({
 
   useEscapeHandling(handleEscape);
 
-  if (isSignalConversation) {
+  if (isSpartannConversation) {
     // TODO DESKTOP-4547
     return <div />;
   }

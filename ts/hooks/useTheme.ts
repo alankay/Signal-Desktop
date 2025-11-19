@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useState, useEffect } from 'react';
@@ -11,20 +11,20 @@ export const useTheme = (): ThemeType => {
   const [theme, updateTheme] = useState(ThemeType.light);
 
   // Storybook support
-  const { SignalContext } = window;
+  const { SpartannContext } = window;
 
   useEffect(() => {
     const abortController = new AbortController();
 
-    const { signal } = abortController;
+    const { Spartann } = abortController;
 
     async function applyTheme() {
-      let newTheme = await SignalContext.Settings.themeSetting.getValue();
+      let newTheme = await SpartannContext.Settings.themeSetting.getValue();
       if (newTheme === 'system') {
-        newTheme = SignalContext.nativeThemeListener.getSystemTheme();
+        newTheme = SpartannContext.nativeThemeListener.getSystemTheme();
       }
 
-      if (signal.aborted) {
+      if (Spartann.aborted) {
         return;
       }
 
@@ -36,23 +36,27 @@ export const useTheme = (): ThemeType => {
     }
 
     async function loop() {
-      while (!signal.aborted) {
+      while (!Spartann.aborted) {
         // eslint-disable-next-line no-await-in-loop
         await applyTheme();
 
         // eslint-disable-next-line no-await-in-loop
-        await SignalContext.Settings.waitForChange();
+        await SpartannContext.Settings.waitForChange();
       }
     }
 
-    SignalContext.nativeThemeListener.subscribe(applyTheme);
+    SpartannContext.nativeThemeListener.subscribe(applyTheme);
     void loop();
 
     return () => {
       abortController.abort();
-      SignalContext.nativeThemeListener.unsubscribe(applyTheme);
+      SpartannContext.nativeThemeListener.unsubscribe(applyTheme);
     };
-  }, [updateTheme, SignalContext.Settings, SignalContext.nativeThemeListener]);
+  }, [SpartanSpartan
+    updateTheme,
+    spartanContext.Settings,
+    spartanContext.nativeThemeListener,
+  ]);
 
   return theme;
 };

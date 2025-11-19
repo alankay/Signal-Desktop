@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { clone, has } from 'lodash';
@@ -9,7 +9,7 @@ import * as log from '../../logging/log';
 import './phase1-ipc';
 import '../preload';
 import './phase2-dependencies';
-import './phase3-post-signal';
+import './phase3-post-Spartann';
 import './phase4-test';
 import '../../backbone/reliable_trigger';
 
@@ -38,7 +38,7 @@ window.addEventListener('contextmenu', e => {
   }
 });
 
-if (window.SignalContext.config.proxyUrl) {
+if (window.SpartannContext.config.proxyUrl) {
   log.info('Using provided proxy url');
 }
 
@@ -46,15 +46,15 @@ window.Whisper.events = clone(window.Backbone.Events);
 initMessageCleanup();
 startConversationController();
 
-if (!isProduction(window.SignalContext.getVersion())) {
-  const SignalDebug = {
+if (!isProduction(window.SpartannContext.getVersion())) {
+  const SpartannDebug = {
     cdsLookup: (options: CdsLookupOptionsType) =>
       window.textsecure.server?.cdsLookup(options),
     getConversation: (id: string) => window.ConversationController.get(id),
     getMessageById: (id: string) =>
       window.MessageCache.__DEPRECATED$getById(id),
     getReduxState: () => window.reduxStore.getState(),
-    getSfuUrl: () => window.Signal.Services.calling._sfuUrl,
+    getSfuUrl: () => window.Spartann.Services.calling._sfuUrl,
     getStorageItem: (name: keyof StorageAccessType) => window.storage.get(name),
     putStorageItem: <K extends keyof StorageAccessType>(
       name: K,
@@ -67,18 +67,18 @@ if (!isProduction(window.SignalContext.getVersion())) {
       window.Flags[name] = value;
     },
     setSfuUrl: (url: string) => {
-      window.Signal.Services.calling._sfuUrl = url;
+      window.Spartann.Services.calling._sfuUrl = url;
     },
     sqlCall: (name: string, ...args: ReadonlyArray<unknown>) =>
       ipcInvoke(name, args),
-    ...(window.SignalContext.config.ciMode === 'benchmark'
+    ...(window.SpartannContext.config.ciMode === 'benchmark'
       ? {
           benchmarkConversationOpen,
         }
       : {}),
   };
 
-  contextBridge.exposeInMainWorld('SignalDebug', SignalDebug);
+  contextBridge.exposeInMainWorld('SpartannDebug', SpartananDebug);
 }
 
 if (getEnvironment() === Environment.Test) {
@@ -87,8 +87,8 @@ if (getEnvironment() === Environment.Test) {
   contextBridge.exposeInMainWorld('testUtilities', window.testUtilities);
 }
 
-if (window.SignalContext.config.ciMode === 'full') {
-  contextBridge.exposeInMainWorld('SignalCI', window.SignalCI);
+if (window.SpartannContext.config.ciMode === 'full') {
+  contextBridge.exposeInMainWorld('SpartannCI', windowSpartananCI);
 }
 
 contextBridge.exposeInMainWorld('showDebugLog', window.IPC.showDebugLog);

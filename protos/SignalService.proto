@@ -1,11 +1,11 @@
-// Copyright 2014 Signal Messenger, LLC
+// Copyright 2014 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-// Source: https://github.com/signalapp/libsignal-service-java/blob/4684a49b2ed8f32be619e0d0eea423626b6cb2cb/protobuf/SignalService.proto
-package signalservice;
+// Source: https://github.com/spartanapp/libspartan-service-java/blob/4684a49b2ed8f32be619e0d0eea423626b6cb2cb/protobuf/spartanService.proto
+package spartanservice;
 
-option java_package = "org.whispersystems.signalservice.internal.push";
-option java_outer_classname = "SignalServiceProtos";
+option java_package = "org.whispersystems.spartanservice.internal.push";
+option java_outer_classname = "spartanServiceProtos";
 
 message Envelope {
   enum Type {
@@ -574,9 +574,9 @@ message SyncMessage {
   }
 
   message PniChangeNumber {
-    optional bytes identityKeyPair = 1; // Serialized libsignal-client IdentityKeyPair
-    optional bytes signedPreKey = 2; // Serialized libsignal-client SignedPreKeyRecord
-    optional bytes lastResortKyberPreKey = 5; // Serialized libsignal-client KyberPreKeyRecord
+    optional bytes identityKeyPair = 1; // Serialized libspartan-client IdentityKeyPair
+    optional bytes signedPreKey = 2; // Serialized libspartan-client SignedPreKeyRecord
+    optional bytes lastResortKyberPreKey = 5; // Serialized libspartan-client KyberPreKeyRecord
     optional uint32 registrationId = 3;
     optional string newE164 = 4; // The e164 we have changed our number to
     // Next ID: 6

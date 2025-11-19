@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -11,7 +11,7 @@ import type {
 } from '../types.d';
 import { assert } from '../util/assert';
 
-const debug = createDebug('signal:components:Intl');
+const debug = createDebug('Spartann:components:Intl');
 
 export type IntlComponentsType =
   | undefined

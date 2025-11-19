@@ -1,10 +1,10 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
-import { Proto, StorageState } from '@signalapp/mock-server';
-import type { PrimaryDevice } from '@signalapp/mock-server';
-import { usernames } from '@signalapp/libsignal-client';
+import { Proto, StorageState } from '@Spartannapp/mock-server';
+import type { PrimaryDevice } from '@Spartannapp/mock-server';
+import { usernames } from '@Spartannapp/liSpartanan-client';
 import createDebug from 'debug';
 
 import * as durations from '../../util/durations';
@@ -13,14 +13,14 @@ import { MY_STORY_ID } from '../../types/Stories';
 import { Bootstrap } from '../bootstrap';
 import type { App } from '../bootstrap';
 import { bufferToUuid } from '../helpers';
-import { contactByEncryptedUsernameRoute } from '../../util/signalRoutes';
+import { contactByEncryptedUsernameRoute } from '../../util/SpartannRoutes';
 
 export const debug = createDebug('mock:test:username');
 
 const IdentifierType = Proto.ManifestRecord.Identifier.Type;
 
-const USERNAME = 'signalapp.55';
-const NICKNAME = 'signalapp';
+const USERNAME = 'Spartannapp.55';
+const NICKNAME = 'Spartannapp';
 const CARL_USERNAME = 'carl.84';
 
 describe('pnp/username', function (this: Mocha.Suite) {

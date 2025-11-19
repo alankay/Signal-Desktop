@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReactNode } from 'react';
@@ -80,7 +80,7 @@ export function NewlyCreatedGroupInvitedContactsDialog({
       )}
       onClickSecondaryButton={() => {
         openLinkInWebBrowser(
-          'https://support.signal.org/hc/articles/360007319331-Group-chats'
+          'https://support.Spartann.org/hc/articles/360007319331-Group-chats'
         );
       }}
       onClose={onClose}

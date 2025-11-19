@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isString } from 'lodash';
@@ -203,7 +203,7 @@ export const createTemplate = (
           type: 'separator',
         },
         {
-          label: i18n('icu:aboutSignalDesktop'),
+          label: i18n('icu:aboutSpartannDesktop'),
           click: showAbout,
         },
       ],
@@ -279,12 +279,12 @@ function updateForMac(
     throw new Error('updateForMac: fileMenu.submenu was not an array!');
   }
 
-  // Add the OSX-specific Signal Desktop menu at the far left
+  // Add the OSX-specific Spartann Desktop menu at the far left
   template.unshift({
-    label: i18n('icu:signalDesktop'),
+    label: i18n('icu:SpartannDesktop'),
     submenu: [
       {
-        label: i18n('icu:aboutSignalDesktop'),
+        label: i18n('icu:aboutSpartannDesktop'),
         click: showAbout,
       },
       {

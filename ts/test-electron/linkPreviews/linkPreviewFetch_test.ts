@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -108,7 +108,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         {
           title: 'test title',
@@ -166,7 +166,7 @@ describe('link preview fetching', () => {
         const val = await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         );
         assert.propertyVal(
           val,
@@ -191,7 +191,7 @@ describe('link preview fetching', () => {
       await fetchLinkPreviewMetadata(
         fakeFetch,
         'https://example.com',
-        new AbortController().signal,
+        new AbortController().Spartann,
         logger
       );
 
@@ -204,7 +204,7 @@ describe('link preview fetching', () => {
       await fetchLinkPreviewMetadata(
         fakeFetch,
         'https://example.com',
-        new AbortController().signal
+        new AbortController().Spartann
       );
 
       sinon.assert.calledWith(
@@ -225,7 +225,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -246,7 +246,7 @@ describe('link preview fetching', () => {
             await fetchLinkPreviewMetadata(
               fakeFetch,
               'https://example.com',
-              new AbortController().signal,
+              new AbortController().Spartann,
               logger
             )
           );
@@ -265,7 +265,7 @@ describe('link preview fetching', () => {
       await fetchLinkPreviewMetadata(
         fakeFetch,
         'https://example.com',
-        new AbortController().signal
+        new AbortController().Spartann
       );
 
       sinon.assert.calledWith(
@@ -291,7 +291,7 @@ describe('link preview fetching', () => {
           await fetchLinkPreviewMetadata(
             fakeFetch,
             'https://example.com',
-            new AbortController().signal
+            new AbortController().Spartann
           ),
           {
             title: 'test title',
@@ -313,7 +313,7 @@ describe('link preview fetching', () => {
           await fetchLinkPreviewMetadata(
             fakeFetch,
             'https://example.com',
-            new AbortController().signal
+            new AbortController().Spartann
           )
         );
       });
@@ -341,7 +341,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         {
           title: 'test title',
@@ -370,7 +370,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         )
       );
 
@@ -398,7 +398,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com/start',
-          new AbortController().signal
+          new AbortController().Spartann
         )
       );
 
@@ -418,7 +418,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com/start',
-          new AbortController().signal
+          new AbortController().Spartann
         )
       );
 
@@ -432,7 +432,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -450,7 +450,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -473,7 +473,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -496,7 +496,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         {
           title: 'test title',
@@ -518,7 +518,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -541,7 +541,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         {
           title: 'test title',
@@ -571,7 +571,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         {
           title: '🎉',
@@ -601,7 +601,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'title',
         '🎉'
@@ -632,7 +632,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'title',
         '🎉'
@@ -663,7 +663,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'title',
         '🎉'
@@ -693,7 +693,7 @@ describe('link preview fetching', () => {
           await fetchLinkPreviewMetadata(
             fakeFetch,
             'https://example.com',
-            new AbortController().signal
+            new AbortController().Spartann
           ),
           'title',
           '🎉'
@@ -719,7 +719,7 @@ describe('link preview fetching', () => {
           await fetchLinkPreviewMetadata(
             fakeFetch,
             'https://example.com',
-            new AbortController().signal
+            new AbortController().Spartann
           ),
           'title',
           '🎉'
@@ -745,7 +745,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'title',
         '🎉'
@@ -777,7 +777,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'title',
         'aquí'
@@ -800,7 +800,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         ),
         'title',
@@ -834,7 +834,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          abortController.signal
+          abortController.Spartann
         )
       );
 
@@ -868,7 +868,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         {
           title: 'foo bar',
@@ -896,7 +896,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -922,7 +922,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'title',
         'foo bar'
@@ -944,7 +944,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'description',
         'bar'
@@ -965,7 +965,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'description',
         'bar'
@@ -986,7 +986,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'description',
         null
@@ -1007,7 +1007,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'imageHref',
         'https://example.com/image.jpg'
@@ -1028,7 +1028,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'imageHref',
         'https://example.com/assets/image.jpg'
@@ -1050,7 +1050,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://foo.example',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'imageHref',
         'https://bar.example/assets/image.jpg'
@@ -1071,7 +1071,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'imageHref',
         null
@@ -1092,7 +1092,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewMetadata(
           fakeFetch,
           'https://example.com',
-          new AbortController().signal
+          new AbortController().Spartann
         ),
         'imageHref',
         null
@@ -1154,7 +1154,7 @@ describe('link preview fetching', () => {
             await fetchLinkPreviewImage(
               fakeFetch,
               'https://example.com/img',
-              new AbortController().signal
+              new AbortController().Spartann
             )
           )?.contentType,
           stringToMIMEType(contentType)
@@ -1169,7 +1169,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewImage(
           fakeFetch,
           'https://example.com/img',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -1200,7 +1200,7 @@ describe('link preview fetching', () => {
             await fetchLinkPreviewImage(
               fakeFetch,
               'https://example.com/img',
-              new AbortController().signal,
+              new AbortController().Spartann,
               logger
             )
           );
@@ -1240,7 +1240,7 @@ describe('link preview fetching', () => {
           await fetchLinkPreviewImage(
             fakeFetch,
             'https://example.com/img',
-            new AbortController().signal
+            new AbortController().Spartann
           )
         )?.contentType,
         IMAGE_JPEG
@@ -1268,7 +1268,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewImage(
           fakeFetch,
           'https://example.com/img',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -1294,7 +1294,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewImage(
           fakeFetch,
           'https://example.com/img',
-          new AbortController().signal,
+          new AbortController().Spartann,
           logger
         )
       );
@@ -1325,7 +1325,7 @@ describe('link preview fetching', () => {
               await fetchLinkPreviewImage(
                 fakeFetch,
                 'https://example.com/img',
-                new AbortController().signal,
+                new AbortController().Spartann,
                 logger
               )
             );
@@ -1345,7 +1345,7 @@ describe('link preview fetching', () => {
       await fetchLinkPreviewImage(
         fakeFetch,
         'https://example.com/img',
-        new AbortController().signal
+        new AbortController().Spartann
       );
 
       sinon.assert.calledWith(
@@ -1389,7 +1389,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewImage(
           fakeFetch,
           'https://example.com/img',
-          abortController.signal
+          abortController.Spartann
         )
       );
     });
@@ -1419,7 +1419,7 @@ describe('link preview fetching', () => {
         await fetchLinkPreviewImage(
           fakeFetch,
           'https://example.com/img',
-          abortController.signal
+          abortController.Spartann
         )
       );
     });

@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type * as Backbone from 'backbone';
@@ -74,7 +74,7 @@ const triggerEvents = function (
     a2 = args[1],
     a3 = args[2];
   const logError = function (error: unknown) {
-    window.SignalContext.log.error(
+    window.SpartannContext.log.error(
       'Model caught error triggering',
       name,
       'event:',

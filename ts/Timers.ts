@@ -1,7 +1,7 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-const { timers } = window.SignalContext;
+const { timers } = window.SpartannContext;
 
 export type { Timeout } from './context/Timers';
 

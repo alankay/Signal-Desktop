@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -186,7 +186,7 @@ describe('LeftPaneChooseGroupMembersHelper', () => {
       const helper = new LeftPaneChooseGroupMembersHelper({
         ...defaults,
         candidateContacts: [],
-        searchTerm: 'signal.01',
+        searchTerm: 'Spartann.01',
         selectedContacts: [],
       });
 
@@ -196,7 +196,7 @@ describe('LeftPaneChooseGroupMembersHelper', () => {
       );
       assert.deepEqual(helper.getRow(1), {
         type: RowType.UsernameCheckbox,
-        username: 'signal.01',
+        username: 'Spartann.01',
         isChecked: false,
         isFetching: false,
       });

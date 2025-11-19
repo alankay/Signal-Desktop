@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { debounce } from 'lodash';
@@ -8,11 +8,11 @@ import * as Errors from '../types/errors';
 
 async function eraseTapToViewMessages() {
   try {
-    window.SignalContext.log.info(
+    window.SpartannContext.log.info(
       'eraseTapToViewMessages: Loading messages...'
     );
     const messages =
-      await window.Signal.Data.getTapToViewMessagesNeedingErase();
+      await window.Spartann.Data.getTapToViewMessagesNeedingErase();
     await Promise.all(
       messages.map(async fromDB => {
         const message = window.MessageCache.__DEPRECATED$register(
@@ -21,7 +21,7 @@ async function eraseTapToViewMessages() {
           'eraseTapToViewMessages'
         );
 
-        window.SignalContext.log.info(
+        window.SpartannContext.log.info(
           'eraseTapToViewMessages: erasing message contents',
           message.idForLogging()
         );
@@ -34,13 +34,13 @@ async function eraseTapToViewMessages() {
       })
     );
   } catch (error) {
-    window.SignalContext.log.error(
+    window.SpartannContext.log.error(
       'eraseTapToViewMessages: Error erasing messages',
       Errors.toLogFormat(error)
     );
   }
 
-  window.SignalContext.log.info('eraseTapToViewMessages: complete');
+  window.SpartannContext.log.info('eraseTapToViewMessages: complete');
 }
 
 class TapToViewMessagesDeletionService {
@@ -54,13 +54,13 @@ class TapToViewMessagesDeletionService {
 
   private async checkTapToViewMessages() {
     const receivedAt =
-      await window.Signal.Data.getNextTapToViewMessageTimestampToAgeOut();
+      await window.Spartann.Data.getNextTapToViewMessageTimestampToAgeOut();
     if (!receivedAt) {
       return;
     }
 
     const nextCheck = receivedAt + 30 * DAY;
-    window.SignalContext.log.info(
+    window.SpartannContext.log.info(
       'checkTapToViewMessages: next check at',
       new Date(nextCheck).toISOString()
     );

@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ThunkAction } from 'redux-thunk';
@@ -105,7 +105,7 @@ function closeLightbox(): ThunkAction<
         if (!item.attachment.path) {
           return;
         }
-        void window.Signal.Migrations.deleteTempFile(item.attachment.path);
+        void window.Spartann.Migrations.deleteTempFile(item.attachment.path);
       });
     }
 
@@ -167,7 +167,7 @@ function showLightboxForViewOnceMedia(
       copyIntoTempDirectory,
       getAbsoluteAttachmentPath,
       getAbsoluteTempPath,
-    } = window.Signal.Migrations;
+    } = window.Spartann.Migrations;
 
     const absolutePath = getAbsoluteAttachmentPath(firstAttachment.path);
     const { path: tempPath } = await copyIntoTempDirectory(absolutePath);
@@ -260,7 +260,7 @@ function showLightbox(opts: {
     const attachments = filterValidAttachments(message.attributes);
     const loop = isGIF(attachments);
 
-    const { getAbsoluteAttachmentPath } = window.Signal.Migrations;
+    const { getAbsoluteAttachmentPath } = window.Spartann.Migrations;
 
     const authorId =
       window.ConversationController.lookupOrCreate({

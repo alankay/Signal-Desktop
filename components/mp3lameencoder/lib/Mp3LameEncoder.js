@@ -4398,7 +4398,7 @@ function copyTempDouble(ptr) {
           return;
         }
   
-        // Signal GL rendering layer that processing of a new frame is about to start. This helps it optimize
+        // spartan GL rendering layer that processing of a new frame is about to start. This helps it optimize
         // VBO double-buffering and reduce GPU stalls.
   
         if (Browser.mainLoop.method === 'timeout' && Module.ctx) {
@@ -4438,7 +4438,7 @@ function copyTempDouble(ptr) {
       }
     }var Browser={mainLoop:{scheduler:null,method:"",currentlyRunningMainloop:0,func:null,arg:0,timingMode:0,timingValue:0,currentFrameNumber:0,queue:[],pause:function () {
           Browser.mainLoop.scheduler = null;
-          Browser.mainLoop.currentlyRunningMainloop++; // Incrementing this signals the previous main loop that it's now become old, and it must return.
+          Browser.mainLoop.currentlyRunningMainloop++; // Incrementing this Spartanns the previous main loop that it's now become old, and it must return.
         },resume:function () {
           Browser.mainLoop.currentlyRunningMainloop++;
           var timingMode = Browser.mainLoop.timingMode;

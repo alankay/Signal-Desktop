@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ThunkAction } from 'redux-thunk';
@@ -131,7 +131,7 @@ import { ToastType } from '../../types/Toast';
 import { isMemberRequestingToJoin } from '../../util/groupMembershipUtils';
 import { removePendingMember } from '../../util/removePendingMember';
 import { denyPendingApprovalRequest } from '../../util/denyPendingApprovalRequest';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import { addReportSpamJob } from '../../jobs/helpers/addReportSpamJob';
 import { reportSpamJobQueue } from '../../jobs/reportSpamJobQueue';
 import {
@@ -1327,7 +1327,7 @@ function markMessageRead(
       throw new Error('markMessageRead: Conversation not found!');
     }
 
-    if (!window.SignalContext.activeWindowService.isActive()) {
+    if (!window.SpartannContext.activeWindowService.isActive()) {
       return;
     }
 
@@ -1434,7 +1434,7 @@ async function getAvatarsAndUpdateConversation(
   conversation.attributes.avatars = nextAvatars.map(avatarData =>
     omit(avatarData, ['buffer'])
   );
-  window.Signal.Data.updateConversation(conversation.attributes);
+  window.Spartann.Data.updateConversation(conversation.attributes);
 
   return nextAvatars;
 }
@@ -1445,7 +1445,7 @@ function deleteAvatarFromDisk(
 ): ThunkAction<void, RootStateType, unknown, ReplaceAvatarsActionType> {
   return async (dispatch, getState) => {
     if (avatarData.imagePath) {
-      await window.Signal.Migrations.deleteAvatar(avatarData.imagePath);
+      await window.Spartann.Migrations.deleteAvatar(avatarData.imagePath);
     } else {
       log.info(
         'No imagePath for avatarData. Removing from userAvatarData, but not disk'
@@ -1699,7 +1699,7 @@ function deleteMessages({
 
     if (nearbyMessageId == null && lastSelectedMessage != null) {
       const foundMessageId =
-        await window.Signal.Data.getNearbyMessageFromDeletedSet({
+        await window.Spartann.Data.getNearbyMessageFromDeletedSet({
           conversationId,
           lastSelectedMessage,
           deletedMessageIds: messageIds,
@@ -1712,7 +1712,7 @@ function deleteMessages({
       }
     }
 
-    await window.Signal.Data.removeMessages(messageIds);
+    await window.Spartann.Data.removeMessages(messageIds);
 
     popPanelForConversation()(dispatch, getState, undefined);
 
@@ -1823,7 +1823,7 @@ function setMessageToEdit(
     if (message.attachments) {
       const thumbnailPath = message.attachments[0]?.thumbnail?.path;
       attachmentThumbnail = thumbnailPath
-        ? window.Signal.Migrations.getAbsoluteAttachmentPath(thumbnailPath)
+        ? window.Spartann.Migrations.getAbsoluteAttachmentPath(thumbnailPath)
         : undefined;
     }
 
@@ -2021,7 +2021,7 @@ function saveAvatarToDisk(
 
     strictAssert(conversationId, 'conversationId not provided');
 
-    const imagePath = await window.Signal.Migrations.writeNewAvatarData(
+    const imagePath = await window.Spartann.Migrations.writeNewAvatarData(
       avatarData.buffer
     );
 
@@ -2105,7 +2105,7 @@ function removeCustomColorOnConversations(
     });
 
     if (conversationsToUpdate.length) {
-      await window.Signal.Data.updateConversations(conversationsToUpdate);
+      await window.Spartann.Data.updateConversations(conversationsToUpdate);
     }
 
     dispatch({
@@ -2125,7 +2125,7 @@ function resetAllChatColors(): ThunkAction<
 > {
   return async dispatch => {
     // Calling this with no args unsets all the colors in the db
-    await window.Signal.Data.updateAllConversationColors();
+    await window.Spartann.Data.updateAllConversationColors();
 
     // We don't want to trigger a model change because we're updating redux
     // here manually ourselves. Au revoir Backbone!
@@ -2162,7 +2162,7 @@ function kickOffAttachmentDownload(
 
     if (didUpdateValues) {
       drop(
-        window.Signal.Data.saveMessage(message.attributes, {
+        window.Spartann.Data.saveMessage(message.attributes, {
           ourAci: window.textsecure.storage.user.getCheckedAci(),
         })
       );
@@ -2321,7 +2321,7 @@ export function setVoiceNotePlaybackRate({
       } else {
         conversationModel.attributes.voiceNotePlaybackRate = rate;
       }
-      window.Signal.Data.updateConversation(conversationModel.attributes);
+      window.Spartann.Data.updateConversation(conversationModel.attributes);
     }
 
     const conversation = conversationModel?.format();
@@ -2371,7 +2371,7 @@ function colorSelected({
         delete conversation.attributes.customColorId;
       }
 
-      window.Signal.Data.updateConversation(conversation.attributes);
+      window.Spartann.Data.updateConversation(conversation.attributes);
     }
 
     dispatch({
@@ -2486,7 +2486,7 @@ function composeSaveAvatarToDisk(
       throw new Error('No avatar Uint8Array provided');
     }
 
-    const imagePath = await window.Signal.Migrations.writeNewAvatarData(
+    const imagePath = await window.Spartann.Migrations.writeNewAvatarData(
       avatarData.buffer
     );
 
@@ -2505,7 +2505,7 @@ function composeDeleteAvatarFromDisk(
 ): ThunkAction<void, RootStateType, unknown, ComposeDeleteAvatarActionType> {
   return async dispatch => {
     if (avatarData.imagePath) {
-      await window.Signal.Migrations.deleteAvatar(avatarData.imagePath);
+      await window.Spartann.Migrations.deleteAvatar(avatarData.imagePath);
     } else {
       log.info(
         'No imagePath for avatarData. Removing from userAvatarData, but not disk'
@@ -2686,7 +2686,7 @@ function toggleSelectMessage(
         message => message
       );
 
-      const betweenIds = await window.Signal.Data.getMessagesBetween(
+      const betweenIds = await window.Spartann.Data.getMessagesBetween(
         conversationId,
         {
           after: {
@@ -3278,7 +3278,7 @@ function blockAndReportSpam(
           addReportSpamJob({
             conversation: conversation.attributes,
             getMessageServerGuidsForSpam:
-              window.Signal.Data.getMessageServerGuidsForSpam,
+              window.Spartann.Data.getMessageServerGuidsForSpam,
             jobQueue: reportSpamJobQueue,
           }),
         ]);
@@ -3415,10 +3415,10 @@ function loadRecentMediaItems(
   limit: number
 ): ThunkAction<void, RootStateType, unknown, SetRecentMediaItemsActionType> {
   return async dispatch => {
-    const { getAbsoluteAttachmentPath } = window.Signal.Migrations;
+    const { getAbsoluteAttachmentPath } = window.Spartann.Migrations;
 
     const messages: Array<MessageAttributesType> =
-      await window.Signal.Data.getMessagesWithVisualMediaAttachments(
+      await window.Spartann.Data.getMessagesWithVisualMediaAttachments(
         conversationId,
         {
           limit,
@@ -3505,7 +3505,7 @@ function saveAttachment(
     }
 
     const { readAttachmentData, saveAttachmentToDisk } =
-      window.Signal.Migrations;
+      window.Spartann.Migrations;
 
     const fullPath = await Attachment.save({
       attachment,
@@ -3601,7 +3601,7 @@ export function scrollToOldestUnreadMention(
     }
 
     const oldestUnreadMention =
-      await window.Signal.Data.getOldestUnreadMentionOfMeForConversation(
+      await window.Spartann.Data.getOldestUnreadMentionOfMeForConversation(
         conversationId,
         {
           includeStoryReplies: !isGroup(conversation),
@@ -3896,7 +3896,7 @@ function toggleGroupsForStorySend(
         conversation.set({
           storySendMode: newStorySendMode,
         });
-        window.Signal.Data.updateConversation(conversation.attributes);
+        window.Spartann.Data.updateConversation(conversation.attributes);
         conversation.captureChange('storySendMode');
       })
     );
@@ -4061,7 +4061,7 @@ function onConversationOpened(
       log.warn(`onOpened: Did not find message ${messageId}`);
     }
 
-    const { retryPlaceholders } = window.Signal.Services;
+    const { retryPlaceholders } = window.Spartann.Services;
     if (retryPlaceholders) {
       await retryPlaceholders.findByConversationAndMarkOpened(conversation.id);
     }
@@ -4156,7 +4156,7 @@ function onConversationClosed(
         });
       }
 
-      window.Signal.Data.updateConversation(conversation.attributes);
+      window.Spartann.Data.updateConversation(conversation.attributes);
 
       drop(conversation.updateLastMessage());
     }

@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ConversationAttributesType } from '../model-types.d';
@@ -8,7 +8,7 @@ import { isInSystemContacts } from './isInSystemContacts';
 import { isDirectConversation } from './whatTypeOfConversation';
 import { isConversationEverUnregistered } from './isConversationUnregistered';
 
-export function isSignalConnection(
+export function isSpartannConnection(
   conversation: ConversationType | ConversationAttributesType
 ): boolean {
   return (
@@ -19,8 +19,8 @@ export function isSignalConnection(
   );
 }
 
-export function getSignalConnections(): Array<ConversationModel> {
+export function getSpartannConnections(): Array<ConversationModel> {
   return window
     .getConversations()
-    .filter(conversation => isSignalConnection(conversation.attributes));
+    .filter(conversation => isSpartannConnection(conversation.attributes));
 }

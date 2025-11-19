@@ -1,11 +1,11 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
 
 import * as Attachment from '../../types/Attachment';
 import * as MIME from '../../types/MIME';
-import { SignalService } from '../../protobuf';
+import { SpartannService } from '../../protobuf';
 import * as Bytes from '../../Bytes';
 import * as logger from '../../logging/log';
 
@@ -57,7 +57,7 @@ describe('Attachment', () => {
           attachment,
           timestamp,
         });
-        const expected = 'signal-1970-01-02-000000.mov';
+        const expected = 'Spartann-1970-01-02-000000.mov';
         assert.strictEqual(actual, expected);
       });
     });
@@ -111,7 +111,7 @@ describe('Attachment', () => {
           timestamp,
           index: 2,
         });
-        const expected = 'signal-1970-01-02-000000_002.mov';
+        const expected = 'Spartann-1970-01-02-000000_002.mov';
         assert.strictEqual(actual, expected);
       });
 
@@ -128,7 +128,7 @@ describe('Attachment', () => {
           timestamp,
           index: 3,
         });
-        const expected = 'signal-1970-01-02-000000_003.mov';
+        const expected = 'Spartann-1970-01-02-000000_003.mov';
         assert.strictEqual(actual, expected);
       });
 
@@ -145,7 +145,7 @@ describe('Attachment', () => {
           timestamp,
           index: 1,
         });
-        const expected = 'signal-1970-01-02-000000.mov';
+        const expected = 'Spartann-1970-01-02-000000.mov';
         assert.strictEqual(actual, expected);
       });
     });
@@ -173,7 +173,7 @@ describe('Attachment', () => {
     it('should return false for voice message attachment', () => {
       const attachment: Attachment.AttachmentType = fakeAttachment({
         fileName: 'Voice Message.aac',
-        flags: SignalService.AttachmentPointer.Flags.VOICE_MESSAGE,
+        flags: SpartannService.AttachmentPointer.Flags.VOICE_MESSAGE,
         data: Bytes.fromString('voice message'),
         contentType: MIME.AUDIO_AAC,
       });
@@ -221,7 +221,7 @@ describe('Attachment', () => {
     it('should return false for voice message attachment', () => {
       const attachment: Attachment.AttachmentType = fakeAttachment({
         fileName: 'Voice Message.aac',
-        flags: SignalService.AttachmentPointer.Flags.VOICE_MESSAGE,
+        flags: SpartannService.AttachmentPointer.Flags.VOICE_MESSAGE,
         data: Bytes.fromString('voice message'),
         contentType: MIME.AUDIO_AAC,
       });
@@ -233,7 +233,7 @@ describe('Attachment', () => {
     it('should return true for voice message attachment', () => {
       const attachment: Attachment.AttachmentType = fakeAttachment({
         fileName: 'Voice Message.aac',
-        flags: SignalService.AttachmentPointer.Flags.VOICE_MESSAGE,
+        flags: SpartannService.AttachmentPointer.Flags.VOICE_MESSAGE,
         data: Bytes.fromString('voice message'),
         contentType: MIME.AUDIO_AAC,
       });

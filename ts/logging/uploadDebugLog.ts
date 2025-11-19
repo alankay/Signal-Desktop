@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { Response } from 'got';
@@ -90,7 +90,7 @@ export const upload = async ({
   form.append('Content-Type', contentType);
   form.append('file', contentBuffer, {
     contentType,
-    filename: `signal-desktop-debug-log-${appVersion}.txt.gz`,
+    filename: `Spartann-desktop-debug-log-${appVersion}.txt.gz`,
   });
 
   logger.info('Debug log upload starting...');

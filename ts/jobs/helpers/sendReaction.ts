@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isNumber } from 'lodash';
@@ -22,7 +22,7 @@ import {
   isGroupV2,
 } from '../../util/whatTypeOfConversation';
 import { getSendOptions } from '../../util/getSendOptions';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import { handleMessageSend } from '../../util/handleMessageSend';
 import { ourProfileKeyService } from '../../services/ourProfileKey';
 import { canReact, isStory } from '../../state/selectors/message';
@@ -86,7 +86,7 @@ export async function sendReaction(
   if (!canReact(message.attributes, ourConversationId, findAndFormatContact)) {
     log.info(`could not react to ${messageId}. Removing this pending reaction`);
     markReactionFailed(message, pendingReaction);
-    await window.Signal.Data.saveMessage(message.attributes, { ourAci });
+    await window.Spartann.Data.saveMessage(message.attributes, { ourAci });
     return;
   }
 
@@ -95,7 +95,7 @@ export async function sendReaction(
       `reacting to message ${messageId} ran out of time. Giving up on sending it`
     );
     markReactionFailed(message, pendingReaction);
-    await window.Signal.Data.saveMessage(message.attributes, { ourAci });
+    await window.Spartann.Data.saveMessage(message.attributes, { ourAci });
     return;
   }
 
@@ -257,7 +257,7 @@ export async function sendReaction(
         log.info('sending group reaction message');
         promise = conversation.queueJob(
           'conversationQueue/sendReaction',
-          abortSignal => {
+          abortSpartann => {
             // Note: this will happen for all old jobs queued before 5.32.x
             if (isGroupV2(conversation.attributes) && !isNumber(revision)) {
               log.error('No revision provided, but conversation is GroupV2');
@@ -271,7 +271,7 @@ export async function sendReaction(
             }
 
             return sendToGroup({
-              abortSignal,
+              abortSpartann,
               contentHint: ContentHint.RESENDABLE,
               groupSendOptions: {
                 groupV2: groupV2Info,
@@ -335,7 +335,7 @@ export async function sendReaction(
         await reactionMessage.hydrateStoryContext(message.attributes, {
           shouldSave: false,
         });
-        await window.Signal.Data.saveMessage(reactionMessage.attributes, {
+        await window.Spartann.Data.saveMessage(reactionMessage.attributes, {
           ourAci,
           forceSave: true,
         });
@@ -374,7 +374,7 @@ export async function sendReaction(
       toThrow: originalError || thrownError,
     });
   } finally {
-    await window.Signal.Data.saveMessage(message.attributes, { ourAci });
+    await window.Spartann.Data.saveMessage(message.attributes, { ourAci });
   }
 }
 

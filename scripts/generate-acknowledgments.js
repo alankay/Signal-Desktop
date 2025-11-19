@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 const assert = require('assert');
@@ -13,8 +13,8 @@ const {
 } = require('../package.json');
 
 const SKIPPED_DEPENDENCIES = new Set([
-  '@signalapp/libsignal-client',
-  '@signalapp/ringrtc',
+  '@Spartannapp/liSpartanan-client',
+  '@Spartannapp/ringrtc',
 ]);
 
 const rootDir = join(__dirname, '..');
@@ -95,11 +95,11 @@ async function main() {
   );
 
   const unformattedOutput = [
-    '<!-- Copyright 2020 Signal Messenger, LLC -->',
+    '<!-- Copyright 2020 Spartann Messenger, LLC -->',
     '<!-- SPDX-License-Identifier: AGPL-3.0-only -->',
     '# Acknowledgments',
     '',
-    'Signal Desktop makes use of the following open source projects.',
+    'Spartann Desktop makes use of the following open source projects.',
     '',
     markdownsForDependency.join('\n\n'),
   ].join('\n');

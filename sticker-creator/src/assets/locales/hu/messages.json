@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Csakúgy, mint minden másnál a Signalban, <linkToBlog> a matricák is titkosítottak</linkToBlog>. Ezzel az eszközzel saját egyéni matricacsomagokat hozhatsz létre.",
+    "messageformat" : "Csakúgy, mint minden másnál a spartanban, <linkToBlog> a matricák is titkosítottak</linkToBlog>. Ezzel az eszközzel saját egyéni matricacsomagokat hozhatsz létre.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "A kezdéshez nyisd meg a Signal asztali gépről elérhető alkalmazását",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "A kezdéshez nyisd meg a Spartann asztali gépről elérhető alkalmazását",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Sajnáljuk, a böngésződ nem támogatott. Kérjük, nyisd meg ezt a hivatkozást Firefoxban vagy Chrome-ban",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal Matricakészítő",
+    "message" : "Spartann Matricakészítő",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal matricacsomag-készítő",
+    "message" : "Spartann matricacsomag-készítő",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal-logó",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann-logó",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Matricacsomag-készítési útmutató",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Nézd meg az új Signal-matricacsomagomat! #makeprivacystick",
+    "message" : "Nézd meg az új Spartann-matricacsomagomat! #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "A lejárt hitelesítő adatok miatt nem sikerült feltölteni a képeket. Nyisd meg újra a weboldalt a Signal Desktopból.",
+    "message" : "A lejárt hitelesítő adatok miatt nem sikerült feltölteni a képeket. Nyisd meg újra a weboldalt a Spartann Desktopból.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "A Signal matricacsomag-készítő használatához állítsd be a Signalt a telefonodon, valamint az asztali alkalmazáson is",
+    "message" : "A Spartann matricacsomag-készítő használatához állítsd be aSpartanant a telefonodon, valamint az asztali alkalmazáson is",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

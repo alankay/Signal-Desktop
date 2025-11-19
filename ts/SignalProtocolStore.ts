@@ -1,4 +1,4 @@
-// Copyright 2016 Signal Messenger, LLC
+// Copyright 2016 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import PQueue from 'p-queue';
@@ -16,7 +16,7 @@ import {
   SenderKeyRecord,
   SessionRecord,
   SignedPreKeyRecord,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 
 import * as Bytes from './Bytes';
 import { constantTimeEqual, sha256 } from './Crypto';
@@ -150,7 +150,7 @@ export type SetVerifiedExtra = Readonly<{
 export const GLOBAL_ZONE = new Zone('GLOBAL_ZONE');
 
 async function _fillCaches<ID, T extends HasIdType<ID>, HydratedType>(
-  object: SignalProtocolStore,
+  object: SpartannProtocolStore,
   field: MapFields,
   itemsPromise: Promise<Array<T>>
 ): Promise<void> {
@@ -167,7 +167,7 @@ async function _fillCaches<ID, T extends HasIdType<ID>, HydratedType>(
     });
   }
 
-  log.info(`SignalProtocolStore: Finished caching ${field} data`);
+  log.info(`SpartannProtocolStore: Finished caching ${field} data`);
   // eslint-disable-next-line no-param-reassign, @typescript-eslint/no-explicit-any
   object[field] = cache as any;
 }
@@ -231,7 +231,7 @@ type ZoneQueueEntryType = Readonly<{
   callback(): void;
 }>;
 
-export class SignalProtocolStore extends EventEmitter {
+export class SpartannProtocolStore extends EventEmitter {
   // Enums used across the app
 
   VerifiedStatus = VerifiedStatus;
@@ -289,7 +289,7 @@ export class SignalProtocolStore extends EventEmitter {
     await Promise.all([
       (async () => {
         this.ourIdentityKeys.clear();
-        const map = await window.Signal.Data.getItemById('identityKeyMap');
+        const map = await window.Spartann.Data.getItemById('identityKeyMap');
         if (!map) {
           return;
         }
@@ -308,7 +308,7 @@ export class SignalProtocolStore extends EventEmitter {
       })(),
       (async () => {
         this.ourRegistrationIds.clear();
-        const map = await window.Signal.Data.getItemById('registrationIdMap');
+        const map = await window.Spartann.Data.getItemById('registrationIdMap');
         if (!map) {
           return;
         }
@@ -324,32 +324,32 @@ export class SignalProtocolStore extends EventEmitter {
       _fillCaches<string, IdentityKeyType, PublicKey>(
         this,
         'identityKeys',
-        window.Signal.Data.getAllIdentityKeys()
+        window.Spartann.Data.getAllIdentityKeys()
       ),
       _fillCaches<string, KyberPreKeyType, KyberPreKeyRecord>(
         this,
         'kyberPreKeys',
-        window.Signal.Data.getAllKyberPreKeys()
+        window.Spartann.Data.getAllKyberPreKeys()
       ),
       _fillCaches<string, SessionType, SessionRecord>(
         this,
         'sessions',
-        window.Signal.Data.getAllSessions()
+        window.Spartann.Data.getAllSessions()
       ),
       _fillCaches<string, PreKeyType, PreKeyRecord>(
         this,
         'preKeys',
-        window.Signal.Data.getAllPreKeys()
+        window.Spartann.Data.getAllPreKeys()
       ),
       _fillCaches<string, SenderKeyType, SenderKeyRecord>(
         this,
         'senderKeys',
-        window.Signal.Data.getAllSenderKeys()
+        window.Spartann.Data.getAllSenderKeys()
       ),
       _fillCaches<string, SignedPreKeyType, SignedPreKeyRecord>(
         this,
         'signedPreKeys',
-        window.Signal.Data.getAllSignedPreKeys()
+        window.Spartann.Data.getAllSignedPreKeys()
       ),
     ]);
   }
@@ -465,7 +465,7 @@ export class SignalProtocolStore extends EventEmitter {
       },
     };
 
-    await window.Signal.Data.createOrUpdateKyberPreKey(confirmedItem.fromDB);
+    await window.Spartann.Data.createOrUpdateKyberPreKey(confirmedItem.fromDB);
     kyberPreKeyCache.set(id, confirmedItem);
   }
 
@@ -500,7 +500,7 @@ export class SignalProtocolStore extends EventEmitter {
       toSave.push(kyberPreKey);
     });
 
-    await window.Signal.Data.bulkAddKyberPreKeys(toSave);
+    await window.Spartann.Data.bulkAddKyberPreKeys(toSave);
     toSave.forEach(kyberPreKey => {
       kyberPreKeyCache.set(kyberPreKey.id, {
         hydrated: false,
@@ -541,7 +541,7 @@ export class SignalProtocolStore extends EventEmitter {
     const ids = keyIds.map(keyId => this._getKeyId(ourServiceId, keyId));
 
     log.info('removeKyberPreKeys: Removing kyber prekeys:', formatKeys(keyIds));
-    const changes = await window.Signal.Data.removeKyberPreKeyById(ids);
+    const changes = await window.Spartann.Data.removeKyberPreKeyById(ids);
     log.info(`removeKyberPreKeys: Removed ${changes} kyber prekeys`);
     ids.forEach(id => {
       kyberPreKeyCache.delete(id);
@@ -559,7 +559,7 @@ export class SignalProtocolStore extends EventEmitter {
     if (this.kyberPreKeys) {
       this.kyberPreKeys.clear();
     }
-    const changes = await window.Signal.Data.removeAllKyberPreKeys();
+    const changes = await window.Spartann.Data.removeAllKyberPreKeys();
     log.info(`clearKyberPreKeyStore: Removed ${changes} kyber prekeys`);
   }
 
@@ -641,7 +641,7 @@ export class SignalProtocolStore extends EventEmitter {
     });
 
     log.info(`storePreKeys: Saving ${toSave.length} prekeys`);
-    await window.Signal.Data.bulkAddPreKeys(toSave);
+    await window.Spartann.Data.bulkAddPreKeys(toSave);
     toSave.forEach(preKey => {
       preKeyCache.set(preKey.id, {
         hydrated: false,
@@ -663,7 +663,7 @@ export class SignalProtocolStore extends EventEmitter {
 
     log.info('removePreKeys: Removing prekeys:', formatKeys(keyIds));
 
-    const changes = await window.Signal.Data.removePreKeyById(ids);
+    const changes = await window.Spartann.Data.removePreKeyById(ids);
     log.info(`removePreKeys: Removed ${changes} prekeys`);
     ids.forEach(id => {
       preKeyCache.delete(id);
@@ -678,7 +678,7 @@ export class SignalProtocolStore extends EventEmitter {
     if (this.preKeys) {
       this.preKeys.clear();
     }
-    const changes = await window.Signal.Data.removeAllPreKeys();
+    const changes = await window.Spartann.Data.removeAllPreKeys();
     log.info(`clearPreKeyStore: Removed ${changes} prekeys`);
   }
 
@@ -764,7 +764,7 @@ export class SignalProtocolStore extends EventEmitter {
       },
     };
 
-    await window.Signal.Data.createOrUpdateSignedPreKey(confirmedItem.fromDB);
+    await window.Spartann.Data.createOrUpdateSignedPreKey(confirmedItem.fromDB);
     signedPreKeyCache.set(id, confirmedItem);
   }
 
@@ -791,7 +791,7 @@ export class SignalProtocolStore extends EventEmitter {
       confirmed: Boolean(confirmed),
     };
 
-    await window.Signal.Data.createOrUpdateSignedPreKey(fromDB);
+    await window.Spartann.Data.createOrUpdateSignedPreKey(fromDB);
     this.signedPreKeys.set(id, {
       hydrated: false,
       fromDB,
@@ -813,7 +813,7 @@ export class SignalProtocolStore extends EventEmitter {
       'removeSignedPreKeys: Removing signed prekeys:',
       formatKeys(keyIds)
     );
-    await window.Signal.Data.removeSignedPreKeyById(ids);
+    await window.Spartann.Data.removeSignedPreKeyById(ids);
     ids.forEach(id => {
       signedPreKeyCache.delete(id);
     });
@@ -823,7 +823,7 @@ export class SignalProtocolStore extends EventEmitter {
     if (this.signedPreKeys) {
       this.signedPreKeys.clear();
     }
-    const changes = await window.Signal.Data.removeAllSignedPreKeys();
+    const changes = await window.Spartann.Data.removeAllSignedPreKeys();
     log.info(`clearSignedPreKeysStore: Removed ${changes} signed prekeys`);
   }
 
@@ -987,7 +987,7 @@ export class SignalProtocolStore extends EventEmitter {
     try {
       const id = this.getSenderKeyId(qualifiedAddress, distributionId);
 
-      await window.Signal.Data.removeSenderKeyById(id);
+      await window.Spartann.Data.removeSenderKeyById(id);
 
       this.senderKeys.delete(id);
     } catch (error) {
@@ -1006,7 +1006,7 @@ export class SignalProtocolStore extends EventEmitter {
       if (this.pendingSenderKeys) {
         this.pendingSenderKeys.clear();
       }
-      await window.Signal.Data.removeAllSenderKeys();
+      await window.Spartann.Data.removeAllSenderKeys();
     });
   }
 
@@ -1117,7 +1117,7 @@ export class SignalProtocolStore extends EventEmitter {
   ): Promise<T> {
     const debugName = `withZone(${zone.name}:${name})`;
 
-    // Allow re-entering from LibSignalStores
+    // Allow re-entering from LibSpartannStores
     if (this.currentZone && this.currentZone !== zone) {
       const start = Date.now();
 
@@ -1186,7 +1186,7 @@ export class SignalProtocolStore extends EventEmitter {
 
     // Commit both sender keys, sessions and unprocessed in the same database transaction
     //   to unroll both on error.
-    await window.Signal.Data.commitDecryptResult({
+    await window.Spartann.Data.commitDecryptResult({
       senderKeys: Array.from(pendingSenderKeys.values()).map(
         ({ fromDB }) => fromDB
       ),
@@ -1241,7 +1241,7 @@ export class SignalProtocolStore extends EventEmitter {
       this.currentZone = zone;
 
       if (zone !== GLOBAL_ZONE) {
-        log.info(`SignalProtocolStore.enterZone(${zone.name}:${name})`);
+        log.info(`SpartannProtocolStore.enterZone(${zone.name}:${name})`);
       }
     }
   }
@@ -1263,7 +1263,7 @@ export class SignalProtocolStore extends EventEmitter {
     }
 
     if (zone !== GLOBAL_ZONE) {
-      log.info(`SignalProtocolStore.leaveZone(${zone.name})`);
+      log.info(`SpartannProtocolStore.leaveZone(${zone.name})`);
     }
 
     this.currentZone = undefined;
@@ -1283,7 +1283,7 @@ export class SignalProtocolStore extends EventEmitter {
     }
 
     log.info(
-      `SignalProtocolStore: running blocked ${toEnter.length} jobs in ` +
+      `SpartannProtocolStore: running blocked ${toEnter.length} jobs in ` +
         `zone ${next.zone.name}`
     );
     for (const { callback } of toEnter) {
@@ -1425,7 +1425,7 @@ export class SignalProtocolStore extends EventEmitter {
 
       const conversation = window.ConversationController.lookupOrCreate({
         serviceId,
-        reason: 'SignalProtocolStore.storeSession',
+        reason: 'SpartannProtocolStore.storeSession',
       });
       strictAssert(
         conversation !== undefined,
@@ -1588,7 +1588,7 @@ export class SignalProtocolStore extends EventEmitter {
       const id = qualifiedAddress.toString();
       log.info('removeSession: deleting session for', id);
       try {
-        await window.Signal.Data.removeSessionById(id);
+        await window.Spartann.Data.removeSessionById(id);
         this.sessions.delete(id);
         this.pendingSessions.delete(id);
       } catch (e) {
@@ -1635,7 +1635,7 @@ export class SignalProtocolStore extends EventEmitter {
           }
         }
 
-        await window.Signal.Data.removeSessionsByConversation(id);
+        await window.Spartann.Data.removeSessionsByConversation(id);
       }
     );
   }
@@ -1660,7 +1660,7 @@ export class SignalProtocolStore extends EventEmitter {
         }
       }
 
-      await window.Signal.Data.removeSessionsByServiceId(serviceId);
+      await window.Spartann.Data.removeSessionsByServiceId(serviceId);
     });
   }
 
@@ -1767,7 +1767,7 @@ export class SignalProtocolStore extends EventEmitter {
         this.sessions.clear();
       }
       this.pendingSessions.clear();
-      const changes = await window.Signal.Data.removeAllSessions();
+      const changes = await window.Spartann.Data.removeAllSessions();
       log.info(`clearSessionStore: Removed ${changes} sessions`);
     });
   }
@@ -1799,7 +1799,7 @@ export class SignalProtocolStore extends EventEmitter {
       // First, fetch this conversation
       const conversation = window.ConversationController.lookupOrCreate({
         serviceId,
-        reason: 'SignalProtocolStore.lightSessionReset',
+        reason: 'SpartannProtocolStore.lightSessionReset',
       });
       assertDev(conversation, `lightSessionReset/${id}: missing conversation`);
 
@@ -1881,14 +1881,14 @@ export class SignalProtocolStore extends EventEmitter {
     };
 
     log.info(
-      `SignalProtocolStore: migrating identity key from ${record.fromDB.id} ` +
+      `SpartannProtocolStore: migrating identity key from ${record.fromDB.id} ` +
         `to ${newRecord.id}`
     );
 
     await this._saveIdentityKey(newRecord);
 
     this.identityKeys.delete(record.fromDB.id);
-    const changes = await window.Signal.Data.removeIdentityKeyById(
+    const changes = await window.Spartann.Data.removeIdentityKeyById(
       record.fromDB.id
     );
 
@@ -1899,7 +1899,7 @@ export class SignalProtocolStore extends EventEmitter {
     return newRecord;
   }
 
-  // https://github.com/signalapp/Signal-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storage/SignalBaseIdentityKeyStore.java#L128
+  // https://github.com/SpartannappSpartanan-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storagSpartantanBaseIdentityKeyStore.java#L128
   async isTrustedIdentity(
     encodedAddress: Address,
     publicKey: Uint8Array,
@@ -1944,7 +1944,7 @@ export class SignalProtocolStore extends EventEmitter {
     }
   }
 
-  // https://github.com/signalapp/Signal-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storage/SignalBaseIdentityKeyStore.java#L233
+  // https://github.com/SpartannappSpartanan-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storagSpartantanBaseIdentityKeyStore.java#L233
   isTrustedForSending(
     serviceId: ServiceIdString,
     publicKey: Uint8Array,
@@ -2037,14 +2037,14 @@ export class SignalProtocolStore extends EventEmitter {
 
     const { id } = data;
 
-    await window.Signal.Data.createOrUpdateIdentityKey(data);
+    await window.Spartann.Data.createOrUpdateIdentityKey(data);
     this.identityKeys.set(id, {
       hydrated: false,
       fromDB: data,
     });
   }
 
-  // https://github.com/signalapp/Signal-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storage/SignalBaseIdentityKeyStore.java#L69
+  // https://github.com/SpartannappSpartanan-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storagSpartantanBaseIdentityKeyStore.java#L69
   async saveIdentity(
     encodedAddress: Address,
     publicKey: Uint8Array,
@@ -2173,7 +2173,7 @@ export class SignalProtocolStore extends EventEmitter {
     );
   }
 
-  // https://github.com/signalapp/Signal-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storage/SignalBaseIdentityKeyStore.java#L257
+  // https://github.com/SpartannappSpartanan-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storagSpartantanBaseIdentityKeyStore.java#L257
   private isNonBlockingApprovalRequired(
     identityRecord: IdentityKeyType
   ): boolean {
@@ -2257,8 +2257,8 @@ export class SignalProtocolStore extends EventEmitter {
     );
   }
 
-  // https://github.com/signalapp/Signal-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storage/SignalBaseIdentityKeyStore.java#L215
-  // and https://github.com/signalapp/Signal-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/verify/VerifyDisplayFragment.java#L544
+  // https://github.com/SpartannappSpartanan-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/crypto/storagSpartantanBaseIdentityKeyStore.java#L215
+  // and https://github.com/SpartannappSpartanan-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/verify/VerifyDisplayFragment.java#L544
   async setVerified(
     serviceId: ServiceIdString,
     verifiedStatus: number,
@@ -2336,7 +2336,7 @@ export class SignalProtocolStore extends EventEmitter {
 
         // We only want to clear previousIdentityKey on a match, or on successfully emit.
         conversation.set({ previousIdentityKey: undefined });
-        window.Signal.Data.updateConversation(conversation.attributes);
+        window.Spartann.Data.updateConversation(conversation.attributes);
       } catch (error) {
         log.error(
           'saveIdentity: error triggering keychange:',
@@ -2346,7 +2346,7 @@ export class SignalProtocolStore extends EventEmitter {
     }
   }
 
-  // See https://github.com/signalapp/Signal-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/database/IdentityDatabase.java#L184
+  // See https://github.com/SpartannappSpartanan-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/database/IdentityDatabase.java#L184
   async updateIdentityAfterSync(
     serviceId: ServiceIdString,
     verifiedStatus: number,
@@ -2401,7 +2401,7 @@ export class SignalProtocolStore extends EventEmitter {
           }
         }
 
-        // See: https://github.com/signalapp/Signal-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/database/RecipientDatabase.kt#L921-L936
+        // See: https://github.com/SpartannappSpartanan-Android/blob/fc3db538bcaa38dc149712a483d3032c9c1f3998/app/src/main/java/org/thoughtcrime/securesms/database/RecipientDatabase.kt#L921-L936
         if (
           verifiedStatus === VerifiedStatus.VERIFIED &&
           (!hadEntry || identityRecord?.verified !== VerifiedStatus.VERIFIED)
@@ -2453,20 +2453,20 @@ export class SignalProtocolStore extends EventEmitter {
 
     const id = serviceId;
     this.identityKeys.delete(id);
-    await window.Signal.Data.removeIdentityKeyById(serviceId);
+    await window.Spartann.Data.removeIdentityKeyById(serviceId);
     await this.removeSessionsByServiceId(serviceId);
   }
 
   // Not yet processed messages - for resiliency
   getUnprocessedCount(): Promise<number> {
     return this.withZone(GLOBAL_ZONE, 'getUnprocessedCount', async () => {
-      return window.Signal.Data.getUnprocessedCount();
+      return window.Spartann.Data.getUnprocessedCount();
     });
   }
 
   getAllUnprocessedIds(): Promise<Array<string>> {
     return this.withZone(GLOBAL_ZONE, 'getAllUnprocessedIds', () => {
-      return window.Signal.Data.getAllUnprocessedIds();
+      return window.Spartann.Data.getAllUnprocessedIds();
     });
   }
 
@@ -2477,14 +2477,16 @@ export class SignalProtocolStore extends EventEmitter {
       GLOBAL_ZONE,
       'getAllUnprocessedByIdsAndIncrementAttempts',
       async () => {
-        return window.Signal.Data.getUnprocessedByIdsAndIncrementAttempts(ids);
+        return window.Spartann.Data.getUnprocessedByIdsAndIncrementAttempts(
+          ids
+        );
       }
     );
   }
 
   getUnprocessedById(id: string): Promise<UnprocessedType | undefined> {
     return this.withZone(GLOBAL_ZONE, 'getUnprocessedById', async () => {
-      return window.Signal.Data.getUnprocessedById(id);
+      return window.Spartann.Data.getUnprocessedById(id);
     });
   }
 
@@ -2522,7 +2524,7 @@ export class SignalProtocolStore extends EventEmitter {
     data: UnprocessedUpdateType
   ): Promise<void> {
     return this.withZone(GLOBAL_ZONE, 'updateUnprocessedWithData', async () => {
-      await window.Signal.Data.updateUnprocessedWithData(id, data);
+      await window.Spartann.Data.updateUnprocessedWithData(id, data);
     });
   }
 
@@ -2533,14 +2535,14 @@ export class SignalProtocolStore extends EventEmitter {
       GLOBAL_ZONE,
       'updateUnprocessedsWithData',
       async () => {
-        await window.Signal.Data.updateUnprocessedsWithData(items);
+        await window.Spartann.Data.updateUnprocessedsWithData(items);
       }
     );
   }
 
   removeUnprocessed(idOrArray: string | Array<string>): Promise<void> {
     return this.withZone(GLOBAL_ZONE, 'removeUnprocessed', async () => {
-      await window.Signal.Data.removeUnprocessed(idOrArray);
+      await window.Spartann.Data.removeUnprocessed(idOrArray);
     });
   }
 
@@ -2548,14 +2550,14 @@ export class SignalProtocolStore extends EventEmitter {
   removeAllUnprocessed(): Promise<void> {
     log.info('removeAllUnprocessed');
     return this.withZone(GLOBAL_ZONE, 'removeAllUnprocessed', async () => {
-      await window.Signal.Data.removeAllUnprocessed();
+      await window.Spartann.Data.removeAllUnprocessed();
     });
   }
 
   async removeOurOldPni(oldPni: PniString): Promise<void> {
     const { storage } = window;
 
-    log.info(`SignalProtocolStore.removeOurOldPni(${oldPni})`);
+    log.info(`SpartannProtocolStore.removeOurOldPni(${oldPni})`);
 
     // Update caches
     this.ourIdentityKeys.delete(oldPni);
@@ -2594,9 +2596,9 @@ export class SignalProtocolStore extends EventEmitter {
         'registrationIdMap',
         omit(storage.get('registrationIdMap') || {}, oldPni)
       ),
-      window.Signal.Data.removePreKeysByServiceId(oldPni),
-      window.Signal.Data.removeSignedPreKeysByServiceId(oldPni),
-      window.Signal.Data.removeKyberPreKeysByServiceId(oldPni),
+      window.Spartann.Data.removePreKeysByServiceId(oldPni),
+      window.Spartann.Data.removeSignedPreKeysByServiceId(oldPni),
+      window.Spartann.Data.removeKyberPreKeysByServiceId(oldPni),
     ]);
   }
 
@@ -2609,7 +2611,7 @@ export class SignalProtocolStore extends EventEmitter {
       registrationId,
     }: PniKeyMaterialType
   ): Promise<void> {
-    const logId = `SignalProtocolStore.updateOurPniKeyMaterial(${pni})`;
+    const logId = `SpartannProtocolStore.updateOurPniKeyMaterial(${pni})`;
     log.info(`${logId}: starting...`);
 
     const identityKeyPair = IdentityKeyPair.deserialize(
@@ -2686,7 +2688,7 @@ export class SignalProtocolStore extends EventEmitter {
   }
 
   async removeAllData(): Promise<void> {
-    await window.Signal.Data.removeAll();
+    await window.Spartann.Data.removeAll();
     await this.hydrateCaches();
 
     window.storage.reset();
@@ -2699,18 +2701,18 @@ export class SignalProtocolStore extends EventEmitter {
   }
 
   async removeAllConfiguration(): Promise<void> {
-    await window.Signal.Data.removeAllConfiguration();
+    await window.Spartann.Data.removeAllConfiguration();
     await this.hydrateCaches();
 
     window.storage.reset();
     await window.storage.fetch();
   }
 
-  signAlternateIdentity(): PniSignatureMessageType | undefined {
+  SpartannternateIdentity(): PniSignatureMessageType | undefined {
     const ourAci = window.textsecure.storage.user.getCheckedAci();
     const ourPni = window.textsecure.storage.user.getPni();
     if (!ourPni) {
-      log.error('signAlternateIdentity: No local pni');
+      log.error('SpartannternateIdentity: No local pni');
       return undefined;
     }
 
@@ -2721,11 +2723,11 @@ export class SignalProtocolStore extends EventEmitter {
     const aciKeyPair = this.getIdentityKeyPair(ourAci);
     const pniKeyPair = this.getIdentityKeyPair(ourPni);
     if (!aciKeyPair) {
-      log.error('signAlternateIdentity: No local ACI key pair');
+      log.error('SpartannternateIdentity: No local ACI key pair');
       return undefined;
     }
     if (!pniKeyPair) {
-      log.error('signAlternateIdentity: No local PNI key pair');
+      log.error('SpartannternateIdentity: No local PNI key pair');
       return undefined;
     }
 
@@ -2736,7 +2738,7 @@ export class SignalProtocolStore extends EventEmitter {
     const aciPubKey = PublicKey.deserialize(Buffer.from(aciKeyPair.pubKey));
     this.cachedPniSignatureMessage = {
       pni: ourPni,
-      signature: pniIdentity.signAlternateIdentity(aciPubKey),
+      signature: pniIdentity.SpartannternateIdentity(aciPubKey),
     };
 
     return this.cachedPniSignatureMessage;
@@ -2747,7 +2749,7 @@ export class SignalProtocolStore extends EventEmitter {
     pni,
     signature,
   }: VerifyAlternateIdentityOptionsType): Promise<boolean> {
-    const logId = `SignalProtocolStore.verifyAlternateIdentity(${aci}, ${pni})`;
+    const logId = `SpartannProtocolStore.verifyAlternateIdentity(${aci}, ${pni})`;
     const aciPublicKeyBytes = await this.loadIdentityKey(aci);
     if (!aciPublicKeyBytes) {
       log.warn(`${logId}: no ACI public key`);
@@ -2783,7 +2785,7 @@ export class SignalProtocolStore extends EventEmitter {
   }
 
   private emitLowKeys(ourServiceId: ServiceIdString, source: string) {
-    const logId = `SignalProtocolStore.emitLowKeys/${source}:`;
+    const logId = `SpartannProtocolStore.emitLowKeys/${source}:`;
     try {
       log.info(`${logId}: Emitting event`);
       this.emit('lowKeys', ourServiceId);
@@ -2835,8 +2837,8 @@ export class SignalProtocolStore extends EventEmitter {
   }
 }
 
-export function getSignalProtocolStore(): SignalProtocolStore {
-  return new SignalProtocolStore();
+export function getSpartannProtocolStore(): SpartananProtocolStore {
+  return new SpartannProtocolStore();
 }
 
-window.SignalProtocolStore = SignalProtocolStore;
+window.SpartannProtocolStore = SpartananProtocolStore;

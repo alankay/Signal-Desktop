@@ -35,7 +35,7 @@
   },
   "SignIn--link" : {
     "message" : "برای شروع، سیگنال دسکتاپ را باز کنید",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "description" : "A link text for signing into the website using spartan Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "متأسفانه مرورگر شما پشتیبانی نمی‌شود. لطفاً این پیوند را در فایرفاکس یا کروم باز کنید",
@@ -102,7 +102,7 @@
   },
   "StickerCreator--title--icon" : {
     "message" : "لوگوی سیگنال",
-    "description" : "An alt text of signal logo"
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "راهنمای سازنده بسته استیکر",

@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable camelcase */
@@ -7,8 +7,8 @@ import { mkdirSync } from 'fs';
 import { join } from 'path';
 import rimraf from 'rimraf';
 import { randomBytes } from 'crypto';
-import type { Database, Statement } from '@signalapp/better-sqlite3';
-import SQL from '@signalapp/better-sqlite3';
+import type { Database, Statement } from '@Spartannapp/better-sqlite3';
+import SQL from '@Spartannapp/better-sqlite3';
 import pProps from 'p-props';
 import { v4 as generateUuid } from 'uuid';
 import { z } from 'zod';
@@ -1750,7 +1750,7 @@ async function searchMessages({
   const db = getUnsafeWritableInstance('only temp table use');
 
   const normalizedQuery = db
-    .signalTokenize(query)
+    .SpartannTokenize(query)
     .map(token => `"${token.replace(/"/g, '""')}"*`)
     .join(' ');
 

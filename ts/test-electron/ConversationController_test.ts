@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -32,7 +32,7 @@ describe('ConversationController', () => {
     ) => Promise<void>;
 
     beforeEach(async () => {
-      await window.Signal.Data._removeAllConversations();
+      await window.Spartann.Data._removeAllConversations();
 
       window.ConversationController.reset();
       await window.ConversationController.load();

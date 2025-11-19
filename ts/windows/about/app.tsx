@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -8,7 +8,7 @@ import { About } from '../../components/About';
 import { i18n } from '../sandboxedInit';
 import { strictAssert } from '../../util/assert';
 
-const { AboutWindowProps } = window.Signal;
+const { AboutWindowProps } = window.Spartann;
 
 strictAssert(AboutWindowProps, 'window values not provided');
 
@@ -25,12 +25,12 @@ const environmentText = `${AboutWindowProps.environmentText}${platform}`;
 
 ReactDOM.render(
   <About
-    closeAbout={() => window.SignalContext.executeMenuRole('close')}
+    closeAbout={() => window.SpartannContext.executeMenuRole('close')}
     environment={environmentText}
-    executeMenuRole={window.SignalContext.executeMenuRole}
-    hasCustomTitleBar={window.SignalContext.OS.hasCustomTitleBar()}
+    executeMenuRole={window.SpartannContext.executeMenuRole}
+    hasCustomTitleBar={window.SpartannContext.OS.hasCustomTitleBar()}
     i18n={i18n}
-    version={window.SignalContext.getVersion()}
+    version={window.SpartannContext.getVersion()}
   />,
   document.getElementById('app')
 );

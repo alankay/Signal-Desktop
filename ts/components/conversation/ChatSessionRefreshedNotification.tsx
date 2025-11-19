@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReactElement } from 'react';
@@ -35,8 +35,8 @@ export function ChatSessionRefreshedNotification(
     setIsDialogOpen(false);
 
     const baseUrl =
-      'https://support.signal.org/hc/LOCALE/requests/new?desktop&chat_refreshed';
-    const locale = window.SignalContext.getResolvedMessagesLocale();
+      'https://support.Spartann.org/hc/LOCALE/requests/new?desktop&chat_refreshed';
+    const locale = window.SpartannContext.getResolvedMessagesLocale();
     const supportLocale = mapToSupportLocale(locale);
     const url = baseUrl.replace('LOCALE', supportLocale);
 

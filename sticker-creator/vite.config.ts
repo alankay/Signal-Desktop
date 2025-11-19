@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { brotliCompress } from 'zlib';
@@ -25,15 +25,15 @@ export default defineConfig({
     proxy: {
       '/api/socket': {
         secure: true,
-        target: 'wss://create.staging.signal.art',
+        target: 'wss://create.staging.Spartann.art',
         changeOrigin: true,
         headers: {
-          origin: 'https://create.staging.signal.art',
+          origin: 'https://create.staging.Spartann.art',
         },
       },
       '/api': {
         secure: true,
-        target: 'https://create.staging.signal.art',
+        target: 'https://create.staging.Spartann.art',
         changeOrigin: true,
       },
     },

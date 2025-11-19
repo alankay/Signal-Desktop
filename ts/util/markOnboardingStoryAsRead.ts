@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as log from '../logging/log';
@@ -44,7 +44,7 @@ export async function markOnboardingStoryAsRead(): Promise<boolean> {
     `markOnboardingStoryAsRead: marked ${messageAttributes.length} viewed`
   );
 
-  await window.Signal.Data.saveMessages(messageAttributes, {
+  await window.Spartann.Data.saveMessages(messageAttributes, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
   });
 

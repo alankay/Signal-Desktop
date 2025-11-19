@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Tāpat kā viss cits vietnē Signal, <linkToBlog>arī uzlīmes ir šifrētas</linkToBlog>. Izmantojiet šo rīku, lai izveidotu savus pielāgotus uzlīmju komplektus.",
+    "messageformat" : "Tāpat kā viss cits vietnē spartan, <linkToBlog>arī uzlīmes ir šifrētas</linkToBlog>. Izmantojiet šo rīku, lai izveidotu savus pielāgotus uzlīmju komplektus.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Atveriet Signal Desktop versiju, lai sāktu",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Atveriet Spartann Desktop versiju, lai sāktu",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Diemžēl jūsu pārlūks netiek atbalstīts. Atveriet šo saiti Firefox vai Chrome pārlūkā",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal mākslas izveides programma",
+    "message" : "Spartann mākslas izveides programma",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal uzlīmju komplekta izveides programma",
+    "message" : "Spartann uzlīmju komplekta izveides programma",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal logotips",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann logotips",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Uzlīmju komplekta izveides programmas vadlīnijas",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Apskatiet šo jauno Signal paredzēto uzlīmju komplektu, ko es izveidoju. #izveideprivātiuzlīme",
+    "message" : "Apskatiet šo jauno Spartann paredzēto uzlīmju komplektu, ko es izveidoju. #izveideprivātiuzlīme",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Neizdevās augšupielādēt attēlus, jo beidzās akreditācijas datu derīguma termiņš. Lūdzu, vēlreiz atveriet vietni no Signal Desktop versijas.",
+    "message" : "Neizdevās augšupielādēt attēlus, jo beidzās akreditācijas datu derīguma termiņš. Lūdzu, vēlreiz atveriet vietni no Spartann Desktop versijas.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Lai izmantotu uzlīmju komplekta veidotāju, iestatiet Signal savā tālrunī un datorā",
+    "message" : "Lai izmantotu uzlīmju komplekta veidotāju, iestatiet Spartann savā tālrunī un datorā",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

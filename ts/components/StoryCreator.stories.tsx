@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { Meta, StoryFn } from '@storybook/react';
@@ -47,12 +47,12 @@ export default {
     recentEmojis: [],
     recentStickers: [],
     sendStoryModalOpenStateChanged: action('sendStoryModalOpenStateChanged'),
-    setMyStoriesToAllSignalConnections: action(
-      'setMyStoriesToAllSignalConnections'
+    setMyStoriesToAllSpartannConnections: action(
+      'setMyStoriesToAllSpartannConnections'
     ),
-    signalConnections: Array.from(Array(42), getDefaultConversation),
+    SpartannConnections: Array.from(Array(42), getDefaultConversation),
     skinTone: 0,
-    toggleSignalConnectionsModal: action('toggleSignalConnectionsModal'),
+    toggleSpartannConnectionsModal: action('togglSpartananConnectionsModal'),
   },
 } satisfies Meta<PropsType>;
 

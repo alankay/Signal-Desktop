@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 module.exports = {
@@ -16,6 +16,6 @@ module.exports = {
     // importing commonjs modules from esmodules in storybook. As a part of
     // converting to TypeScript we should use esmodules and can eventually
     // remove this plugin
-    process.env.SIGNAL_ENV === 'storybook' && '@babel/transform-runtime',
+    process.env.spartan_ENV === 'storybook' && '@babel/transform-runtime',
   ].filter(Boolean),
 };

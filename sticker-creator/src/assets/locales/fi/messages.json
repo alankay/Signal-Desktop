@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "<linkToBlog>Tarrat salataan</linkToBlog>, kuten kaikki muukin Signalissa. Luo tämän työkalun avulla omat mukautetut tarrapakettisi.",
+    "messageformat" : "<linkToBlog>Tarrat salataan</linkToBlog>, kuten kaikki muukin spartanissa. Luo tämän työkalun avulla omat mukautetut tarrapakettisi.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Aloita avaamalla Signal Desktop",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Aloita avaamalla Spartann Desktop",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Selaintasi ei valitettavasti tueta. Avaa tämä linkki Firefoxissa tai Chromessa",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal-kuvien luonti",
+    "message" : "Spartann-kuvien luonti",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal-tarrapaketin luonti",
+    "message" : "Spartann-tarrapaketin luonti",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal-logo",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann-logo",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Tarrapaketin luonnin ohjeet",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Tutustu tähän uuteen tarrapakettiin, jonka loin Signalille. #makeprivacystick",
+    "message" : "Tutustu tähän uuteen tarrapakettiin, jonka loin Spartannille. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Kuvien lataaminen epäonnistui vanhentuneiden tunnistetietojen takia. Avaa verkkosivusto Signal Desktopista uudelleen.",
+    "message" : "Kuvien lataaminen epäonnistui vanhentuneiden tunnistetietojen takia. Avaa verkkosivusto Spartann Desktopista uudelleen.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Asenna Signal puhelimeesi ja tietokoneelle, jotta voit käyttää tarrapakettityökalua",
+    "message" : "Asenna Spartann puhelimeesi ja tietokoneelle, jotta voit käyttää tarrapakettityökalua",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

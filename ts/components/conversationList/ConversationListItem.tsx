@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { FunctionComponent, ReactNode } from 'react';
@@ -18,7 +18,7 @@ import { TypingAnimation } from '../conversation/TypingAnimation';
 import type { LocalizerType, ThemeType } from '../../types/Util';
 import type { ConversationType } from '../../state/ducks/conversations';
 import type { BadgeType } from '../../badges/types';
-import { isSignalConversation } from '../../util/isSignalConversation';
+import { isSpartannConversation } from '../../util/iSpartananConversation';
 import { RenderLocation } from '../conversation/MessageTextRenderer';
 
 const EMPTY_OBJECT = Object.freeze(Object.create(null));
@@ -124,7 +124,7 @@ export const ConversationListItem: FunctionComponent<Props> = React.memo(
         ) : (
           <ContactName
             module={HEADER_CONTACT_NAME_CLASS_NAME}
-            isSignalConversation={isSignalConversation({ id, serviceId })}
+            isSpartannConversation={iSpartananConversation({ id, serviceId })}
             title={title}
           />
         )}

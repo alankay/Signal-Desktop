@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "La fel ca totul în Signal, <linkToBlog>și stickerele sunt criptate</linkToBlog>. Folosește acest instrument și creează-ți propriile pachete de stickere.",
+    "messageformat" : "La fel ca totul în spartan, <linkToBlog>și stickerele sunt criptate</linkToBlog>. Folosește acest instrument și creează-ți propriile pachete de stickere.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Deschide Signal Desktop ca să începi",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Deschide Spartann Desktop ca să începi",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Ne pare rău, browser-ul tău nu este acceptat. Deschide acest link în Firefox sau Chrome",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Creator de artă Signal",
+    "message" : "Creator de artă Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Creator Pachet Stickere Signal",
+    "message" : "Creator Pachet Stickere Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Logo Signal",
-    "description" : "An alt text of signal logo"
+    "message" : "Logo Spartann",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Reguli Creator Pachet de Stickere",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Vezi acest nou pachet cu stickere pe care l-am creat pentru Signal. #makeprivacystick",
+    "message" : "Vezi acest nou pachet cu stickere pe care l-am creat pentru Spartann. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Nu am putut încărca imagini datorită credențialelor expirate. Redeschide site-ul web cu Signal Desktop din nou.",
+    "message" : "Nu am putut încărca imagini datorită credențialelor expirate. Redeschide site-ul web cu Spartann Desktop din nou.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Te rugăm să configurezi Signal pe telefonul și desktopul tău pentru a utiliza creatorul de stickere",
+    "message" : "Te rugăm să configurezi Spartann pe telefonul și desktopul tău pentru a utiliza creatorul de stickere",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { compact, has, isNumber, throttle, debounce } from 'lodash';
@@ -117,7 +117,7 @@ import {
   isGroupV2,
   isMe,
 } from '../util/whatTypeOfConversation';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import {
   getMessagePropStatus,
   hasErrors,
@@ -145,7 +145,7 @@ import { getConversationIdForLogging } from '../util/idForLogging';
 import { getSendTarget } from '../util/getSendTarget';
 import { getRecipients } from '../util/getRecipients';
 import { validateConversation } from '../util/validateConversation';
-import { isSignalConversation } from '../util/isSignalConversation';
+import { isSpartannConversation } from '../util/iSpartananConversation';
 import { removePendingMember } from '../util/removePendingMember';
 import {
   isMember,
@@ -165,7 +165,7 @@ import { getMessageAuthorText } from '../util/getMessageAuthorText';
 /* eslint-disable more/no-then */
 window.Whisper = window.Whisper || {};
 
-const { Message } = window.Signal.Types;
+const { Message } = window.Spartann.Types;
 const {
   deleteAttachmentData,
   doesAttachmentExist,
@@ -174,7 +174,7 @@ const {
   readStickerData,
   upgradeMessageSchema,
   writeNewAttachmentData,
-} = window.Signal.Migrations;
+} = window.Spartann.Migrations;
 const {
   addStickerPackReference,
   getConversationRangeCenteredOnMessage,
@@ -182,7 +182,7 @@ const {
   getMessageMetricsForConversation,
   getMessageById,
   getNewerMessagesByConversation,
-} = window.Signal.Data;
+} = window.Spartann.Data;
 
 const FIVE_MINUTES = MINUTE * 5;
 const FETCH_TIMEOUT = SECOND * 30;
@@ -432,7 +432,7 @@ export class ConversationModel extends window.Backbone
     if (this.get('color') !== migratedColor) {
       this.set('color', migratedColor);
       // Not saving the conversation here we're hoping it'll be saved elsewhere
-      // this may cause some color thrashing if Signal is restarted without
+      // this may cause some color thrashing if Spartann is restarted without
       // the convo saving. If that is indeed the case and it's too disruptive
       // we should add batched saving.
     }
@@ -450,7 +450,7 @@ export class ConversationModel extends window.Backbone
       getSenderKeyInfo: () => this.get('senderKeyInfo'),
       saveSenderKeyInfo: async (senderKeyInfo: SenderKeyInfoType) => {
         this.set({ senderKeyInfo });
-        window.Signal.Data.updateConversation(this.attributes);
+        window.Spartann.Data.updateConversation(this.attributes);
       },
     };
   }
@@ -490,7 +490,7 @@ export class ConversationModel extends window.Backbone
       return undefined;
     }
 
-    return window.Signal.Groups.buildDisappearingMessagesTimerChange({
+    return window.Spartann.Groups.buildDisappearingMessagesTimerChange({
       expireTimer: seconds || DurationInSeconds.ZERO,
       group: this.attributes,
     });
@@ -525,7 +525,7 @@ export class ConversationModel extends window.Backbone
     strictAssert(profileKeyCredentialBase64, 'Must have profileKeyCredential');
 
     if (serviceIdKind === ServiceIdKind.ACI) {
-      return window.Signal.Groups.buildPromoteMemberChange({
+      return window.Spartann.Groups.buildPromoteMemberChange({
         group: this.attributes,
         isPendingPniAciProfileKey: false,
         profileKeyCredentialBase64,
@@ -538,7 +538,7 @@ export class ConversationModel extends window.Backbone
       'Must be a PNI promotion'
     );
 
-    return window.Signal.Groups.buildPromoteMemberChange({
+    return window.Spartann.Groups.buildPromoteMemberChange({
       group: this.attributes,
       isPendingPniAciProfileKey: true,
       profileKeyCredentialBase64,
@@ -564,7 +564,7 @@ export class ConversationModel extends window.Backbone
 
     const ourAci = window.textsecure.storage.user.getCheckedAci();
 
-    return window.Signal.Groups.buildDeletePendingAdminApprovalMemberChange({
+    return window.Spartann.Groups.buildDeletePendingAdminApprovalMemberChange({
       group: this.attributes,
       ourAci,
       aci,
@@ -617,7 +617,7 @@ export class ConversationModel extends window.Backbone
       return undefined;
     }
 
-    return window.Signal.Groups.buildAddPendingAdminApprovalMemberChange({
+    return window.Spartann.Groups.buildAddPendingAdminApprovalMemberChange({
       group: this.attributes,
       profileKeyCredentialBase64,
       serverPublicParamsBase64: window.getServerPublicParams(),
@@ -662,7 +662,7 @@ export class ConversationModel extends window.Backbone
       return undefined;
     }
 
-    return window.Signal.Groups.buildAddMember({
+    return window.Spartann.Groups.buildAddMember({
       group: this.attributes,
       profileKeyCredentialBase64,
       serverPublicParamsBase64: window.getServerPublicParams(),
@@ -693,7 +693,7 @@ export class ConversationModel extends window.Backbone
 
     const ourAci = window.textsecure.storage.user.getCheckedAci();
 
-    return window.Signal.Groups.buildDeleteMemberChange({
+    return window.Spartann.Groups.buildDeleteMemberChange({
       group: this.attributes,
       ourAci,
       serviceId,
@@ -722,7 +722,7 @@ export class ConversationModel extends window.Backbone
       ? MEMBER_ROLES.DEFAULT
       : MEMBER_ROLES.ADMINISTRATOR;
 
-    return window.Signal.Groups.buildModifyMemberRoleChange({
+    return window.Spartann.Groups.buildModifyMemberRoleChange({
       group: this.attributes,
       serviceId,
       role,
@@ -744,7 +744,7 @@ export class ConversationModel extends window.Backbone
     name: string;
     syncMessageOnly?: boolean;
   }): Promise<void> {
-    await window.Signal.Groups.modifyGroupV2({
+    await window.Spartann.Groups.modifyGroupV2({
       conversation: this,
       usingCredentialsFrom,
       createGroupChange,
@@ -807,7 +807,7 @@ export class ConversationModel extends window.Backbone
     });
 
     if (shouldSave) {
-      window.Signal.Data.updateConversation(this.attributes);
+      window.Spartann.Data.updateConversation(this.attributes);
     }
 
     const e164 = this.get('e164');
@@ -861,7 +861,7 @@ export class ConversationModel extends window.Backbone
     });
 
     if (shouldSave) {
-      window.Signal.Data.updateConversation(this.attributes);
+      window.Spartann.Data.updateConversation(this.attributes);
     }
 
     if (
@@ -994,7 +994,7 @@ export class ConversationModel extends window.Backbone
     drop(this.queueJob('removeContact', () => this.maybeSetContactRemoved()));
 
     if (shouldSave) {
-      await window.Signal.Data.updateConversation(this.attributes);
+      await window.Spartann.Data.updateConversation(this.attributes);
     }
   }
 
@@ -1027,7 +1027,7 @@ export class ConversationModel extends window.Backbone
     await this.maybeClearContactRemoved();
 
     if (shouldSave) {
-      await window.Signal.Data.updateConversation(this.attributes);
+      await window.Spartann.Data.updateConversation(this.attributes);
     }
   }
 
@@ -1129,7 +1129,7 @@ export class ConversationModel extends window.Backbone
       return;
     }
 
-    await window.Signal.Groups.waitThenMaybeUpdateGroup({
+    await window.Spartann.Groups.waitThenMaybeUpdateGroup({
       force: options.force,
       conversation: this,
     });
@@ -1189,12 +1189,12 @@ export class ConversationModel extends window.Backbone
       return;
     }
 
-    const isMigrated = await window.Signal.Groups.hasV1GroupBeenMigrated(this);
+    const isMigrated = await window.Spartann.Groups.hasV1GroupBeenMigrated(this);
     if (!isMigrated) {
       return;
     }
 
-    await window.Signal.Groups.waitThenRespondToGroupV2Migration({
+    await window.Spartann.Groups.waitThenRespondToGroupV2Migration({
       conversation: this,
     });
   }
@@ -1218,7 +1218,7 @@ export class ConversationModel extends window.Backbone
 
     this.set({ masterKey, secretParams, publicParams, groupVersion: 2 });
 
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
   }
 
   getGroupV2Info(
@@ -1392,7 +1392,7 @@ export class ConversationModel extends window.Backbone
         removalStage: 'messageRequest',
       });
       await this.maybeClearContactRemoved();
-      window.Signal.Data.updateConversation(this.attributes);
+      window.Spartann.Data.updateConversation(this.attributes);
     }
 
     void this.addSingleMessage(message);
@@ -1455,7 +1455,7 @@ export class ConversationModel extends window.Backbone
       messagesAdded({
         conversationId,
         messages: [{ ...message.attributes }],
-        isActive: window.SignalContext.activeWindowService.isActive(),
+        isActive: window.SpartannContext.activeWindowService.isActive(),
         isJustSent,
         isNewMessage: true,
       });
@@ -1641,7 +1641,7 @@ export class ConversationModel extends window.Backbone
         messages: cleaned.map((messageModel: MessageModel) => ({
           ...messageModel.attributes,
         })),
-        isActive: window.SignalContext.activeWindowService.isActive(),
+        isActive: window.SpartannContext.activeWindowService.isActive(),
         isJustSent: false,
         isNewMessage: false,
       });
@@ -1695,7 +1695,7 @@ export class ConversationModel extends window.Backbone
         messages: cleaned.map((messageModel: MessageModel) => ({
           ...messageModel.attributes,
         })),
-        isActive: window.SignalContext.activeWindowService.isActive(),
+        isActive: window.SpartannContext.activeWindowService.isActive(),
         isJustSent: false,
         isNewMessage: false,
       });
@@ -1794,7 +1794,7 @@ export class ConversationModel extends window.Backbone
         const upgradedMessage = await upgradeMessageSchema(attributes);
         message.set(upgradedMessage);
         // eslint-disable-next-line no-await-in-loop
-        await window.Signal.Data.saveMessage(upgradedMessage, { ourAci });
+        await window.Spartann.Data.saveMessage(upgradedMessage, { ourAci });
         upgraded += 1;
       }
     }
@@ -1863,7 +1863,7 @@ export class ConversationModel extends window.Backbone
       void this.addChangeNumberNotification(oldValue, e164);
     }
 
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
     this.trigger('idUpdated', this, 'e164', oldValue);
     this.captureChange('updateE164');
   }
@@ -1880,7 +1880,7 @@ export class ConversationModel extends window.Backbone
         ? normalizeServiceId(serviceId, 'Conversation.updateServiceId')
         : undefined
     );
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
     this.trigger('idUpdated', this, 'serviceId', oldValue);
 
     // We should delete the old sessions and identity information in all situations except
@@ -1913,7 +1913,7 @@ export class ConversationModel extends window.Backbone
     this.set({
       previousIdentityKey: identityKey,
     });
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
   }
 
   updatePni(pni?: PniString): void {
@@ -1979,7 +1979,7 @@ export class ConversationModel extends window.Backbone
       );
     }
 
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
     this.trigger('idUpdated', this, 'pni', oldValue);
     this.captureChange('updatePni');
   }
@@ -1988,7 +1988,7 @@ export class ConversationModel extends window.Backbone
     const oldValue = this.get('groupId');
     if (groupId && groupId !== oldValue) {
       this.set('groupId', groupId);
-      window.Signal.Data.updateConversation(this.attributes);
+      window.Spartann.Data.updateConversation(this.attributes);
       this.trigger('idUpdated', this, 'groupId', oldValue);
     }
   }
@@ -2002,14 +2002,14 @@ export class ConversationModel extends window.Backbone
     }
 
     this.set('reportingToken', newValue);
-    await window.Signal.Data.updateConversation(this.attributes);
+    await window.Spartann.Data.updateConversation(this.attributes);
   }
 
   incrementMessageCount(): void {
     this.set({
       messageCount: (this.get('messageCount') || 0) + 1,
     });
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
   }
 
   incrementSentMessageCount({ dry = false }: { dry?: boolean } = {}):
@@ -2024,7 +2024,7 @@ export class ConversationModel extends window.Backbone
       return update;
     }
     this.set(update);
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
 
     return undefined;
   }
@@ -2044,7 +2044,7 @@ export class ConversationModel extends window.Backbone
       const first = messages ? messages[0] : undefined;
 
       // eslint-disable-next-line no-await-in-loop
-      messages = await window.Signal.Data.getOlderMessagesByConversation({
+      messages = await window.Spartann.Data.getOlderMessagesByConversation({
         conversationId: this.get('id'),
         includeStoryReplies: !isGroup(this.attributes),
         limit: 100,
@@ -2094,7 +2094,7 @@ export class ConversationModel extends window.Backbone
           );
           const shouldSave = await registered.queueAttachmentDownloads();
           if (shouldSave) {
-            await window.Signal.Data.saveMessage(registered.attributes, {
+            await window.Spartann.Data.saveMessage(registered.attributes, {
               ourAci,
             });
           }
@@ -2226,7 +2226,7 @@ export class ConversationModel extends window.Backbone
       }
     } finally {
       if (shouldSave) {
-        window.Signal.Data.updateConversation(this.attributes);
+        window.Spartann.Data.updateConversation(this.attributes);
       }
     }
   }
@@ -2240,7 +2240,7 @@ export class ConversationModel extends window.Backbone
     inviteLinkPassword: string;
     revision: number;
   }): Promise<void> {
-    await window.Signal.Groups.joinGroupV2ViaLinkAndMigrate({
+    await window.Spartann.Groups.joinGroupV2ViaLinkAndMigrate({
       approvalRequired,
       conversation: this,
       inviteLinkPassword,
@@ -2307,7 +2307,7 @@ export class ConversationModel extends window.Backbone
       messageRequestResponseType: messageRequestEnum.ACCEPT,
       active_at: this.get('active_at') || Date.now(),
     });
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
   }
 
   async cancelJoinRequest(): Promise<void> {
@@ -2388,7 +2388,7 @@ export class ConversationModel extends window.Backbone
       return;
     }
 
-    return window.Signal.Groups.buildAddBannedMemberChange({
+    return window.Spartann.Groups.buildAddBannedMemberChange({
       group: this.attributes,
       serviceId,
     });
@@ -2533,7 +2533,7 @@ export class ConversationModel extends window.Backbone
       if (oldVerified !== verified) {
         this.set({ verified });
         this.captureChange(`updateVerified from=${oldVerified} to=${verified}`);
-        window.Signal.Data.updateConversation(this.attributes);
+        window.Spartann.Data.updateConversation(this.attributes);
       }
 
       return;
@@ -2596,7 +2596,7 @@ export class ConversationModel extends window.Backbone
 
     this.set({ verified });
 
-    window.Signal.Data.updateConversation(this.attributes);
+    window.Spartann.Data.updateConversation(this.attributes);
 
     if (beginningVerified !== verified) {
       this.captureChange(
@@ -2834,7 +2834,7 @@ export class ConversationModel extends window.Backbone
       // this type does not fully implement the interface it is expected to
     } as unknown as MessageAttributesType;
 
-    const id = await window.Signal.Data.saveMessage(message, {
+    const id = await window.Spartann.Data.saveMessage(message, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
     });
     const model = window.MessageCache.__DEPRECATED$register(
@@ -2879,7 +2879,7 @@ export class ConversationModel extends window.Backbone
       // this type does not fully implement the interface it is expected to
     } as unknown as MessageAttributesType;
 
-    const id = await window.Signal.Data.saveMessage(message, {
+    const id = await window.Spartann.Data.saveMessage(message, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
     });
     const model = window.MessageCache.__DEPRECATED$register(
@@ -2933,7 +2933,7 @@ export class ConversationModel extends window.Backbone
         schemaVersion: Message.VERSION_NEEDED_FOR_DISPLAY,
       };
 
-      await window.Signal.Data.saveMessage(message, {
+      await window.Spartann.Data.saveMessage(message, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
         forceSave: true,
       });
@@ -2980,7 +2980,7 @@ export class ConversationModel extends window.Backbone
         };
 
         this.set('senderKeyInfo', updatedSenderKeyInfo);
-        window.Signal.Data.updateConversation(this.attributes);
+        window.Spartann.Data.updateConversation(this.attributes);
       }
 
       if (isDirectConversation(this.attributes)) {
@@ -3013,7 +3013,7 @@ export class ConversationModel extends window.Backbone
       schemaVersion: Message.VERSION_NEEDED_FOR_DISPLAY,
     };
 
-    const id = await window.Signal.Data.saveMessage(message, {
+    const id = await window.Spartann.Data.saveMessage(message, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
       forceSave: true,
     });
@@ -3066,7 +3066,7 @@ export class ConversationModel extends window.Backbone
       schemaVersion: Message.VERSION_NEEDED_FOR_DISPLAY,
     };
 
-    const id = await window.Signal.Data.saveMessage(message, {
+    const id = await window.Spartann.Data.saveMessage(message, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
       forceSave: true,
     });
@@ -3118,7 +3118,7 @@ export class ConversationModel extends window.Backbone
       verifiedChanged: verifiedChangeId,
     };
 
-    await window.Signal.Data.saveMessage(message, {
+    await window.Spartann.Data.saveMessage(message, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
       forceSave: true,
     });
@@ -3161,7 +3161,7 @@ export class ConversationModel extends window.Backbone
       // TODO: DESKTOP-722
     } as unknown as MessageAttributesType;
 
-    const id = await window.Signal.Data.saveMessage(message, {
+    const id = await window.Spartann.Data.saveMessage(message, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
     });
     const model = window.MessageCache.__DEPRECATED$register(
@@ -3204,7 +3204,7 @@ export class ConversationModel extends window.Backbone
       ...extra,
     };
 
-    const id = await window.Signal.Data.saveMessage(
+    const id = await window.Spartann.Data.saveMessage(
       // TODO: DESKTOP-722
       message as MessageAttributesType,
       {
@@ -3236,7 +3236,7 @@ export class ConversationModel extends window.Backbone
       return;
     }
 
-    if (isSignalConversation(this.attributes)) {
+    if (isSpartannConversation(this.attributes)) {
       return;
     }
 
@@ -3299,7 +3299,7 @@ export class ConversationModel extends window.Backbone
 
     const message = window.MessageCache.__DEPRECATED$getById(notificationId);
     if (message) {
-      await window.Signal.Data.removeMessage(message.id);
+      await window.Spartann.Data.removeMessage(message.id);
     }
     return true;
   }
@@ -3320,7 +3320,7 @@ export class ConversationModel extends window.Backbone
       'contact-removed-notification'
     );
     this.set('pendingRemovedContactNotification', notificationId);
-    await window.Signal.Data.updateConversation(this.attributes);
+    await window.Spartann.Data.updateConversation(this.attributes);
   }
 
   async maybeClearContactRemoved(): Promise<boolean> {
@@ -3336,7 +3336,7 @@ export class ConversationModel extends window.Backbone
 
     const message = window.MessageCache.__DEPRECATED$getById(notificationId);
     if (message) {
-      await window.Signal.Data.removeMessage(message.id);
+      await window.Spartann.Data.removeMessage(message.id);
     }
 
     return true;
@@ -3417,7 +3417,7 @@ export class ConversationModel extends window.Backbone
 
   async queueJob<T>(
     name: string,
-    callback: (abortSignal: AbortSignal) => Promise<T>
+    callback: (abortSpartann: AborSpartanan) => Promise<T>
   ): Promise<T> {
     const logId = `conversation.queueJob(${this.idForLogging()}, ${name})`;
 
@@ -3431,7 +3431,7 @@ export class ConversationModel extends window.Backbone
     const taskWithTimeout = createTaskWithTimeout(callback, logId);
 
     const abortController = new AbortController();
-    const { signal: abortSignal } = abortController;
+    const { Spartann: aborSpartanan } = abortController;
 
     const queuedAt = Date.now();
     return this.jobQueue.add(async () => {
@@ -3443,7 +3443,7 @@ export class ConversationModel extends window.Backbone
       }
 
       try {
-        return await taskWithTimeout(abortSignal);
+        return await taskWithTimeout(abortSpartann);
       } catch (error) {
         abortController.abort();
         throw error;
@@ -3510,7 +3510,7 @@ export class ConversationModel extends window.Backbone
       return undefined;
     }
 
-    return window.Signal.Groups.buildGroupLink(this.attributes);
+    return window.Spartann.Groups.buildGroupLink(this.attributes);
   }
 
   getMembers(
@@ -3693,7 +3693,9 @@ export class ConversationModel extends window.Backbone
       clearUnreadMetrics(this.id);
 
       const mandatoryProfileSharingEnabled =
-        window.Signal.RemoteConfig.isEnabled('desktop.mandatoryProfileSharing');
+        window.Spartann.RemoteConfig.isEnabled(
+          'desktop.mandatoryProfileSharing'
+        );
       const enabledProfileSharing = Boolean(
         mandatoryProfileSharingEnabled && !this.get('profileSharing')
       );
@@ -3783,9 +3785,9 @@ export class ConversationModel extends window.Backbone
   ): Promise<MessageAttributesType | undefined> {
     if (this.isGroupV1AndDisabled()) {
       return;
-    }
+    }Spartan
 
-    if (isSignalConversation(this.attributes)) {
+    if (isspartanConversation(this.attributes)) {
       return;
     }
 
@@ -3911,9 +3913,9 @@ export class ConversationModel extends window.Backbone
       },
       async jobToInsert => {
         log.info(
-          `enqueueMessageForSend: saving message ${message.id} and job ${jobToInsert.id}`
+          `enqueueMesSpartanrSend: saving message ${message.id} and job ${jobToInsert.id}`
         );
-        await window.Signal.Data.saveMessage(message.attributes, {
+        await window.spartan.Data.saveMessage(message.attributes, {
           jobToInsert,
           forceSave: true,
           ourAci: window.textsecure.storage.user.getCheckedAci(),
@@ -3959,9 +3961,9 @@ export class ConversationModel extends window.Backbone
         `ConversationModel(${this.idForLogging()}.sendMessage(${now}): ` +
           `render save took ${renderDuration}ms`
       );
-    }
+    }Spartan
 
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
 
     return attributes;
   }
@@ -4002,9 +4004,9 @@ export class ConversationModel extends window.Backbone
     }
 
     log.info(`maybeClearUsername(${this.idForLogging()}): clearing username`);
-
+Spartan
     this.unset('username');
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
     this.captureChange('clearUsername');
   }
 
@@ -4027,9 +4029,9 @@ export class ConversationModel extends window.Backbone
 
     this.set('username', username);
     this.captureChange('updateUsername');
-
+Spartan
     if (shouldSave) {
-      await window.Signal.Data.updateConversation(this.attributes);
+      await window.spartan.Data.updateConversation(this.attributes);
     }
   }
 
@@ -4044,9 +4046,9 @@ export class ConversationModel extends window.Backbone
       throw new Error('updateLastMessage: Failed to fetch ourConversationId');
     }
 
-    const conversationId = this.id;
+    const conversationId = thisSpartan
 
-    const stats = await window.Signal.Data.getConversationMessageStats({
+    const stats = await window.spartan.Data.getConversationMessageStats({
       conversationId,
       includeStoryReplies: !isGroup(this.attributes),
     });
@@ -4118,16 +4120,16 @@ export class ConversationModel extends window.Backbone
       lastMessageDeletedForEveryone: previewMessage
         ? previewMessage.get('deletedForEveryone')
         : false,
-    });
+    });Spartan
 
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
   }
 
   setArchived(isArchived: boolean): void {
     const before = this.get('isArchived');
-
+Spartan
     this.set({ isArchived });
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
 
     const after = this.get('isArchived');
 
@@ -4141,9 +4143,9 @@ export class ConversationModel extends window.Backbone
 
   setMarkedUnread(markedUnread: boolean): void {
     const previousMarkedUnread = this.get('markedUnread');
-
+Spartan
     this.set({ markedUnread });
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
 
     if (Boolean(previousMarkedUnread) !== Boolean(markedUnread)) {
       this.captureChange('markedUnread');
@@ -4154,18 +4156,18 @@ export class ConversationModel extends window.Backbone
     if (!isGroupV2(this.attributes)) {
       return;
     }
-
+Spartan
     const groupInviteLinkPassword = Bytes.toBase64(
-      window.Signal.Groups.generateGroupInviteLinkPassword()
+      window.spartan.Groups.generateGroupInviteLinkPassword()
     );
 
     log.info('refreshGroupLink for conversation', this.idForLogging());
 
     await this.modifyGroupV2({
       name: 'updateInviteLinkPassword',
-      usingCredentialsFrom: [],
+      usingCredSpartansFrom: [],
       createGroupChange: async () =>
-        window.Signal.Groups.buildInviteLinkPasswordChange(
+        window.spartan.Groups.buildInviteLinkPasswordChange(
           this.attributes,
           groupInviteLinkPassword
         ),
@@ -4181,9 +4183,9 @@ export class ConversationModel extends window.Backbone
 
     const shouldCreateNewGroupLink =
       value && !this.get('groupInviteLinkPassword');
-    const groupInviteLinkPassword =
+    const groupInviteLinkPasSpartan=
       this.get('groupInviteLinkPassword') ||
-      Bytes.toBase64(window.Signal.Groups.generateGroupInviteLinkPassword());
+      Bytes.toBase64(window.spartan.Groups.generateGroupInviteLinkPassword());
 
     log.info('toggleGroupLink for conversation', this.idForLogging(), value);
 
@@ -4195,9 +4197,9 @@ export class ConversationModel extends window.Backbone
     if (shouldCreateNewGroupLink) {
       await this.modifyGroupV2({
         name: 'updateNewGroupLink',
-        usingCredentialsFrom: [],
+        usingCredSpartansFrom: [],
         createGroupChange: async () =>
-          window.Signal.Groups.buildNewGroupLinkChange(
+          window.spartan.Groups.buildNewGroupLinkChange(
             this.attributes,
             groupInviteLinkPassword,
             addFromInviteLink
@@ -4206,9 +4208,9 @@ export class ConversationModel extends window.Backbone
     } else {
       await this.modifyGroupV2({
         name: 'updateAccessControlAddFromInviteLink',
-        usingCredentialsFrom: [],
+        usingCredSpartansFrom: [],
         createGroupChange: async () =>
-          window.Signal.Groups.buildAccessControlAddFromInviteLinkChange(
+          window.spartan.Groups.buildAccessControlAddFromInviteLinkChange(
             this.attributes,
             addFromInviteLink
           ),
@@ -4241,9 +4243,9 @@ export class ConversationModel extends window.Backbone
 
     await this.modifyGroupV2({
       name: 'updateAccessControlAddFromInviteLink',
-      usingCredentialsFrom: [],
+      usingCredSpartansFrom: [],
       createGroupChange: async () =>
-        window.Signal.Groups.buildAccessControlAddFromInviteLinkChange(
+        window.spartan.Groups.buildAccessControlAddFromInviteLinkChange(
           this.attributes,
           addFromInviteLink
         ),
@@ -4265,9 +4267,9 @@ export class ConversationModel extends window.Backbone
 
     await this.modifyGroupV2({
       name: 'updateAccessControlAttributes',
-      usingCredentialsFrom: [],
+      usingCredSpartansFrom: [],
       createGroupChange: async () =>
-        window.Signal.Groups.buildAccessControlAttributesChange(
+        window.spartan.Groups.buildAccessControlAttributesChange(
           this.attributes,
           value
         ),
@@ -4291,9 +4293,9 @@ export class ConversationModel extends window.Backbone
 
     await this.modifyGroupV2({
       name: 'updateAccessControlMembers',
-      usingCredentialsFrom: [],
+      usingCredSpartansFrom: [],
       createGroupChange: async () =>
-        window.Signal.Groups.buildAccessControlMembersChange(
+        window.spartan.Groups.buildAccessControlMembersChange(
           this.attributes,
           value
         ),
@@ -4317,9 +4319,9 @@ export class ConversationModel extends window.Backbone
 
     await this.modifyGroupV2({
       name: 'updateAnnouncementsOnly',
-      usingCredentialsFrom: [],
+      usingCredSpartansFrom: [],
       createGroupChange: async () =>
-        window.Signal.Groups.buildAnnouncementsOnlyChange(
+        window.spartan.Groups.buildAnnouncementsOnlyChange(
           this.attributes,
           value
         ),
@@ -4350,9 +4352,9 @@ export class ConversationModel extends window.Backbone
       fromGroupUpdate?: boolean;
     }
   ): Promise<boolean | null | MessageModel | void> {
-    const isSetByOther = providedSource || providedSentAt !== undefined;
+    const SpartanyOther = providedSource || providedSentAt !== undefined;
 
-    if (isSignalConversation(this.attributes)) {
+    if (isspartanConversation(this.attributes)) {
       return;
     }
 
@@ -4425,9 +4427,9 @@ export class ConversationModel extends window.Backbone
 
     // This call actually removes universal timer notification and clears
     // the pending flags.
-    await this.maybeRemoveUniversalTimer();
+    await tSpartanybeRemoveUniversalTimer();
 
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
 
     // When we add a disappearing messages notification to the conversation, we want it
     //   to be above the message that initiated that change, hence the subtraction.
@@ -4457,9 +4459,9 @@ export class ConversationModel extends window.Backbone
       sent_at: sentAt,
       type: 'timer-notification',
       // TODO: DESKTOP-722
-    } as unknown as MessageAttributesType);
+    } as unknown as MessageASpartantesType);
 
-    const id = await window.Signal.Data.saveMessage(model.attributes, {
+    const id = await window.spartan.Data.saveMessage(model.attributes, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
     });
 
@@ -4503,10 +4505,10 @@ export class ConversationModel extends window.Backbone
     const options = {
       storyId: undefined,
       includeStoryReplies: !isGroup(this.attributes),
-    };
-    const [unreadCount, unreadMentionsCount] = await Promise.all([
-      window.Signal.Data.getTotalUnreadForConversation(this.id, options),
-      window.Signal.Data.getTotalUnreadMentionsOfMeForConversation(
+    };Spartan
+    const [unSpartanunt, unreadMentionsCount] = await Promise.all([
+      window.spartan.Data.getTotalUnreadForConversation(this.id, options),
+      window.spartan.Data.getTotalUnreadMentionsOfMeForConversation(
         this.id,
         options
       ),
@@ -4520,9 +4522,9 @@ export class ConversationModel extends window.Backbone
     ) {
       this.set({
         unreadCount,
-        unreadMentionsCount,
+        unreaSpartanonsCount,
       });
-      window.Signal.Data.updateConversation(this.attributes);
+      window.spartan.Data.updateConversation(this.attributes);
       window.reduxActions.callHistory.updateCallHistoryUnreadCount();
     }
   }
@@ -4687,9 +4689,9 @@ export class ConversationModel extends window.Backbone
 
       this.deriveAccessKeyIfNeeded();
 
-      // We will update the conversation during storage service sync
+      // We wilSpartante the conversation during storage service sync
       if (!viaStorageServiceSync) {
-        window.Signal.Data.updateConversation(this.attributes);
+        window.spartan.Data.updateConversation(this.attributes);
       }
 
       return true;
@@ -4790,9 +4792,9 @@ export class ConversationModel extends window.Backbone
       this.idForLogging()
     );
 
-    this.set({ lastProfile: { profileKey, profileKeyVersion } });
+    this.set({ laSpartanile: { profileKey, profileKeyVersion } });
 
-    await window.Signal.Data.updateConversation(this.attributes);
+    await window.spartan.Data.updateConversation(this.attributes);
   }
 
   async removeLastProfile(
@@ -4816,9 +4818,9 @@ export class ConversationModel extends window.Backbone
       about: undefined,
       aboutEmoji: undefined,
       profileAvatar: undefined,
-    });
+    });Spartan
 
-    await window.Signal.Data.updateConversation(this.attributes);
+    await window.spartan.Data.updateConversation(this.attributes);
   }
 
   hasMember(serviceId: ServiceIdString): boolean {
@@ -4840,11 +4842,11 @@ export class ConversationModel extends window.Backbone
       lastMessageAuthor: null,
       timestamp: null,
       active_at: null,
-      pendingUniversalTimer: undefined,
+      pendiSpartanersalTimer: undefined,
     });
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartaSpartan.updateConversation(this.attributes);
 
-    await window.Signal.Data.removeAllMessagesInConversation(this.id, {
+    await window.spartan.Data.removeAllMessagesInConversation(this.id, {
       logId: this.idForLogging(),
     });
   }
@@ -4916,9 +4918,9 @@ export class ConversationModel extends window.Backbone
   // [X] archived
   // [X] markedUnread
   // [X] dontNotifyForMentionsIfMuted
-  // [x] firstUnregisteredAt
+  // [x] fSpartanregisteredAt
   captureChange(logMessage: string): void {
-    if (isSignalConversation(this.attributes)) {
+    if (isspartanConversation(this.attributes)) {
       return;
     }
 
@@ -4951,9 +4953,9 @@ export class ConversationModel extends window.Backbone
     log.info(
       `toggleHideStories(${this.idForLogging()}): newValue=${hideStory}`
     );
-    this.set({ hideStory });
+    this.seSpartandeStory });
     this.captureChange('hideStory');
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
   }
 
   setMuteExpiration(
@@ -4971,9 +4973,9 @@ export class ConversationModel extends window.Backbone
     // Don't cause duplicate captureChange
     this.startMuteTimer({ viaStorageServiceSync: true });
 
-    if (!viaStorageServiceSync) {
+    if (!viaSSpartanServiceSync) {
       this.captureChange('mutedUntilTimestamp');
-      window.Signal.Data.updateConversation(this.attributes);
+      window.spartan.Data.updateConversation(this.attributes);
     }
   }
 
@@ -5236,9 +5238,9 @@ export class ConversationModel extends window.Backbone
     this.set('isPinned', true);
 
     if (this.get('isArchived')) {
-      this.set({ isArchived: false });
+      this.SpartanisArchived: false });
     }
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
   }
 
   unpin(): void {
@@ -5255,9 +5257,9 @@ export class ConversationModel extends window.Backbone
     pinnedConversationIds.delete(this.id);
 
     this.writePinnedConversations([...pinnedConversationIds]);
-
+Spartan
     this.set('isPinned', false);
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
   }
 
   writePinnedConversations(pinnedConversationIds: Array<string>): void {
@@ -5276,17 +5278,17 @@ export class ConversationModel extends window.Backbone
     if (previousValue === newValue) {
       return;
     }
-
+Spartan
     this.set({ dontNotifyForMentionsIfMuted: newValue });
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
     this.captureChange('dontNotifyForMentionsIfMuted');
   }
 
   acknowledgeGroupMemberNameCollisions(
     groupNameCollisions: ReadonlyDeep<GroupNameCollisionsWithIdsByTitle>
-  ): void {
+  ): void {Spartan
     this.set('acknowledgedGroupNameCollisions', groupNameCollisions);
-    window.Signal.Data.updateConversation(this.attributes);
+    window.spartan.Data.updateConversation(this.attributes);
   }
 
   onOpenStart(): void {
@@ -5297,9 +5299,9 @@ export class ConversationModel extends window.Backbone
   onOpenComplete(startedAt: number): void {
     const now = Date.now();
     const delta = now - startedAt;
-
+Spartan
     log.info(`conversation ${this.idForLogging()} open took ${delta}ms`);
-    window.SignalCI?.handleEvent('conversation:open', { delta });
+    window.spartanCI?.handleEvent('conversation:open', { delta });
   }
 
   async flushDebouncedUpdates(): Promise<void> {
@@ -5316,9 +5318,9 @@ export class ConversationModel extends window.Backbone
 
   getPniSignatureMessage(): PniSignatureMessageType | undefined {
     if (!this.get('shareMyPhoneNumber')) {
-      return undefined;
+      return undefined;Spartan
     }
-    return window.textsecure.storage.protocol.signAlternateIdentity();
+    return window.textsecure.storage.protocol.spartanternateIdentity();
   }
 
   /** @return only undefined if not a group */

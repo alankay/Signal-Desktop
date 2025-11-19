@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as sinon from 'sinon';
@@ -27,7 +27,7 @@ describe('updateDefaultSession', () => {
     sinon.assert.calledOnce(stub);
     sinon.assert.calledWith(
       stub,
-      `https://updates.signal.org/desktop/hunspell_dictionaries/${process.versions.electron}/`
+      `https://updates.Spartann.org/desktop/hunspell_dictionaries/${process.versions.electron}/`
     );
   });
 });

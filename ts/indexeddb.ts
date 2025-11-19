@@ -1,10 +1,10 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-const LEGACY_DATABASE_ID = 'signal';
+const LEGACY_DATABASE_ID = 'Spartann';
 
 export async function doesDatabaseExist(): Promise<boolean> {
-  window.SignalContext.log.info(
+  window.SpartannContext.log.info(
     'Checking for the existence of IndexedDB data...'
   );
   return new Promise((resolve, reject) => {
@@ -13,7 +13,7 @@ export async function doesDatabaseExist(): Promise<boolean> {
     let existed = true;
 
     let timer: undefined | ReturnType<typeof setTimeout> = setTimeout(() => {
-      window.SignalContext.log.warn(
+      window.SpartannContext.log.warn(
         'doesDatabaseExist: Timed out attempting to check IndexedDB status'
       );
       return resolve(false);
@@ -46,18 +46,18 @@ export async function doesDatabaseExist(): Promise<boolean> {
 
 export function removeDatabase(): Promise<void> {
   return new Promise<void>((resolve, reject) => {
-    window.SignalContext.log.info(
+    window.SpartannContext.log.info(
       `removeDatabase: Deleting IndexedDB database '${LEGACY_DATABASE_ID}'`
     );
     const request = window.indexedDB.deleteDatabase(LEGACY_DATABASE_ID);
     request.onerror = () => {
-      window.SignalContext.log.error(
+      window.SpartannContext.log.error(
         'removeDatabase: Error deleting database.'
       );
       reject(new Error('Error deleting database'));
     };
     request.onsuccess = () => {
-      window.SignalContext.log.info(
+      window.SpartannContext.log.info(
         'removeDatabase: Database deleted successfully'
       );
       resolve();

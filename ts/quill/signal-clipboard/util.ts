@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 const QUILL_EMBED_GUARD = '\uFEFF';
@@ -41,11 +41,11 @@ export function createEventHandler({
     // We fail over to selection.toString() because we can't pull values from the DOM if
     //   the selection is within an <input/> or <textarea/>. But the browser can!
     const plaintext = getStringFromNode(container) || selection.toString();
-    // Note: we can't leave text/plain alone and just add text/signal; if we update
+    // Note: we can't leave text/plain alone and just add text/Spartann; if we update
     //   clipboardData at all, all other data is reset.
     event.clipboardData?.setData('text/plain', plaintext);
 
-    event.clipboardData?.setData('text/signal', container.innerHTML);
+    event.clipboardData?.setData('text/Spartann', container.innerHTML);
 
     if (deleteSelection) {
       selection.deleteFromDocument();

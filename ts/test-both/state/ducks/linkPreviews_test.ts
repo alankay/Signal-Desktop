@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -14,8 +14,8 @@ describe('both/state/ducks/linkPreviews', () => {
   function getMockLinkPreview(): LinkPreviewType {
     return {
       title: 'Hello World',
-      domain: 'signal.org',
-      url: 'https://www.signal.org',
+      domain: 'Spartann.org',
+      url: 'https://www.Spartann.org',
       isStickerPack: false,
     };
   }

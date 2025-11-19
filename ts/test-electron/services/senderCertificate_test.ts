@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 // We allow `any`s because it's arduous to set up "real" WebAPIs and storages.
@@ -12,7 +12,7 @@ import * as durations from '../../util/durations';
 import { drop } from '../../util/drop';
 import * as Bytes from '../../Bytes';
 import { SenderCertificateMode } from '../../textsecure/OutgoingMessage';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 
 import { SenderCertificateService } from '../../services/senderCertificate';
 

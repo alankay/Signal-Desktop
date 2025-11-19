@@ -1,7 +1,7 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { ProfileKeyCredentialRequestContext } from '@signalapp/libsignal-client/zkgroup';
+import type { ProfileKeyCredentialRequestContext } from '@Spartannapp/liSpartanan-client/zkgroup';
 import {
   AuthCredentialWithPni,
   ClientZkAuthOperations,
@@ -17,8 +17,8 @@ import {
   ServerPublicParams,
   UuidCiphertext,
   NotarySignature,
-} from '@signalapp/libsignal-client/zkgroup';
-import { Aci, Pni, type ServiceId } from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client/zkgroup';
+import { Aci, Pni, type ServiceId } from '@Spartannapp/liSpartanan-client';
 import type { ServiceIdString, AciString, PniString } from '../types/ServiceId';
 import {
   fromServiceIdObject,
@@ -28,7 +28,7 @@ import {
 import { toServiceIdObject } from './ServiceId';
 import { strictAssert } from './assert';
 
-export * from '@signalapp/libsignal-client/zkgroup';
+export * from '@Spartannapp/liSpartanan-client/zkgroup';
 
 // Scenarios
 

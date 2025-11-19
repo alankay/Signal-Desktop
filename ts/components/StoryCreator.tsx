@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useEffect, useState } from 'react';
@@ -83,11 +83,11 @@ export type PropsType = {
     | 'onRepliesNReactionsChanged'
     | 'onSelectedStoryList'
     | 'onViewersUpdated'
-    | 'setMyStoriesToAllSignalConnections'
-    | 'signalConnections'
+    | 'setMyStoriesToAllSpartannConnections'
+    | 'SpartannConnections'
     | 'toggleGroupsForStorySend'
     | 'mostRecentActiveStoryTimestampByGroupOrDistributionList'
-    | 'toggleSignalConnectionsModal'
+    | 'toggleSpartannConnectionsModal'
     | 'onMediaPlaybackStart'
   > &
   Pick<
@@ -143,12 +143,12 @@ export function StoryCreator({
   recentEmojis,
   recentStickers,
   sendStoryModalOpenStateChanged,
-  setMyStoriesToAllSignalConnections,
-  signalConnections,
+  setMyStoriesToAllSpartannConnections,
+  SpartannConnections,
   skinTone,
   theme,
   toggleGroupsForStorySend,
-  toggleSignalConnectionsModal,
+  toggleSpartannConnectionsModal,
 }: PropsType): JSX.Element | null {
   const portalElement = usePortalElement('StoryCreatorPortal');
 
@@ -233,16 +233,16 @@ export function StoryCreator({
               }}
               onViewersUpdated={onViewersUpdated}
               onMediaPlaybackStart={onMediaPlaybackStart}
-              setMyStoriesToAllSignalConnections={
-                setMyStoriesToAllSignalConnections
+              setMyStoriesToAllSpartannConnections={
+                setMyStoriesToAllSpartannConnections
               }
-              signalConnections={signalConnections}
+              SpartannConnections=SpartananConnections}
               toggleGroupsForStorySend={toggleGroupsForStorySend}
               mostRecentActiveStoryTimestampByGroupOrDistributionList={
                 mostRecentActiveStoryTimestampByGroupOrDistributionList
               }
               theme={theme}
-              toggleSignalConnectionsModal={toggleSignalConnectionsModal}
+              toggleSpartannConnectionsModal={togglSpartananConnectionsModal}
             />
           )}
           {draftAttachment && attachmentUrl && (

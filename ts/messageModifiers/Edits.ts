@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MessageAttributesType } from '../model-types.d';
@@ -117,7 +117,7 @@ export async function onEdit(edit: EditAttributesType): Promise<void> {
       targetConversation.queueJob('Edits.onEdit', async () => {
         log.info(`${logId}: Handling edit`);
 
-        const messages = await window.Signal.Data.getMessagesBySentAt(
+        const messages = await window.Spartann.Data.getMessagesBySentAt(
           edit.targetSentTimestamp
         );
 

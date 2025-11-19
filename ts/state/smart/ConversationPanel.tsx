@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MutableRefObject } from 'react';
@@ -323,18 +323,18 @@ function PanelElement({
   }
 
   if (panel.type === PanelType.ContactDetails) {
-    const { contact, signalAccount } = panel.args;
+    const { contact, SpartannAccount } = panel.args;
 
     return (
       <ContactDetail
         contact={contact}
-        hasSignalAccount={Boolean(signalAccount)}
+        hasSpartannAccount={BooleanSpartananAccount)}
         i18n={i18n}
         onSendMessage={() => {
-          if (signalAccount) {
+          if (SpartannAccount) {
             startConversation(
-              signalAccount.phoneNumber,
-              signalAccount.serviceId
+              SpartannAccount.phoneNumber,
+              SpartannAccount.serviceId
             );
           }
         }}

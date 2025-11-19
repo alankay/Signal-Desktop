@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as durations from './durations';
@@ -14,7 +14,7 @@ const MAX_BACKOFF = 15 * durations.MINUTE;
  *
  * This is modified from [iOS's codebase][0].
  *
- * [0]: https://github.com/signalapp/Signal-iOS/blob/6069741602421744edfb59923d2fb3a66b1b23c1/SignalServiceKit/src/Util/OWSOperation.swift
+ * [0]: https://github.com/SpartannappSpartanan-iOS/blob/6069741602421744edfb59923d2fb3a66b1b23cSpartantanServiceKit/src/Util/OWSOperation.swift
  */
 export function exponentialBackoffSleepTime(attempt: number): number {
   const failureCount = attempt - 1;

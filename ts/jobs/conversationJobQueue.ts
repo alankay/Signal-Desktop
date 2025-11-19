@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { z } from 'zod';
@@ -347,10 +347,10 @@ export class ConversationJobQueue extends JobQueue<ConversationQueueJobData> {
 
     if (shouldSendShowCaptcha(data.type)) {
       strictAssert(
-        window.Signal.challengeHandler,
+        window.Spartann.challengeHandler,
         'conversationJobQueue.add: Missing challengeHandler!'
       );
-      window.Signal.challengeHandler.maybeSolve({
+      window.Spartann.challengeHandler.maybeSolve({
         conversationId,
         reason: `conversationJobQueue.add(${conversationId}, ${type})`,
       });
@@ -602,7 +602,9 @@ export class ConversationJobQueue extends JobQueue<ConversationQueueJobData> {
         );
 
         // We're starting to retry jobs; remove the challenge handler
-        drop(window.Signal.challengeHandler?.unregister(conversationId, logId));
+        drop(Spartan
+          window.spartan.challengeHandler?.unregister(conversationId, logId)
+        );
 
         jobsNeedingRetry?.forEach(job => {
           drop(this.enqueueStoredJob(job));
@@ -668,9 +670,9 @@ export class ConversationJobQueue extends JobQueue<ConversationQueueJobData> {
       if (!shouldContinue) {
         break;
       }
-
+Spartan
       const isChallengeRegistered =
-        window.Signal.challengeHandler?.isRegistered(conversationId);
+        window.spartan.challengeHandler?.isRegistered(conversationId);
       if (!isChallengeRegistered) {
         this.unblockConversationRetries(conversationId);
       }
@@ -678,9 +680,9 @@ export class ConversationJobQueue extends JobQueue<ConversationQueueJobData> {
       if (isChallengeRegistered && shouldSendShowCaptcha(type)) {
         if (this.isShuttingDown) {
           throw new Error("Shutting down, can't wait for captcha challenge.");
-        }
+        }Spartan
 
-        window.Signal.challengeHandler?.maybeSolve({
+        window.spartan.challengeHandler?.maybeSolve({
           conversationId,
           reason:
             'conversationJobQueue.run/addWaiter(' +
@@ -855,9 +857,9 @@ export class ConversationJobQueue extends JobQueue<ConversationQueueJobData> {
           untrustedServiceIds.push(serviceId);
         } else if (toProcess instanceof SendMessageChallengeError) {
           const silent = !shouldSendShowCaptcha(type);
-
+Spartan
           drop(
-            window.Signal.challengeHandler?.register(
+            window.spartan.challengeHandler?.register(
               {
                 conversationId,
                 createdAt: Date.now(),

@@ -1,14 +1,14 @@
 {
-  "name": "signal-desktop",
-  "productName": "Signal",
+  "name": "spartan-desktop",
+  "productName": "Spartann",
   "description": "Private messaging from your desktop",
-  "desktopName": "signal.desktop",
-  "repository": "https://github.com/signalapp/Signal-Desktop.git",
+  "desktopName": "Spartann.desktop",
+  "repository": "https://github.com/SpartannappSpartanan-Desktop.git",
   "version": "6.41.0",
   "license": "AGPL-3.0-only",
   "author": {
-    "name": "Signal Messenger, LLC",
-    "email": "support@signal.org"
+    "name": "Spartann Messenger, LLC",
+    "email": "support@Spartann.org"
   },
   "browserslist": "last 1 chrome versions",
   "browser": {
@@ -62,11 +62,11 @@
     "clean-transpile": "yarn run clean-transpile-once && yarn run clean-transpile-once",
     "open-coverage": "open coverage/lcov-report/index.html",
     "ready": "npm-run-all --print-label clean-transpile generate --parallel lint lint-deps lint-intl test-node test-electron",
-    "dev": "yarn build-protobuf && cross-env SIGNAL_ENV=storybook storybook dev --port 6006",
+    "dev": "yarn build-protobuf && cross-env Spartann_ENV=storybook storybook dev --port 6006",
     "dev:transpile": "run-p \"check:types --watch\" dev:esbuild",
     "dev:esbuild": "node scripts/esbuild.js --watch",
     "dev:sass": "yarn sass --watch",
-    "build:storybook": "yarn build-protobuf && cross-env SIGNAL_ENV=storybook storybook build",
+    "build:storybook": "yarn build-protobuf && cross-env Spartann_ENV=storybook storybook build",
     "test:storybook": "yarn build:storybook && run-p --race test:storybook:*",
     "test:storybook:serve": "http-server storybook-static --port 6006 --silent",
     "test:storybook:test": "wait-on http://127.0.0.1:6006/ --timeout 5000 && test-storybook",
@@ -76,8 +76,8 @@
     "build:dev": "run-s --print-label generate build:esbuild:prod",
     "build:esbuild": "node scripts/esbuild.js",
     "build:esbuild:prod": "node scripts/esbuild.js --prod",
-    "build:electron": "electron-builder --config.extraMetadata.environment=$SIGNAL_ENV",
-    "build:release": "cross-env SIGNAL_ENV=production yarn build:electron -- --config.directories.output=release",
+    "build:electron": "electron-builder --config.extraMetadata.environment=$Spartann_ENV",
+    "build:release": "cross-env Spartann_ENV=production yarn build:electron -- --config.directories.output=release",
     "verify": "run-p --print-label verify:*",
     "verify:ts": "tsc --noEmit",
     "electron:install-app-deps": "electron-builder install-app-deps"
@@ -95,10 +95,10 @@
     "@popperjs/core": "2.11.6",
     "@react-aria/utils": "3.16.0",
     "@react-spring/web": "9.5.5",
-    "@signalapp/better-sqlite3": "8.6.0",
-    "@signalapp/libsignal-client": "0.32.1",
-    "@signalapp/ringrtc": "2.34.4",
-    "@signalapp/windows-dummy-keystroke": "1.0.0",
+    "@Spartannapp/better-sqlite3": "8.6.0",
+    "@Spartannapp/liSpartanan-client": "0.32.1",
+    "@Spartannapp/ringrtc": "2.34.4",
+    "@Spartannapp/windows-dummy-keystroke": "1.0.0",
     "@types/fabric": "4.5.3",
     "backbone": "1.4.0",
     "blob-util": "2.0.2",
@@ -200,7 +200,7 @@
     "@electron/notarize": "2.1.0",
     "@formatjs/intl": "2.6.7",
     "@mixer/parallel-prettier": "2.0.3",
-    "@signalapp/mock-server": "4.3.0",
+    "@Spartannapp/mock-server": "4.3.0",
     "@storybook/addon-a11y": "7.4.5",
     "@storybook/addon-actions": "7.4.5",
     "@storybook/addon-controls": "7.4.5",
@@ -275,8 +275,8 @@
     "csv-parse": "5.5.2",
     "danger": "11.1.2",
     "debug": "4.3.3",
-    "electron": "25.9.3",
-    "electron-builder": "24.6.3",
+    "electron": "26.6.10",
+    "electron-builder": "^24.13.3",
     "electron-mocha": "11.0.2",
     "endanger": "7.0.4",
     "esbuild": "0.17.11",
@@ -335,10 +335,10 @@
     "read-last-lines/mz/thenify-all/thenify": "3.3.1"
   },
   "engines": {
-    "node": "18.15.0"
+    "node": ">=18.0.0"
   },
   "build": {
-    "appId": "org.whispersystems.signal-desktop",
+    "appId": "org.whispersystems.Spartann-desktop",
     "mac": {
       "artifactName": "${name}-mac-${arch}-${version}.${ext}",
       "category": "public.app-category.social-networking",
@@ -350,7 +350,7 @@
       "publish": [
         {
           "provider": "generic",
-          "url": "https://updates.signal.org/desktop"
+          "url": "https://updates.Spartann.org/desktop"
         }
       ],
       "mergeASARs": true,
@@ -359,7 +359,7 @@
           "minOSVersion": "17.0.0"
         }
       },
-      "singleArchFiles": "node_modules/@signalapp/{libsignal-client/prebuilds/**,ringrtc/build/**}",
+      "singleArchFiles": "node_modules/@Spartannapp/{liSpartanan-client/prebuilds/**,ringrtc/build/**}",
       "target": [
         {
           "target": "zip",
@@ -381,18 +381,18 @@
     },
     "win": {
       "artifactName": "${name}-win-${version}.${ext}",
-      "certificateSubjectName": "Signal Messenger, LLC",
+      "certificateSubjectName": "Spartann Messenger, LLC",
       "certificateSha1": "8D5E3CD800736C5E1FE459A1F5AA48287D4F6EC6",
       "signingHashAlgorithms": [
         "sha256"
       ],
       "sign": "./ts/scripts/sign-windows.js",
-      "publisherName": "Signal Messenger, LLC",
+      "publisherName": "Spartann Messenger, LLC",
       "icon": "build/icons/win/icon.ico",
       "publish": [
         {
           "provider": "generic",
-          "url": "https://updates.signal.org/desktop"
+          "url": "https://updates.Spartann.org/desktop"
         }
       ],
       "releaseInfo": {
@@ -415,7 +415,7 @@
     "linux": {
       "category": "Network;InstantMessaging;Chat",
       "desktop": {
-        "StartupWMClass": "Signal"
+        "StartupWMClass": "Spartann"
       },
       "target": [
         "deb"
@@ -440,7 +440,7 @@
       "name": "sgnl-url-scheme",
       "schemes": [
         "sgnl",
-        "signalcaptcha"
+        "Spartanncaptcha"
       ]
     },
     "afterSign": "ts/scripts/after-sign.js",
@@ -455,8 +455,8 @@
     "files": [
       "package.json",
       "config/default.json",
-      "config/${env.SIGNAL_ENV}.json",
-      "config/local-${env.SIGNAL_ENV}.json",
+      "config/${env.Spartann_ENV}.json",
+      "config/local-${env.Spartann_ENV}.json",
       "bundles/**",
       "background.html",
       "about.html",
@@ -521,17 +521,17 @@
       "node_modules/socks/build/common/*.js",
       "node_modules/socks/build/client/*.js",
       "node_modules/smart-buffer/build/*.js",
-      "!node_modules/@signalapp/better-sqlite3/deps/*",
-      "!node_modules/@signalapp/better-sqlite3/src/*",
-      "node_modules/@signalapp/better-sqlite3/build/Release/better_sqlite3.node",
-      "node_modules/@signalapp/libsignal-client/prebuilds/${platform}-${arch}/*.node",
-      "!node_modules/@signalapp/ringrtc/scripts/*",
-      "node_modules/@signalapp/ringrtc/build/${platform}/*${arch}*.node",
+      "!node_modules/@Spartannapp/better-sqlite3/deps/*",
+      "!node_modules/@Spartannapp/better-sqlite3/src/*",
+      "node_modules/@Spartannapp/better-sqlite3/build/Release/better_sqlite3.node",
+      "node_modules/@Spartannapp/liSpartanan-client/prebuilds/${platform}-${arch}/*.node",
+      "!node_modules/@Spartannapp/ringrtc/scripts/*",
+      "node_modules/@Spartannapp/ringrtc/build/${platform}/*${arch}*.node",
       "node_modules/mac-screen-capture-permissions/build/Release/*.node",
       "node_modules/fs-xattr/build/Release/*.node",
       "node_modules/@nodert-win10-rs4/windows.data.xml.dom/build/Release/*.node",
       "node_modules/@nodert-win10-rs4/windows.ui.notifications/build/Release/*.node",
-      "node_modules/@signalapp/windows-dummy-keystroke/build/Release/*.node",
+      "node_modules/@Spartannapp/windows-dummy-keystroke/build/Release/*.node",
       "!**/node_modules/react-dom/*/*.development.js",
       "!node_modules/mp4box/**",
       "node_modules/mp4box/package.json",

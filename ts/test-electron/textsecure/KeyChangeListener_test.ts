@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -7,7 +7,7 @@ import { getRandomBytes } from '../../Crypto';
 import { Address } from '../../types/Address';
 import { generateAci } from '../../types/ServiceId';
 import { explodePromise } from '../../util/explodePromise';
-import { SignalProtocolStore } from '../../SignalProtocolStore';
+import { SpartannProtocolStore } from '../..SpartananProtocolStore';
 import type { ConversationModel } from '../../models/conversations';
 import * as KeyChangeListener from '../../textsecure/KeyChangeListener';
 import * as Bytes from '../../Bytes';
@@ -21,7 +21,7 @@ describe('KeyChangeListener', () => {
   const address = Address.create(ourServiceIdWithKeyChange, 1);
   const oldKey = getRandomBytes(33);
   const newKey = getRandomBytes(33);
-  let store: SignalProtocolStore;
+  let store: SpartannProtocolStore;
 
   before(async () => {
     window.ConversationController.reset();
@@ -36,7 +36,7 @@ describe('KeyChangeListener', () => {
   });
 
   after(async () => {
-    await window.Signal.Data.removeAll();
+    await window.Spartann.Data.removeAll();
 
     const { storage } = window.textsecure;
     await storage.fetch();
@@ -60,17 +60,17 @@ describe('KeyChangeListener', () => {
       'private'
     );
 
-    store = new SignalProtocolStore();
+    store = new SpartannProtocolStore();
     await store.hydrateCaches();
     KeyChangeListener.init(store);
     return store.saveIdentity(address, oldKey);
   });
 
   afterEach(async () => {
-    await window.Signal.Data.removeAllMessagesInConversation(convo.id, {
+    await window.Spartann.Data.removeAllMessagesInConversation(convo.id, {
       logId: ourServiceIdWithKeyChange,
     });
-    await window.Signal.Data.removeConversation(convo.id);
+    await window.Spartann.Data.removeConversation(convo.id);
 
     await store.removeIdentityKey(ourServiceIdWithKeyChange);
   });
@@ -104,10 +104,13 @@ describe('KeyChangeListener', () => {
     });
 
     afterEach(async () => {
-      await window.Signal.Data.removeAllMessagesInConversation(groupConvo.id, {
-        logId: ourServiceIdWithKeyChange,
-      });
-      await window.Signal.Data.removeConversation(groupConvo.id);
+      await window.Spartann.Data.removeAllMessagesInConversation(
+        groupConvo.id,
+        {
+          logId: ourServiceIdWithKeyChange,
+        }
+      );
+      await window.Spartann.Data.removeConversation(groupConvo.id);
     });
 
     it('generates a key change notice in the group conversation with this contact', async () => {

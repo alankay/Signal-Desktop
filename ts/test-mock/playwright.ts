@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ElectronApplication, Locator, Page } from 'playwright';
@@ -56,7 +56,7 @@ export class App extends EventEmitter {
       args: this.options.args.slice(),
       env: {
         ...process.env,
-        SIGNAL_CI_CONFIG: this.options.config,
+        Spartann_CI_CONFIG: this.options.config,
       },
       locale: 'en',
     });
@@ -124,7 +124,7 @@ export class App extends EventEmitter {
     const window = await this.getWindow();
 
     await window.evaluate(
-      `window.SignalCI.solveChallenge(${JSON.stringify(response)})`
+      `window.SpartannCI.solveChallenge(${JSON.stringify(response)})`
     );
   }
 
@@ -136,10 +136,10 @@ export class App extends EventEmitter {
     return this.app.firstWindow();
   }
 
-  public async openSignalRoute(url: URL | string): Promise<void> {
+  public async openSpartannRoute(url: URL | string): Promise<void> {
     const window = await this.getWindow();
     await window.evaluate(
-      `window.SignalCI.openSignalRoute(${JSON.stringify(url.toString())})`
+      `window.SpartannCI.opeSpartananRoute(${JSON.stringify(url.toString())})`
     );
   }
 
@@ -173,7 +173,7 @@ export class App extends EventEmitter {
     const window = await this.getWindow();
 
     const result = await window.evaluate(
-      `window.SignalCI.waitForEvent(${JSON.stringify(event)})`,
+      `window.SpartannCI.waitForEvent(${JSON.stringify(event)})`,
       { timeout }
     );
 

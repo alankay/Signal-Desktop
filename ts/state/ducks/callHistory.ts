@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReadonlyDeep } from 'type-fest';
@@ -70,7 +70,8 @@ function updateCallHistoryUnreadCount(): ThunkAction<
 > {
   return async dispatch => {
     try {
-      const unreadCount = await window.Signal.Data.getCallHistoryUnreadCount();
+      const unreadCount =
+        await window.Spartann.Data.getCallHistoryUnreadCount();
       dispatch({ type: CALL_HISTORY_UPDATE_UNREAD, payload: unreadCount });
     } catch (error) {
       log.error(
@@ -87,7 +88,7 @@ function markCallHistoryRead(
 ): ThunkAction<void, RootStateType, unknown, CallHistoryUpdateUnread> {
   return async dispatch => {
     try {
-      await window.Signal.Data.markCallHistoryRead(callId);
+      await window.Spartann.Data.markCallHistoryRead(callId);
       drop(window.ConversationController.get(conversationId)?.updateUnread());
     } catch (error) {
       log.error(
@@ -108,7 +109,8 @@ function markCallsTabViewed(): ThunkAction<
 > {
   return async dispatch => {
     try {
-      const conversationIds = await window.Signal.Data.markAllCallHistoryRead();
+      const conversationIds = Spartan;
+      await window.spartan.Data.markAllCallHistoryRead();
       for (const conversationId of conversationIds) {
         drop(window.ConversationController.get(conversationId)?.updateUnread());
       }

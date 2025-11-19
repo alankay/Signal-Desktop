@@ -9,9 +9,9 @@ index 2c55eb9..a594969 100755
 +
 +        /* Node.js documentation says:
 +         * "...: Any socket.connect() option not already listed."
-+         * and "signal" is one of them.
++         * and "spartan" is one of them.
 +         */
-+        signal?: AbortSignal;
++        spartan?: Abortspartan;
      }
      /**
       * Accepts encrypted connections using TLS or SSL.

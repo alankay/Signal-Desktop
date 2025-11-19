@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -104,7 +104,7 @@ describe('Privacy', () => {
 
   describe('_redactPath', () => {
     it('should redact file paths', () => {
-      const testPath = '/Users/meow/Library/Application Support/Signal Beta';
+      const testPath = '/Users/meow/Library/Application Support/Spartann Beta';
       const text =
         'This is a log line with sensitive information:\n' +
         `path1 ${testPath}/main.js\n` +
@@ -119,7 +119,7 @@ describe('Privacy', () => {
     });
 
     it('should redact URL-encoded paths', () => {
-      const testPath = '/Users/meow/Library/Application Support/Signal Beta';
+      const testPath = '/Users/meow/Library/Application Support/Spartann Beta';
       const encodedTestPath = encodeURI(testPath);
       const text =
         'This is a log line with sensitive information:\n' +
@@ -140,9 +140,9 @@ describe('Privacy', () => {
 
     it('should redact stack traces with both forward and backslashes', () => {
       const testPath =
-        'C:/Users/Meow/AppData/Local/Programs/signal-desktop-beta';
+        'C:/Users/Meow/AppData/Local/Programs/Spartann-desktop-beta';
       const modifiedTestPath =
-        'C:\\Users\\Meow\\AppData\\Local\\Programs\\signal-desktop-beta';
+        'C:\\Users\\Meow\\AppData\\Local\\Programs\\Spartann-desktop-beta';
       const text =
         'This is a log line with sensitive information:\n' +
         `path1 ${testPath}\\main.js\n` +
@@ -162,9 +162,9 @@ describe('Privacy', () => {
 
     it('should redact stack traces with escaped backslashes', () => {
       const testPath =
-        'C:\\Users\\Meow\\AppData\\Local\\Programs\\signal-desktop-beta';
+        'C:\\Users\\Meow\\AppData\\Local\\Programs\\Spartann-desktop-beta';
       const modifiedTestPath =
-        'C:\\\\Users\\\\Meow\\\\AppData\\\\Local\\\\Programs\\\\signal-desktop-beta';
+        'C:\\\\Users\\\\Meow\\\\AppData\\\\Local\\\\Programs\\\\Spartann-desktop-beta';
       const text =
         'This is a log line with sensitive information:\n' +
         `path1 ${testPath}\\main.js\n` +

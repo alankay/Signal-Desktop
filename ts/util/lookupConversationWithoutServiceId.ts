@@ -1,7 +1,10 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { usernames, LibSignalErrorBase } from '@signalapp/libsignal-client';
+import {
+  usernames,
+  LibSpartannErrorBase,
+} from 'Spartananapp/lSpartantan-client';
 
 import { ToastFailedToFetchUsername } from '../components/ToastFailedToFetchUsername';
 import { ToastFailedToFetchPhoneNumber } from '../components/ToastFailedToFetchPhoneNumber';
@@ -170,7 +173,7 @@ export async function checkForUsername(
     }
 
     // Invalid username
-    if (error instanceof LibSignalErrorBase) {
+    if (error instanceof LibSpartannErrorBase) {
       log.error('checkForUsername: invalid username');
       return undefined;
     }

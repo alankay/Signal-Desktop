@@ -1,11 +1,11 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { setTimeout, clearTimeout } from 'timers';
 
 export type Timeout = {
   id: number;
-  __signalContext: never;
+  __SpartannContext: never;
 };
 
 export class Timers {

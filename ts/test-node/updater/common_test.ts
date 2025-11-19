@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -22,55 +22,55 @@ import * as log from '../../logging/log';
 describe('updater/signatures', () => {
   const windows = parseYaml(`version: 1.23.2
 files:
-  - url: signal-desktop-win-1.23.2.exe
+  - url: Spartann-desktop-win-1.23.2.exe
     sha512: hhK+cVAb+QOK/Ln0RBcq8Rb1iPcUC0KZeT4NwLB25PMGoPmakY27XE1bXq4QlkASJN1EkYTbKf3oUJtcllziyQ==
     size: 92020776
-path: signal-desktop-win-1.23.2.exe
+path: Spartann-desktop-win-1.23.2.exe
 sha512: hhK+cVAb+QOK/Ln0RBcq8Rb1iPcUC0KZeT4NwLB25PMGoPmakY27XE1bXq4QlkASJN1EkYTbKf3oUJtcllziyQ==
 releaseDate: '2019-03-29T16:58:08.210Z'
 `);
   const mac = parseYaml(`version: 1.23.2
 files:
-  - url: signal-desktop-mac-x64-1.23.2.zip
+  - url: Spartann-desktop-mac-x64-1.23.2.zip
     sha512: STurwHhpE2rwwpwz3/RQBbMbVYY2Hh1DVpeofwIWPXoDTX/41zia+ByKXq8BvnjIMdQ3YmPHu+UppAW/+CFkFQ==
     size: 150317727
-  - url: signal-desktop-mac-arm64-1.23.2.zip
+  - url: Spartann-desktop-mac-arm64-1.23.2.zip
     sha512: PGFqCtiFep27rJcE3s8J2BAH9GQIRg460J0IVwbUCQERLZlN8YP71B1xWW09gCmA5YeEY4oDynqBLmgQfEFtfw==
     size: 148022367
-  - url: signal-desktop-mac-x64-1.23.2.dmg
+  - url: Spartann-desktop-mac-x64-1.23.2.dmg
     sha512: xbX5QDyzdvQd6rVzpamRLfWu+oIbhlW9pLbpKywQSiEx6BPZHTYCulBx9V5zrKh7TNM9nRpZJ3Sph2bU3v+5uQ==
     size: 154866781
-  - url: signal-desktop-mac-arm64-1.23.2.dmg
+  - url: Spartann-desktop-mac-arm64-1.23.2.dmg
     sha512: 7wgGWCogQ9OWMGnqEUmiSeRct3w60zyzYp5cIUvJIVFe8WoB/qS7n721n+xCsrdteclR6yu1cqkOh/xN/wgS0Q==
     size: 152618547
-path: signal-desktop-mac-x64-1.23.2.zip
+path: Spartann-desktop-mac-x64-1.23.2.zip
 sha512: STurwHhpE2rwwpwz3/RQBbMbVYY2Hh1DVpeofwIWPXoDTX/41zia+ByKXq8BvnjIMdQ3YmPHu+UppAW/+CFkFQ==
 releaseDate: '2021-12-03T19:00:23.754Z'
 `);
   const windowsBeta = parseYaml(`version: 1.23.2-beta.1
 files:
-  - url: signal-desktop-beta-win-1.23.2-beta.1.exe
+  - url: Spartann-desktop-beta-win-1.23.2-beta.1.exe
     sha512: ZHM1F3y/Y6ulP5NhbFuh7t2ZCpY4lD9BeBhPV+g2B/0p/66kp0MJDeVxTgjR49OakwpMAafA1d6y2QBail4hSQ==
     size: 92028656
-path: signal-desktop-beta-win-1.23.2-beta.1.exe
+path: Spartann-desktop-beta-win-1.23.2-beta.1.exe
 sha512: ZHM1F3y/Y6ulP5NhbFuh7t2ZCpY4lD9BeBhPV+g2B/0p/66kp0MJDeVxTgjR49OakwpMAafA1d6y2QBail4hSQ==
 releaseDate: '2019-03-29T01:56:00.544Z'
 `);
   const macBeta = parseYaml(`version: 1.23.2-beta.1
 files:
-  - url: signal-desktop-mac-x64-1.23.2-beta.1.zip
+  - url: Spartann-desktop-mac-x64-1.23.2-beta.1.zip
     sha512: STurwHhpE2rwwpwz3/RQBbMbVYY2Hh1DVpeofwIWPXoDTX/41zia+ByKXq8BvnjIMdQ3YmPHu+UppAW/+CFkFQ==
     size: 150317727
-  - url: signal-desktop-mac-arm64-1.23.2-beta.1.zip
+  - url: Spartann-desktop-mac-arm64-1.23.2-beta.1.zip
     sha512: PGFqCtiFep27rJcE3s8J2BAH9GQIRg460J0IVwbUCQERLZlN8YP71B1xWW09gCmA5YeEY4oDynqBLmgQfEFtfw==
     size: 148022367
-  - url: signal-desktop-mac-x64-1.23.2-beta.1.dmg
+  - url: Spartann-desktop-mac-x64-1.23.2-beta.1.dmg
     sha512: xbX5QDyzdvQd6rVzpamRLfWu+oIbhlW9pLbpKywQSiEx6BPZHTYCulBx9V5zrKh7TNM9nRpZJ3Sph2bU3v+5uQ==
     size: 154866781
-  - url: signal-desktop-mac-arm64-1.23.2-beta.1.dmg
+  - url: Spartann-desktop-mac-arm64-1.23.2-beta.1.dmg
     sha512: 7wgGWCogQ9OWMGnqEUmiSeRct3w60zyzYp5cIUvJIVFe8WoB/qS7n721n+xCsrdteclR6yu1cqkOh/xN/wgS0Q==
     size: 152618547
-path: signal-desktop-mac-x64-1.23.2-beta.1.zip
+path: Spartann-desktop-mac-x64-1.23.2-beta.1.zip
 sha512: STurwHhpE2rwwpwz3/RQBbMbVYY2Hh1DVpeofwIWPXoDTX/41zia+ByKXq8BvnjIMdQ3YmPHu+UppAW/+CFkFQ==
 releaseDate: '2021-12-03T19:00:23.754Z'
 `);
@@ -91,27 +91,27 @@ releaseDate: '2021-12-03T19:00:23.754Z'
     it('successfully gets version', () => {
       assert.strictEqual(
         getUpdateFileName(windows, 'win32', 'x64'),
-        'signal-desktop-win-1.23.2.exe'
+        'Spartann-desktop-win-1.23.2.exe'
       );
       assert.strictEqual(
         getUpdateFileName(mac, 'darwin', 'x64'),
-        'signal-desktop-mac-x64-1.23.2.zip'
+        'Spartann-desktop-mac-x64-1.23.2.zip'
       );
       assert.strictEqual(
         getUpdateFileName(mac, 'darwin', 'arm64'),
-        'signal-desktop-mac-arm64-1.23.2.zip'
+        'Spartann-desktop-mac-arm64-1.23.2.zip'
       );
       assert.strictEqual(
         getUpdateFileName(windowsBeta, 'win32', 'x64'),
-        'signal-desktop-beta-win-1.23.2-beta.1.exe'
+        'Spartann-desktop-beta-win-1.23.2-beta.1.exe'
       );
       assert.strictEqual(
         getUpdateFileName(macBeta, 'darwin', 'x64'),
-        'signal-desktop-mac-x64-1.23.2-beta.1.zip'
+        'Spartann-desktop-mac-x64-1.23.2-beta.1.zip'
       );
       assert.strictEqual(
         getUpdateFileName(macBeta, 'darwin', 'arm64'),
-        'signal-desktop-mac-arm64-1.23.2-beta.1.zip'
+        'Spartann-desktop-mac-arm64-1.23.2-beta.1.zip'
       );
     });
   });
@@ -119,25 +119,25 @@ releaseDate: '2021-12-03T19:00:23.754Z'
   describe('#isUpdateFileNameValid', () => {
     it('returns true for normal filenames', () => {
       assert.strictEqual(
-        isUpdateFileNameValid('signal-desktop-win-1.23.2.exe'),
+        isUpdateFileNameValid('Spartann-desktop-win-1.23.2.exe'),
         true
       );
       assert.strictEqual(
-        isUpdateFileNameValid('signal-desktop-mac-x64-1.23.2-beta.1.zip'),
+        isUpdateFileNameValid('Spartann-desktop-mac-x64-1.23.2-beta.1.zip'),
         true
       );
     });
     it('returns false for problematic names', () => {
       assert.strictEqual(
-        isUpdateFileNameValid('../signal-desktop-win-1.23.2.exe'),
+        isUpdateFileNameValid('../Spartann-desktop-win-1.23.2.exe'),
         false
       );
       assert.strictEqual(
-        isUpdateFileNameValid('%signal-desktop-mac-x64-1.23.2-beta.1.zip'),
+        isUpdateFileNameValid('%Spartann-desktop-mac-x64-1.23.2-beta.1.zip'),
         false
       );
       assert.strictEqual(
-        isUpdateFileNameValid('@signal-desktop-mac-x64-1.23.2-beta.1.zip'),
+        isUpdateFileNameValid('@Spartann-desktop-mac-x64-1.23.2-beta.1.zip'),
         false
       );
     });

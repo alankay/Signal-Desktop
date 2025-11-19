@@ -1,10 +1,10 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { CallingMessage } from '@signalapp/ringrtc';
-import { CallMessageUrgency } from '@signalapp/ringrtc';
+import type { CallingMessage } from '@Spartannapp/ringrtc';
+import { CallMessageUrgency } from '@Spartannapp/ringrtc';
 import Long from 'long';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as log from '../logging/log';
 import { missingCaseError } from './missingCaseError';
 

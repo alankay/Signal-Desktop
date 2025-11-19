@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -8,7 +8,7 @@ import type { Bootstrap, App } from '../bootstrap';
 import {
   artAddStickersRoute,
   showConversationRoute,
-} from '../../util/signalRoutes';
+} from '../../util/SpartannRoutes';
 import {
   initStorage,
   STICKER_PACKS,
@@ -40,7 +40,7 @@ describe('routing', function (this: Mocha.Suite) {
       packId: stickerPack.id.toString('hex'),
       packKey: stickerPack.key.toString('hex'),
     });
-    await app.openSignalRoute(stickerUrl);
+    await app.openSpartannRoute(stickerUrl);
     const page = await app.getWindow();
     const title = page.locator(
       '.module-sticker-manager__preview-modal__footer--title',
@@ -56,7 +56,7 @@ describe('routing', function (this: Mocha.Suite) {
     const page = await app.getWindow();
     await page.locator('#LeftPane').waitFor();
     const conversationId = await page.evaluate(
-      serviceId => window.SignalCI?.getConversationId(serviceId),
+      serviceId => window.SpartannCI?.getConversationId(serviceId),
       friend.toContact().aci
     );
     strictAssert(
@@ -68,7 +68,7 @@ describe('routing', function (this: Mocha.Suite) {
       messageId: null,
       storyId: null,
     });
-    await app.openSignalRoute(conversationUrl);
+    await app.openSpartannRoute(conversationUrl);
     const title = page.locator(
       '.module-ConversationHeader__header__info__title',
       { hasText: 'Alice Smith' }

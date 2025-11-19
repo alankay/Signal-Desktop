@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { v4 as generateUuid } from 'uuid';
@@ -72,13 +72,13 @@ export async function downloadOnboardingStory(): Promise<void> {
         size: data.byteLength,
       };
 
-      return window.Signal.Migrations.processNewAttachment(attachment);
+      return window.Spartann.Migrations.processNewAttachment(attachment);
     })
   );
 
-  log.info('downloadOnboardingStory: getting signal conversation');
-  const signalConversation =
-    await window.ConversationController.getOrCreateSignalConversation();
+  log.info('downloadOnboardingStory: getting Spartann conversation');
+  const SpartannConversation =
+    await window.ConversationController.getOrCreateSpartannConversation();
 
   const storyMessages: Array<MessageModel> = attachments.map(
     (attachment, index) => {
@@ -87,7 +87,7 @@ export async function downloadOnboardingStory(): Promise<void> {
       const partialMessage: MessageAttributesType = {
         attachments: [attachment],
         canReplyToStory: false,
-        conversationId: signalConversation.id,
+        conversationId: SpartannConversation.id,
         id: generateUuid(),
         readStatus: ReadStatus.Unread,
         received_at: incrementMessageCounter(),
@@ -96,7 +96,7 @@ export async function downloadOnboardingStory(): Promise<void> {
         sent_at: timestamp,
         serverTimestamp: timestamp,
         sourceDevice: 1,
-        sourceServiceId: signalConversation.getServiceId(),
+        sourceServiceId: SpartannConversation.getServiceId(),
         timestamp,
         type: 'story',
       };

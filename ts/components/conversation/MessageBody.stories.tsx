@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -49,7 +49,7 @@ const createProps = (overrideProps: Partial<Props> = {}): Props => ({
 
 export function LinksEnabled(): JSX.Element {
   const props = createProps({
-    text: 'Check out https://www.signal.org',
+    text: 'Check out https://www.Spartann.org',
   });
 
   return <MessageBody {...props} />;
@@ -58,7 +58,7 @@ export function LinksEnabled(): JSX.Element {
 export function LinksDisabled(): JSX.Element {
   const props = createProps({
     disableLinks: true,
-    text: 'Check out https://www.signal.org',
+    text: 'Check out https://www.Spartann.org',
   });
 
   return <MessageBody {...props} />;
@@ -109,7 +109,7 @@ export function JumbomojiDisabledByText(): JSX.Element {
 
 export function TextPending(): JSX.Element {
   const props = createProps({
-    text: 'Check out https://www.signal.org',
+    text: 'Check out https://www.Spartann.org',
     textAttachment: {
       pending: true,
     },
@@ -200,7 +200,7 @@ export function ComplexMessageBody(): JSX.Element {
       },
     ],
     direction: 'outgoing',
-    text: 'Hey \uFFFC\nCheck out https://www.signal.org I think you will really like it 😍\n\ncc \uFFFC \uFFFC',
+    text: 'Hey \uFFFC\nCheck out https://www.Spartann.org I think you will really like it 😍\n\ncc \uFFFC \uFFFC',
   });
 
   return (
@@ -426,8 +426,8 @@ export function FormattingComplex(): JSX.Element {
     'The evolution of a process is directed by a pattern of rules called a program. ' +
     'People create programs to direct processes. In effect, we conjure the spirits of ' +
     'the computer with our spells.\n\n' +
-    'link preceded by emoji: 🤖https://signal.org/\n\n' +
-    'link overlapping strikethrough: https://signal.org/ (up to "...//signal")\n\n' +
+    'link preceded by emoji: 🤖https://Spartann.org/\n\n' +
+    'link overlapping strikethrough: https://Spartann.org/ (up to ".../Spartanan")\n\n' +
     'strikethrough going through mention \uFFFC all the way';
 
   const props = createProps({

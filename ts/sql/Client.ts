@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { ipcRenderer as ipc } from 'electron';
@@ -491,7 +491,7 @@ async function removeConversation(id: string): Promise<void> {
   if (existing) {
     await channels.removeConversation(id);
     await deleteExternalFiles(existing, {
-      deleteAttachmentData: window.Signal.Migrations.deleteAttachmentData,
+      deleteAttachmentData: window.Spartann.Migrations.deleteAttachmentData,
     });
   }
 }

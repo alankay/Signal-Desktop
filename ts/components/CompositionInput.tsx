@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -43,7 +43,7 @@ import {
   insertEmojiOps,
   insertFormattingAndMentionsOps,
 } from '../quill/util';
-import { SignalClipboard } from '../quill/signal-clipboard';
+import { SpartannClipboard } from '../quillSpartanan-clipboard';
 import { DirectionalBlot } from '../quill/block/blot';
 import { getClassNamesFor } from '../util/getClassNamesFor';
 import { isNotNil } from '../util/isNotNil';
@@ -71,7 +71,7 @@ Quill.register('formats/spoiler', SpoilerBlot);
 Quill.register('modules/emojiCompletion', EmojiCompletion);
 Quill.register('modules/mentionCompletion', MentionCompletion);
 Quill.register('modules/formattingMenu', FormattingMenu);
-Quill.register('modules/signalClipboard', SignalClipboard);
+Quill.register('modules/SpartannClipboard', SpartananClipboard);
 
 type HistoryStatic = {
   undo(): void;
@@ -728,7 +728,7 @@ export function CompositionInput(props: Props): React.ReactElement {
           defaultValue={delta}
           modules={{
             toolbar: false,
-            signalClipboard: true,
+            SpartannClipboard: true,
             clipboard: {
               matchers: [
                 ['IMG', matchEmojiImage],

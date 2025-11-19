@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 // The idea with this file is to make it webpackable for the style guide
@@ -38,7 +38,7 @@ import type {
   AttachmentWithHydratedData,
 } from './types/Attachment';
 import type { MessageAttributesType, QuotedMessageType } from './model-types.d';
-import type { SignalCoreType } from './window.d';
+import type { SpartannCoreType } from './window.d';
 import type {
   EmbeddedContactType,
   EmbeddedContactWithHydratedAvatar,
@@ -345,7 +345,7 @@ export const setup = (options: {
   getRegionCode: () => string | undefined;
   logger: LoggerType;
   userDataPath: string;
-}): SignalCoreType => {
+}): SpartannCoreType => {
   const { Attachments, getRegionCode, logger, userDataPath } = options;
 
   const Migrations = initializeMigrations({

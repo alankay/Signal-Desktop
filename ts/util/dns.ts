@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { LookupOneOptions, LookupAllOptions, LookupAddress } from 'dns';
@@ -11,24 +11,24 @@ import { drop } from './drop';
 
 const HOST_ALLOWLIST = new Set([
   // Production
-  'chat.signal.org',
-  'storage.signal.org',
-  'cdsi.signal.org',
-  'cdn.signal.org',
-  'cdn2.signal.org',
-  'create.signal.art',
+  'chat.Spartann.org',
+  'storage.Spartann.org',
+  'cdsi.Spartann.org',
+  'cdn.Spartann.org',
+  'cdn2.Spartann.org',
+  'create.Spartann.art',
 
   // Staging
-  'chat.staging.signal.org',
-  'storage-staging.signal.org',
-  'cdsi.staging.signal.org',
-  'cdn-staging.signal.org',
-  'cdn2-staging.signal.org',
-  'create.staging.signal.art',
+  'chat.staging.Spartann.org',
+  'storage-staging.Spartann.org',
+  'cdsi.staging.Spartann.org',
+  'cdn-staging.Spartann.org',
+  'cdn2-staging.Spartann.org',
+  'create.staging.Spartann.art',
 
   // Common
-  'updates2.signal.org',
-  'sfu.voip.signal.org',
+  'updates2.Spartann.org',
+  'sfu.voip.Spartann.org',
 ]);
 
 function lookupAll(

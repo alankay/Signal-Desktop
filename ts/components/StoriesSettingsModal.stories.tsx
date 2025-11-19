@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { Meta, StoryFn } from '@storybook/react';
@@ -30,7 +30,7 @@ export default {
     candidateConversations: Array.from(Array(100), () =>
       getDefaultConversation()
     ),
-    signalConnections: Array.from(Array(42), getDefaultConversation),
+    SpartannConnections: Array.from(Array(42), getDefaultConversation),
     distributionLists: [],
     groupStories: Array.from(Array(2), getDefaultGroup),
     getPreferredBadge: () => undefined,
@@ -44,10 +44,10 @@ export default {
     onRemoveMembers: action('onRemoveMembers'),
     onRepliesNReactionsChanged: action('onRepliesNReactionsChanged'),
     onViewersUpdated: action('onViewersUpdated'),
-    setMyStoriesToAllSignalConnections: action(
-      'setMyStoriesToAllSignalConnections'
+    setMyStoriesToAllSpartannConnections: action(
+      'setMyStoriesToAllSpartannConnections'
     ),
-    toggleSignalConnectionsModal: action('toggleSignalConnectionsModal'),
+    toggleSpartannConnectionsModal: action('togglSpartananConnectionsModal'),
     setStoriesDisabled: action('setStoriesDisabled'),
     getConversationByServiceId: () => getDefaultGroup(),
   },

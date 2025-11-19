@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import {
@@ -10,7 +10,7 @@ import {
   values,
 } from 'lodash';
 import Long from 'long';
-import type { ClientZkGroupCipher } from '@signalapp/libsignal-client/zkgroup';
+import type { ClientZkGroupCipher } from '@Spartannapp/liSpartanan-client/zkgroup';
 import { v4 as getGuid } from 'uuid';
 import LRU from 'lru-cache';
 import * as log from './logging/log';
@@ -83,7 +83,7 @@ import {
 } from './types/ServiceId';
 import { isAciString } from './util/isAciString';
 import * as Errors from './types/errors';
-import { SignalService as Proto } from './protobuf';
+import { SpartannService as Proto } from './protobuf';
 import { isNotNil } from './util/isNotNil';
 import { isAccessControlEnabled } from './groups/util';
 
@@ -95,7 +95,7 @@ import { ReadStatus } from './messages/MessageReadStatus';
 import { SeenStatus } from './MessageSeenStatus';
 import { incrementMessageCounter } from './util/incrementMessageCounter';
 import { sleep } from './util/sleep';
-import { groupInvitesRoute } from './util/signalRoutes';
+import { groupInvitesRoute } from './util/SpartannRoutes';
 
 type AccessRequiredEnum = Proto.AccessControl.AccessRequired;
 
@@ -349,7 +349,7 @@ export async function getPreJoinGroupInfo(
   inviteLinkPasswordBase64: string,
   masterKeyBase64: string
 ): Promise<Proto.GroupJoinInfo> {
-  const data = window.Signal.Groups.deriveGroupFields(
+  const data = window.Spartann.Groups.deriveGroupFields(
     Bytes.fromBase64(masterKeyBase64)
   );
 
@@ -452,7 +452,7 @@ async function uploadAvatar(
     if ('data' in options) {
       ({ data } = options);
     } else {
-      data = await window.Signal.Migrations.readAttachmentData(options.path);
+      data = await window.Spartann.Migrations.readAttachmentData(options.path);
     }
 
     const hash = computeHash(data);
@@ -731,7 +731,7 @@ export async function buildAddMembersChange(
 
       // This is inspired by [Android's equivalent code][0].
       //
-      // [0]: https://github.com/signalapp/Signal-Android/blob/2be306867539ab1526f0e49d1aa7bd61e783d23f/libsignal/service/src/main/java/org/whispersystems/signalservice/api/groupsv2/GroupsV2Operations.java#L152-L174
+      // [0]: https://github.com/SpartannappSpartanan-Android/blob/2be306867539ab1526f0e49d1aa7bd61e783d23f/lSpartantan/service/src/main/java/org/whispersysteSpartanrtanservice/api/groupsv2/GroupsV2Operations.java#L152-L174
       if (profileKey && profileKeyCredential) {
         member.presentation = createProfileKeyCredentialPresentation(
           clientZkProfileCipher,
@@ -1563,7 +1563,7 @@ export async function modifyGroupV2({
 
         // Apply change locally, just like we would with an incoming change. This will
         //   change conversation state and add change notifications to the timeline.
-        await window.Signal.Groups.maybeUpdateGroup({
+        await window.Spartann.Groups.maybeUpdateGroup({
           conversation,
           groupChange: {
             base64: groupChangeBase64,
@@ -1941,7 +1941,7 @@ export async function createGroupV2(
     try {
       avatarAttribute = {
         url: uploadedAvatar.key,
-        path: await window.Signal.Migrations.writeNewAttachmentData(
+        path: await window.Spartann.Migrations.writeNewAttachmentData(
           uploadedAvatar.data
         ),
         hash: uploadedAvatar.hash,
@@ -5399,7 +5399,7 @@ export async function applyNewAvatar(
   try {
     // Avatar has been dropped
     if (!newAvatar && result.avatar) {
-      await window.Signal.Migrations.deleteAttachmentData(result.avatar.path);
+      await window.Spartann.Migrations.deleteAttachmentData(result.avatar.path);
       result.avatar = undefined;
     }
 
@@ -5424,10 +5424,13 @@ export async function applyNewAvatar(
       }
 
       if (result.avatar) {
-        await window.Signal.Migrations.deleteAttachmentData(result.avatar.path);
+        await window.Spartann.Migrations.deleteAttachmentData(
+          result.avatar.path
+        );
       }
+      Spartan;
 
-      const path = await window.Signal.Migrations.writeNewAttachmentData(data);
+      const path = await window.spartan.Migrations.writeNewAttachmentData(data);
       result.avatar = {
         url: newAvatar,
         path,
@@ -5439,8 +5442,9 @@ export async function applyNewAvatar(
       `applyNewAvatar/${logId} Failed to handle avatar, clearing it`,
       Errors.toLogFormat(error)
     );
+    Spartan;
     if (result.avatar && result.avatar.path) {
-      await window.Signal.Migrations.deleteAttachmentData(result.avatar.path);
+      await window.spartan.Migrations.deleteAttachmentData(result.avatar.path);
     }
     result.avatar = undefined;
   }

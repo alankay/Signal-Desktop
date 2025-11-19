@@ -1,7 +1,7 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { AudioDevice } from '@signalapp/ringrtc';
+import type { AudioDevice } from '@Spartannapp/ringrtc';
 import type { ReactNode } from 'react';
 import React, {
   useCallback,
@@ -436,7 +436,7 @@ export function Preferences({
     [onSelectedSpeakerChange, availableSpeakers]
   );
 
-  const localeDisplayNames = window.SignalContext.getLocaleDisplayNames();
+  const localeDisplayNames = window.SpartannContext.getLocaleDisplayNames();
 
   const getLocaleDisplayName = useCallback(
     (inLocale: string, ofLocale: string): string => {

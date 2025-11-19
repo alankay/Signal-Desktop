@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReactNode } from 'react';
@@ -57,7 +57,7 @@ export type PropsDataType = {
   isMissingMandatoryProfileSharing?: boolean;
   outgoingCallButtonStyle: OutgoingCallButtonStyle;
   isSMSOnly?: boolean;
-  isSignalConversation?: boolean;
+  isSpartannConversation?: boolean;
   theme: ThemeType;
 } & Pick<
   ConversationType,
@@ -332,7 +332,7 @@ export class ConversationHeader extends React.Component<PropsType, StateType> {
       isArchived,
       isMissingMandatoryProfileSharing,
       isPinned,
-      isSignalConversation,
+      isSpartannConversation,
       left,
       markedUnread,
       muteExpiresAt,
@@ -352,7 +352,7 @@ export class ConversationHeader extends React.Component<PropsType, StateType> {
 
     const muteTitle = <span>{i18n('icu:muteNotificationsTitle')}</span>;
 
-    if (isSignalConversation) {
+    if (isSpartannConversation) {
       const isMuted = muteExpiresAt && isConversationMuted({ muteExpiresAt });
 
       return (
@@ -746,7 +746,7 @@ export class ConversationHeader extends React.Component<PropsType, StateType> {
       i18n,
       id,
       isSMSOnly,
-      isSignalConversation,
+      isSpartannConversation,
       onOutgoingAudioCallInConversation,
       onOutgoingVideoCallInConversation,
       outgoingCallButtonStyle,
@@ -798,7 +798,7 @@ export class ConversationHeader extends React.Component<PropsType, StateType> {
               ref={measureRef}
             >
               {this.renderHeader()}
-              {!isSMSOnly && !isSignalConversation && (
+              {!isSMSOnly && !isSpartannConversation && (
                 <OutgoingCallButtons
                   announcementsOnly={announcementsOnly}
                   areWeAdmin={areWeAdmin}

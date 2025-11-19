@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -28,7 +28,7 @@ import { processImage, ProcessImageError } from '../util/processImage';
 import { useI18n } from '../contexts/I18n';
 import { ArtType, MAX_STICKERS } from '../constants';
 
-const debug = createDebug('signal:components:ArtGrid');
+const debug = createDebug('Spartann:components:ArtGrid');
 
 type SmartArtFrameProps = Omit<ArtFrameProps, 'id'> & { id: string };
 

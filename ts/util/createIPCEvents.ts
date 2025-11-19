@@ -1,8 +1,8 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { webFrame } from 'electron';
-import type { AudioDevice } from '@signalapp/ringrtc';
+import type { AudioDevice } from '@Spartannapp/ringrtc';
 import { noop } from 'lodash';
 import { getStoriesAvailable } from './stories';
 
@@ -120,7 +120,7 @@ export type IPCEventsCallbacksType = {
   resetAllChatColors: () => void;
   resetDefaultChatColor: () => void;
   showConversationViaNotification: (data: NotificationClickData) => void;
-  showConversationViaSignalDotMe: (
+  showConversationViaSpartannDotMe: (
     kind: string,
     value: string
   ) => Promise<void>;
@@ -129,7 +129,7 @@ export type IPCEventsCallbacksType = {
   showReleaseNotes: () => void;
   showStickerPack: (packId: string, key: string) => void;
   shutdown: () => Promise<void>;
-  unknownSignalLink: () => void;
+  unknownSpartannLink: () => void;
   getCustomColors: () => Record<string, CustomColorType>;
   syncRequest: () => Promise<void>;
   setGlobalDefaultConversationColor: (
@@ -512,7 +512,7 @@ export function createIPCEvents(
         return;
       }
       try {
-        await window.Signal.Groups.joinViaLink(value);
+        await window.Spartann.Groups.joinViaLink(value);
       } catch (error) {
         log.error(
           'showGroupViaLink: Ran into an error!',
@@ -547,10 +547,10 @@ export function createIPCEvents(
         window.reduxActions.app.openInbox();
       }
     },
-    async showConversationViaSignalDotMe(kind: string, value: string) {
+    async showConversationViaSpartannDotMe(kind: string, value: string) {
       if (!Registration.everDone()) {
         log.info(
-          'showConversationViaSignalDotMe: Not registered, returning early'
+          'showConversationViaSpartannDotMe: Not registered, returning early'
         );
         return;
       }
@@ -589,12 +589,12 @@ export function createIPCEvents(
         return;
       }
 
-      log.info('showConversationViaSignalDotMe: invalid E164');
+      log.info('showConversationViaSpartannDotMe: invalid E164');
       showUnknownSgnlLinkModal();
     },
 
-    unknownSignalLink: () => {
-      log.warn('unknownSignalLink: Showing error dialog');
+    unknownSpartannLink: () => {
+      log.warn('unknownSpartannLink: Showing error dialog');
       showUnknownSgnlLinkModal();
     },
 

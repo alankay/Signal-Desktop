@@ -1,9 +1,9 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 /* eslint-disable no-await-in-loop, no-console */
 
-import type { PrimaryDevice } from '@signalapp/mock-server';
-import { StorageState } from '@signalapp/mock-server';
+import type { PrimaryDevice } from '@Spartannapp/mock-server';
+import { StorageState } from '@Spartannapp/mock-server';
 
 import { Bootstrap } from './fixtures';
 

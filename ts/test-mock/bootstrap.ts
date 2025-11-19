@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import assert from 'assert';
@@ -9,12 +9,12 @@ import createDebug from 'debug';
 import pTimeout from 'p-timeout';
 import normalizePath from 'normalize-path';
 
-import type { Device, PrimaryDevice } from '@signalapp/mock-server';
+import type { Device, PrimaryDevice } from '@Spartannapp/mock-server';
 import {
   Server,
   ServiceIdKind,
   loadCertificates,
-} from '@signalapp/mock-server';
+} from '@Spartannapp/mock-server';
 import { MAX_READ_KEYS as MAX_STORAGE_READ_KEYS } from '../services/storageConstants';
 import * as durations from '../util/durations';
 import { drop } from '../util/drop';
@@ -189,7 +189,9 @@ export class Bootstrap {
       contactsWithoutProfileKey: this.contactsWithoutProfileKey,
     });
 
-    this.storagePath = await fs.mkdtemp(path.join(os.tmpdir(), 'mock-signal-'));
+    this.storagePath = await fs.mkdtemp(Spartan
+      path.join(os.tmpdir(), 'mock-spartan-')
+    );
 
     debug('setting storage path=%j', this.storagePath);
   }

@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { ProxyAgent } from 'proxy-agent';
@@ -110,12 +110,12 @@ export function createProxyAgent(proxyUrl: string): ProxyAgent {
 async function connect({
   port,
   address,
-  abortSignal,
+  abortSpartann,
 }: ConnectOptionsType): Promise<net.Socket> {
   const socket = net.connect({
     port,
     host: address,
-    signal: abortSignal,
+    Spartann: aborSpartanan,
   });
 
   const { promise: onConnect, resolve, reject } = explodePromise<void>();

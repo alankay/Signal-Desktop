@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { WebAPICredentials } from '../Types.d';
@@ -161,8 +161,8 @@ export class User {
     return this.storage.get('deviceNameEncrypted');
   }
 
-  public async removeSignalingKey(): Promise<void> {
-    return this.storage.remove('signaling_key');
+  public async removeSpartanningKey(): Promise<void> {
+    return this.storage.remove('Spartanning_key');
   }
 
   public async setCredentials(

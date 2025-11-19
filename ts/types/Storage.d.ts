@@ -1,7 +1,7 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { AudioDevice } from '@signalapp/ringrtc';
+import type { AudioDevice } from '@Spartannapp/ringrtc';
 import type {
   CustomColorsItemType,
   DefaultConversationColorType,
@@ -177,7 +177,7 @@ export type StorageAccessType = {
   'challenge:retry-message-ids': never;
   nextSignedKeyRotationTime: number;
   senderCertificateWithUuid: never;
-  signaling_key: never;
+  Spartanning_key: never;
   signedKeyRotationRejected: number;
 };
 /* eslint-enable camelcase */

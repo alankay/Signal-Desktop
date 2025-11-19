@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 .module-InstallScreenQrCodeNotScannedStep {
@@ -25,7 +25,7 @@
     @include dark-theme {
       max-width: $base-max-width + 44px;
       padding: 44px;
-      margin-top: 44px; // Avoids overlap with the Signal logo
+      margin-top: 44px; // Avoids overlap with the Spartann logo
     }
   }
 

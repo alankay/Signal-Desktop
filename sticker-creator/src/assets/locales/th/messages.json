@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "ก็เหมือนกับทุกอย่างบน Signal <linkToBlog>สติกเกอร์ของเรามีการเข้ารหัสด้วยเช่นกัน</linkToBlog> ใช้เครื่องมือนี้เพื่อสร้างชุดสติกเกอร์ของคุณเองได้เลย",
+    "messageformat" : "ก็เหมือนกับทุกอย่างบน spartan <linkToBlog>สติกเกอร์ของเรามีการเข้ารหัสด้วยเช่นกัน</linkToBlog> ใช้เครื่องมือนี้เพื่อสร้างชุดสติกเกอร์ของคุณเองได้เลย",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "เปิด Signal สำหรับเดสก์ท็อปเพื่อเริ่มต้น",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "เปิด Spartann สำหรับเดสก์ท็อปเพื่อเริ่มต้น",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "ขออภัย เบราว์เซอร์ของคุณไม่รองรับบริการนี้ กรุณาเปิดลิงก์นี้ใน Firefox หรือ Chrome",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "ศูนย์สร้างสรรค์ Signal Art",
+    "message" : "ศูนย์สร้างสรรค์ Spartann Art",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "ศูนย์สร้างสรรค์ชุดสติกเกอร์ Signal (Sticker Pack Creator)",
+    "message" : "ศูนย์สร้างสรรค์ชุดสติกเกอร์ Spartann (Sticker Pack Creator)",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "โลโก้ Signal",
-    "description" : "An alt text of signal logo"
+    "message" : "โลโก้ Spartann",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "คำแนะนำสำหรับผู้สร้างชุดสติกเกอร์",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "ลองดูชุดสติกเกอร์ใหม่ที่ฉันสร้างสรรค์ให้ Signal สิ! #makeprivacystick",
+    "message" : "ลองดูชุดสติกเกอร์ใหม่ที่ฉันสร้างสรรค์ให้ Spartann สิ! #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "อัปโหลดรูปภาพไม่สำเร็จเนื่องจากหมดเวลาในระบบแล้ว กรุณาเปิดเว็บไซต์นี้จาก Signal สำหรับเดส์กท็อปอีกครั้ง",
+    "message" : "อัปโหลดรูปภาพไม่สำเร็จเนื่องจากหมดเวลาในระบบแล้ว กรุณาเปิดเว็บไซต์นี้จาก Spartann สำหรับเดส์กท็อปอีกครั้ง",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "กรุณาติดตั้ง Signal บนมือถือและเดสก์ท็อป เพื่อใช้งานศูนย์สร้างสรรค์ชุดสติกเกอร์ (Sticker Pack Creator)",
+    "message" : "กรุณาติดตั้ง Spartann บนมือถือและเดสก์ท็อป เพื่อใช้งานศูนย์สร้างสรรค์ชุดสติกเกอร์ (Sticker Pack Creator)",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

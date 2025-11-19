@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as Attachment from '../Attachment';
@@ -29,7 +29,7 @@ export const initializeAttachmentMetadata = async (
 
   const attachments = (message.attachments || []).filter(
     (attachment: Attachment.AttachmentType) =>
-      attachment.contentType !== 'text/x-signal-plain'
+      attachment.contentType !== 'text/x-Spartann-plain'
   );
   const hasAttachments = IndexedDB.toIndexableBoolean(attachments.length > 0);
 

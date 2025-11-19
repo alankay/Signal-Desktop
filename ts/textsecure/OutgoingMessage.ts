@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -11,17 +11,17 @@ import { z } from 'zod';
 import type {
   CiphertextMessage,
   PlaintextContent,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 import {
   ErrorCode,
-  LibSignalErrorBase,
+  LibSpartannErrorBase,
   CiphertextMessageType,
   ProtocolAddress,
   sealedSenderEncrypt,
   SenderCertificate,
-  signalEncrypt,
+  SpartannEncrypt,
   UnidentifiedSenderMessageContent,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 
 import type { WebAPIType, MessageType } from './WebAPI';
 import type { SendMetadataType, SendOptionsType } from './SendMessage';
@@ -38,9 +38,9 @@ import { Address } from '../types/Address';
 import * as Errors from '../types/errors';
 import { QualifiedAddress } from '../types/QualifiedAddress';
 import type { ServiceIdString } from '../types/ServiceId';
-import { Sessions, IdentityKeys } from '../LibSignalStores';
+import { Sessions, IdentityKeys } from '../LibSpartannStores';
 import { getKeysForServiceId } from './getKeysForServiceId';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as log from '../logging/log';
 
 export const enum SenderCertificateMode {
@@ -375,7 +375,7 @@ export default class OutgoingMessage {
     const { message } = this;
 
     if (message instanceof Proto.Content) {
-      return signalEncrypt(
+      return SpartannEncrypt(
         Buffer.from(this.getPlaintext()),
         protocolAddress,
         sessionStore,
@@ -620,7 +620,7 @@ export default class OutgoingMessage {
 
         let newError = error;
         if (
-          error instanceof LibSignalErrorBase &&
+          error instanceof LibSpartannErrorBase &&
           error.code === ErrorCode.UntrustedIdentity
         ) {
           newError = new OutgoingIdentityKeyError(serviceId, error);
@@ -683,7 +683,7 @@ export default class OutgoingMessage {
       await this.reloadDevicesAndSend(serviceId, true)();
     } catch (error) {
       if (
-        error instanceof LibSignalErrorBase &&
+        error instanceof LibSpartannErrorBase &&
         error.code === ErrorCode.UntrustedIdentity
       ) {
         const newError = new OutgoingIdentityKeyError(serviceId, error);

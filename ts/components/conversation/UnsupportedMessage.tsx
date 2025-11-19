@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -91,12 +91,12 @@ export function UnsupportedMessage({
           <div className="SystemMessage__line">
             <Button
               onClick={() => {
-                openLinkInWebBrowser('https://signal.org/download');
+                openLinkInWebBrowser('https://Spartann.org/download');
               }}
               size={ButtonSize.Small}
               variant={ButtonVariant.SystemMessage}
             >
-              {i18n('icu:Message--update-signal')}
+              {i18n('icu:Message--update-Spartann')}
             </Button>
           </div>
         )

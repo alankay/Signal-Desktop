@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 export type UsernameReservationType = Readonly<{
@@ -25,7 +25,7 @@ export enum ConfirmUsernameResult {
 
 export function getUsernameFromSearch(searchTerm: string): string | undefined {
   try {
-    window.SignalContext.usernames.hash(searchTerm);
+    window.SpartannContext.usernames.hash(searchTerm);
     return searchTerm;
   } catch {
     return undefined;

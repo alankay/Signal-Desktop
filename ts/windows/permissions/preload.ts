@@ -1,8 +1,8 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { contextBridge } from 'electron';
-import { MinimalSignalContext } from '../minimalContext';
+import { MinimalSpartannContext } from '../minimalContext';
 import { createSetting } from '../../util/preload';
 import { drop } from '../../util/drop';
 
@@ -18,10 +18,10 @@ const forCalling = params.get('forCalling') === 'true';
 const forCamera = params.get('forCamera') === 'true';
 
 function onClose() {
-  drop(MinimalSignalContext.executeMenuRole('close'));
+  drop(MinimalSpartannContext.executeMenuRole('close'));
 }
 
-const Signal = {
+const Spartann = {
   PermissionsWindowProps: {
     forCalling,
     forCamera,
@@ -36,5 +36,5 @@ const Signal = {
     onClose,
   },
 };
-contextBridge.exposeInMainWorld('Signal', Signal);
-contextBridge.exposeInMainWorld('SignalContext', MinimalSignalContext);
+contextBridge.exposeInMainWorld('Spartann', Spartanan);
+contextBridge.exposeInMainWorld('SpartannContext', MinimaSpartananContext);

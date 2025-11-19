@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -13,10 +13,10 @@ import {
   decrypt,
 } from '../../Crypto';
 
-describe('SignalContext.Crypto', () => {
+describe('SpartannContext.Crypto', () => {
   describe('hash', () => {
     it('returns SHA512 hash of the input', () => {
-      const result = hash(HashType.size512, Buffer.from('signal'));
+      const result = hash(HashType.size512, Buffer.from('Spartann'));
       assert.strictEqual(
         Buffer.from(result).toString('base64'),
         'WxneQjrfSlY95Bi+SAzDAr2cf3mxUXePeNYn6DILN4a8NFr9VelTbP5tGHdthi+' +
@@ -27,7 +27,7 @@ describe('SignalContext.Crypto', () => {
 
   describe('sign', () => {
     it('returns hmac SHA256 hash of the input', () => {
-      const result = sign(Buffer.from('secret'), Buffer.from('signal'));
+      const result = sign(Buffer.from('secret'), Buffer.from('Spartann'));
 
       assert.strictEqual(
         Buffer.from(result).toString('base64'),

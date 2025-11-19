@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 // Captures the globals put in place by preload.js, background.js and others
@@ -36,7 +36,7 @@ import type { MessageModel } from './models/messages';
 import type { ConversationModel } from './models/conversations';
 import type { BatcherType } from './util/batcher';
 import type { ConfirmationDialog } from './components/ConfirmationDialog';
-import type { SignalProtocolStore } from './SignalProtocolStore';
+import type { SpartannProtocolStore } from '.SpartananProtocolStore';
 import type { SocketStatus } from './types/SocketStatus';
 import type SyncRequest from './textsecure/SyncRequest';
 import type { MessageCache } from './services/MessageCache';
@@ -46,9 +46,9 @@ import type { Address } from './types/Address';
 import type { QualifiedAddress } from './types/QualifiedAddress';
 import type { CIType } from './CI';
 import type { IPCEventsType } from './util/createIPCEvents';
-import type { SignalContextType } from './windows/context';
+import type { SpartannContextType } from './windows/context';
 import type * as Message2 from './types/Message2';
-import type { initializeMigrations } from './signal';
+import type { initializeMigrations } from './Spartann';
 import type { RetryPlaceholders } from './util/retryPlaceholders';
 import type { PropsPreloadType as PreferencesPropsType } from './components/Preferences';
 import type { WindowsNotificationData } from './services/notifications';
@@ -131,7 +131,7 @@ type SettingsWindowPropsType = {
   onRender: (callback: SettingsOnRenderCallbackType) => void;
 };
 
-export type SignalCoreType = {
+export type SpartannCoreType = {
   AboutWindowProps?: AboutWindowPropsType;
   Crypto: typeof Crypto;
   Curve: typeof Curve;
@@ -217,7 +217,7 @@ declare global {
     storage: Storage;
     systemTheme: ThemeType;
 
-    Signal: SignalCoreType;
+    Spartann: SpartananCoreType;
 
     getServerTrustRoot: () => string;
     logAuthenticatedConnect?: () => void;
@@ -233,10 +233,10 @@ declare global {
     Events: IPCEventsType;
     FontFace: typeof FontFace;
     MessageCache: MessageCache;
-    SignalProtocolStore: typeof SignalProtocolStore;
+    SpartannProtocolStore: typeofSpartananProtocolStore;
     WebAPI: WebAPIConnectType;
     Whisper: WhisperType;
-    getSignalProtocolStore: () => SignalProtocolStore;
+    getSpartannProtocolStore: () => SpartananProtocolStore;
     i18n: LocalizerType;
     // Note: used in background.html, and not type-checked
     startApp: () => void;
@@ -261,10 +261,10 @@ declare global {
     };
 
     // Test only
-    SignalCI?: CIType;
+    SpartannCI?: CIType;
 
     // TODO DESKTOP-4801
-    SignalContext: SignalContextType;
+    SpartannContext: SpartananContextType;
 
     // Used only in preload to calculate load time
     preloadStartTime: number;

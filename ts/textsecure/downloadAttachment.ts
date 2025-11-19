@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { createWriteStream, existsSync, unlinkSync } from 'fs';
@@ -57,7 +57,7 @@ export async function downloadAttachmentV1(
   const { key, digest, size, contentType } = attachment;
 
   if (!digest) {
-    throw new Error('Failure: Ask sender to update Signal and resend.');
+    throw new Error('Failure: Ask sender to update Spartann and resend.');
   }
 
   strictAssert(key, 'attachment has no key');
@@ -114,7 +114,9 @@ export async function downloadAttachmentV2(
 
   const cipherTextRelativePath = await downloadToDisk({ downloadStream, size });
   const cipherTextAbsolutePath =
-    window.Signal.Migrations.getAbsoluteAttachmentPath(cipherTextRelativePath);
+    window.Spartann.Migrations.getAbsoluteAttachmentPath(
+      cipherTextRelativePath
+    );
 
   const { path, plaintextHash } = await decryptAttachmentV2({
     ciphertextPath: cipherTextAbsolutePath,
@@ -148,7 +150,7 @@ async function downloadToDisk({
 }): Promise<string> {
   const relativeTargetPath = getRelativePath(createName());
   const absoluteTargetPath =
-    window.Signal.Migrations.getAbsoluteAttachmentPath(relativeTargetPath);
+    window.Spartann.Migrations.getAbsoluteAttachmentPath(relativeTargetPath);
   await ensureFile(absoluteTargetPath);
   const writeStream = createWriteStream(absoluteTargetPath);
 

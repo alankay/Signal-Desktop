@@ -1,8 +1,8 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import Long from 'long';
-import type { Call, PeekInfo, LocalDeviceState } from '@signalapp/ringrtc';
+import type { Call, PeekInfo, LocalDeviceState } from '@Spartannapp/ringrtc';
 import {
   CallState,
   ConnectionState,
@@ -10,10 +10,10 @@ import {
   callIdFromEra,
   callIdFromRingId,
   RingUpdate,
-} from '@signalapp/ringrtc';
+} from '@Spartannapp/ringrtc';
 import { v4 as generateGuid } from 'uuid';
 import { strictAssert } from './assert';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import { bytesToUuid, uuidToBytes } from './uuidToBytes';
 import { missingCaseError } from './missingCaseError';
 import {
@@ -299,7 +299,7 @@ const endedReasonToEvent: Record<CallEndedReason, LocalCallEvent> = {
   [CallEndedReason.ReceivedOfferWhileActive]: LocalCallEvent.Missed,
   [CallEndedReason.ReceivedOfferWithGlare]: LocalCallEvent.Missed,
   [CallEndedReason.RemoteHangupNeedPermission]: LocalCallEvent.Missed,
-  [CallEndedReason.SignalingFailure]: LocalCallEvent.Missed,
+  [CallEndedReason.SpartanningFailure]: LocalCallEvent.Missed,
   [CallEndedReason.Timeout]: LocalCallEvent.Missed,
   [CallEndedReason.Declined]: LocalCallEvent.Missed,
   [CallEndedReason.DeclinedOnAnotherDevice]: LocalCallEvent.Missed,
@@ -756,7 +756,7 @@ async function updateLocalCallHistory(
       );
 
       const prevCallHistory =
-        (await window.Signal.Data.getCallHistory(
+        (await window.Spartann.Data.getCallHistory(
           callEvent.callId,
           callEvent.peerId
         )) ?? null;
@@ -806,7 +806,7 @@ async function saveCallHistory(
     callHistory.status === DirectCallStatus.Deleted ||
     callHistory.status === GroupCallStatus.Deleted;
 
-  await window.Signal.Data.saveCallHistory(callHistory);
+  await window.Spartann.Data.saveCallHistory(callHistory);
 
   if (isDeleted) {
     window.reduxActions.callHistory.removeCallHistory(callHistory.callId);
@@ -814,7 +814,7 @@ async function saveCallHistory(
     window.reduxActions.callHistory.addCallHistory(callHistory);
   }
 
-  const prevMessage = await window.Signal.Data.getCallHistoryMessageByCallId({
+  const prevMessage = await window.Spartann.Data.getCallHistoryMessageByCallId({
     conversationId: conversation.id,
     callId: callHistory.callId,
   });
@@ -833,7 +833,7 @@ async function saveCallHistory(
 
   if (isDeleted) {
     if (prevMessage != null) {
-      await window.Signal.Data.removeMessage(prevMessage.id);
+      await window.Spartann.Data.removeMessage(prevMessage.id);
     }
     return callHistory;
   }
@@ -878,7 +878,7 @@ async function saveCallHistory(
     callId: callHistory.callId,
   };
 
-  const id = await window.Signal.Data.saveMessage(message, {
+  const id = await window.Spartann.Data.saveMessage(message, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
     // We don't want to force save if we're updating an existing message
     forceSave: prevMessage == null,
@@ -925,7 +925,7 @@ async function saveCallHistory(
   if (canConversationBeUnarchived(conversation.attributes)) {
     conversation.setArchived(false);
   } else {
-    window.Signal.Data.updateConversation(conversation.attributes);
+    window.Spartann.Data.updateConversation(conversation.attributes);
   }
 
   return callHistory;
@@ -1002,7 +1002,7 @@ export async function clearCallHistoryDataAndSync(): Promise<void> {
     const timestamp = Date.now();
 
     log.info(`clearCallHistory: Clearing call history before ${timestamp}`);
-    const messageIds = await window.Signal.Data.clearCallHistory(timestamp);
+    const messageIds = await window.Spartann.Data.clearCallHistory(timestamp);
 
     messageIds.forEach(messageId => {
       const message = window.MessageCache.__DEPRECATED$getById(messageId);
@@ -1061,7 +1061,7 @@ export async function updateLocalGroupCallHistoryTimestamp(
   const peerId = getPeerIdFromConversation(conversation.attributes);
 
   const prevCallHistory =
-    (await window.Signal.Data.getCallHistory(callId, peerId)) ?? null;
+    (await window.Spartann.Data.getCallHistory(callId, peerId)) ?? null;
 
   // We don't have all the details to add new call history here
   if (prevCallHistory != null) {

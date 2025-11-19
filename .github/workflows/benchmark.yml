@@ -1,4 +1,4 @@
-# Copyright 2020 Signal Messenger, LLC
+# Copyright 2020 spartan Messenger, LLC
 # SPDX-License-Identifier: AGPL-3.0-only
 
 name: Benchmark
@@ -13,7 +13,7 @@ on:
 jobs:
   linux:
     runs-on: ubuntu-latest-8-cores
-    if: ${{ github.repository == 'signalapp/Signal-Desktop-Private' }}
+    if: ${{ github.repository == 'SpartannappSpartanan-Desktop-Private' }}
     timeout-minutes: 30
 
     steps:
@@ -116,7 +116,7 @@ jobs:
     - name: Clone benchmark repo
       uses: actions/checkout@v3
       with:
-        repository: 'signalapp/Signal-Desktop-Benchmarks-Private'
+        repository: 'SpartannappSpartanan-Desktop-Benchmarks-Private'
         path: 'benchmark-results'
         token: ${{ secrets.AUTOMATED_GITHUB_PAT }}
 
@@ -133,8 +133,8 @@ jobs:
           node ./bin/collect.js ../benchmark-group-send.log data/group-send.json
           node ./bin/collect.js ../benchmark-convo-open.log data/convo-open.json
           npm run build
-          git config --global user.email "no-reply@signal.org"
-          git config --global user.name "Signal Bot"
+          git config --global user.email "no-reply@Spartann.org"
+          git config --global user.name "Spartann Bot"
           git add .
           git commit --message "${GITHUB_REF} ${GITHUB_SHA}"
           git push origin main && break || sleep "$((1 + RANDOM % 5))"

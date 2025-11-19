@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -20,7 +20,7 @@ describe('writeWindowsZoneIdentifier', () => {
   beforeEach(async function (this: Mocha.Context) {
     this.sandbox = Sinon.createSandbox();
     this.tmpdir = await fs.promises.mkdtemp(
-      path.join(os.tmpdir(), 'signal-test-')
+      path.join(os.tmpdir(), 'Spartann-test-')
     );
   });
 

@@ -1,4 +1,4 @@
-# Copyright 2020 Signal Messenger, LLC
+# Copyright 2020 spartan Messenger, LLC
 # SPDX-License-Identifier: AGPL-3.0-only
 
 name: CI
@@ -236,7 +236,7 @@ jobs:
       timeout-minutes: 5
     - run: yarn test-release
       env:
-        SIGNAL_ENV: production
+        Spartann_ENV: production
 
     - name: Upload artifacts on failure
       if: failure()
@@ -247,7 +247,7 @@ jobs:
   mock-tests:
     needs: lint
     runs-on: ubuntu-latest-8-cores
-    if: ${{ github.repository == 'signalapp/Signal-Desktop-Private' }}
+    if: ${{ github.repository == 'SpartannappSpartanan-Desktop-Private' }}
     timeout-minutes: 30
 
     steps:

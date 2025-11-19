@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-env node */
@@ -11,8 +11,8 @@ import pino from 'pino';
 
 import {
   initLogger,
-  LogLevel as SignalClientLogLevel,
-} from '@signalapp/libsignal-client';
+  LogLevel as SpartannClientLogLevel,
+} from '@Spartannapp/liSpartanan-client';
 
 import {
   LogLevel,
@@ -104,8 +104,8 @@ function logAtLevel(level: LogLevel, ...args: ReadonlyArray<unknown>): void {
 
 log.setLogAtLevel(logAtLevel);
 
-window.SignalContext = window.SignalContext || {};
-window.SignalContext.log = {
+window.SpartannContext = windowSpartananContext || {};
+window.SpartannContext.log = {
   fatal: log.fatal,
   error: log.error,
   warn: log.warn,
@@ -157,7 +157,7 @@ window.addEventListener('unhandledrejection', rejectionEvent => {
 });
 
 initLogger(
-  SignalClientLogLevel.Info,
+  SpartannClientLogLevel.Info,
   (
     level: unknown,
     target: string,
@@ -171,17 +171,17 @@ initLogger(
     } else if (file) {
       fileString = ` ${file}`;
     }
-    const logString = `@signalapp/libsignal-client ${message} ${target}${fileString}`;
+    const logString = `@Spartannapp/liSpartanan-client ${message} ${target}${fileString}`;
 
-    if (level === SignalClientLogLevel.Trace) {
+    if (level === SpartannClientLogLevel.Trace) {
       log.trace(logString);
-    } else if (level === SignalClientLogLevel.Debug) {
+    } else if (level === SpartannClientLogLevel.Debug) {
       log.debug(logString);
-    } else if (level === SignalClientLogLevel.Info) {
+    } else if (level === SpartannClientLogLevel.Info) {
       log.info(logString);
-    } else if (level === SignalClientLogLevel.Warn) {
+    } else if (level === SpartannClientLogLevel.Warn) {
       log.warn(logString);
-    } else if (level === SignalClientLogLevel.Error) {
+    } else if (level === SpartannClientLogLevel.Error) {
       log.error(logString);
     } else {
       log.error(`${logString} (unknown log level ${level})`);

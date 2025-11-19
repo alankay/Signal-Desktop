@@ -1,8 +1,8 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { contextBridge, ipcRenderer, webFrame } from 'electron';
-import { MinimalSignalContext } from '../minimalContext';
+import { MinimalSpartannContext } from '../minimalContext';
 
 import type { PropsPreloadType } from '../../components/Preferences';
 import OS from '../../util/os/osPreload';
@@ -239,10 +239,10 @@ async function renderPreferences() {
     settingUniversalExpireTimer.setValue
   );
 
-  const availableLocales = MinimalSignalContext.getI18nAvailableLocales();
-  const resolvedLocale = MinimalSignalContext.getI18nLocale();
+  const availableLocales = MinimalSpartannContext.getI18nAvailableLocales();
+  const resolvedLocale = MinimalSpartannContext.getI18nLocale();
   const preferredSystemLocales =
-    MinimalSignalContext.getPreferredSystemLocales();
+    MinimalSpartannContext.getPreferredSystemLocales();
 
   const props = {
     // Settings
@@ -293,13 +293,13 @@ async function renderPreferences() {
 
     // Actions and other props
     addCustomColor: ipcAddCustomColor,
-    closeSettings: () => MinimalSignalContext.executeMenuRole('close'),
+    closeSettings: () => MinimalSpartannContext.executeMenuRole('close'),
     doDeleteAllData: () => ipcRenderer.send('delete-all-data'),
     doneRendering,
     editCustomColor: ipcEditCustomColor,
     getConversationsWithCustomColor: ipcGetConversationsWithCustomColor,
     initialSpellCheckSetting:
-      MinimalSignalContext.config.appStartInitialSpellcheckSetting,
+      MinimalSpartannContext.config.appStartInitialSpellcheckSetting,
     makeSyncRequest: ipcMakeSyncRequest,
     removeCustomColor: ipcRemoveCustomColor,
     removeCustomColorOnConversations: ipcRemoveCustomColorOnConversations,
@@ -317,12 +317,12 @@ async function renderPreferences() {
     isSyncSupported: !isSyncNotSupported,
     isSystemTraySupported: Settings.isSystemTraySupported(
       OS,
-      MinimalSignalContext.getVersion()
+      MinimalSpartannContext.getVersion()
     ),
     isMinimizeToAndStartInSystemTraySupported:
       Settings.isMinimizeToAndStartInSystemTraySupported(
         OS,
-        MinimalSignalContext.getVersion()
+        MinimalSpartannContext.getVersion()
       ),
 
     // Feature flags
@@ -361,7 +361,7 @@ async function renderPreferences() {
     onLastSyncTimeChange: attachRenderCallback(settingLastSyncTime.setValue),
     onLocaleChange: async (locale: string | null) => {
       await settingLocaleOverride.setValue(locale);
-      MinimalSignalContext.restartApp();
+      MinimalSpartannContext.restartApp();
     },
     onMediaCameraPermissionsChange: attachRenderCallback(
       settingMediaCameraPermissions.setValue
@@ -440,8 +440,8 @@ async function renderPreferences() {
       return settingZoomFactor.setValue(value);
     },
 
-    hasCustomTitleBar: MinimalSignalContext.OS.hasCustomTitleBar(),
-    executeMenuRole: MinimalSignalContext.executeMenuRole,
+    hasCustomTitleBar: MinimalSpartannContext.OS.hasCustomTitleBar(),
+    executeMenuRole: MinimalSpartannContext.executeMenuRole,
   };
 
   renderInBrowser(props);
@@ -449,7 +449,7 @@ async function renderPreferences() {
 
 ipcRenderer.on('preferences-changed', () => renderPreferences());
 
-const Signal = {
+const Spartann = {
   SettingsWindowProps: {
     onRender: (renderer: (_props: PropsPreloadType) => void) => {
       renderInBrowser = renderer;
@@ -457,5 +457,5 @@ const Signal = {
     },
   },
 };
-contextBridge.exposeInMainWorld('Signal', Signal);
-contextBridge.exposeInMainWorld('SignalContext', MinimalSignalContext);
+contextBridge.exposeInMainWorld('Spartann', Spartanan);
+contextBridge.exposeInMainWorld('SpartannContext', MinimaSpartananContext);

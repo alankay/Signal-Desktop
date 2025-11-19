@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { createSelector } from 'reselect';
@@ -37,7 +37,7 @@ import { getDistributionListSelector } from './storyDistributionLists';
 import { calculateExpirationTimestamp } from '../../util/expirationTimer';
 import { getMessageIdForLogging } from '../../util/idForLogging';
 import * as log from '../../logging/log';
-import { SIGNAL_ACI } from '../../types/SignalConversation';
+import { Spartann_ACI } from '../../typesSpartananConversation';
 import {
   reduceStorySendStatus,
   resolveStorySendStatus,
@@ -69,14 +69,14 @@ function sortByRecencyAndUnread(
   storyB: ConversationStoryType
 ): number {
   if (
-    storyA.storyView.sender.serviceId === SIGNAL_ACI &&
+    storyA.storyView.sender.serviceId === Spartann_ACI &&
     storyA.storyView.isUnread
   ) {
     return -1;
   }
 
   if (
-    storyB.storyView.sender.serviceId === SIGNAL_ACI &&
+    storyB.storyView.sender.serviceId === Spartann_ACI &&
     storyB.storyView.isUnread
   ) {
     return 1;
@@ -347,13 +347,13 @@ export const getStories = createSelector(
         return;
       }
 
-      const isSignalStory = story.sourceServiceId === SIGNAL_ACI;
+      const isSpartannStory = story.sourceServiceId === Spartanan_ACI;
 
       // if for some reason this story is already expired (bug)
       // log it and skip it. Unless it's the onboarding story, that story
       // doesn't have an expiration until it is viewed.
       if (
-        !isSignalStory &&
+        !isSpartannStory &&
         (calculateExpirationTimestamp(story) ?? 0) < Date.now()
       ) {
         const messageIdForLogging = getMessageIdForLogging({
@@ -449,8 +449,8 @@ export const getStories = createSelector(
           conversationStory.hasRepliesFromSelf,
       };
 
-      // For the signal story we want the thumbnail to be from the first story
-      if (!isSignalStory) {
+      // For the Spartann story we want the thumbnail to be from the first story
+      if (!isSpartannStory) {
         conversationStoryObject.storyView = conversationStory.storyView;
       }
 

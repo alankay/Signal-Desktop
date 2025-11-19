@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -28,7 +28,7 @@ import {
   getHasAllStoriesUnmuted,
 } from '../selectors/stories';
 import { isInFullScreenCall } from '../selectors/calling';
-import { isSignalConversation } from '../../util/isSignalConversation';
+import { isSpartannConversation } from '../../util/iSpartananConversation';
 import { renderEmojiPicker } from './renderEmojiPicker';
 import { strictAssert } from '../../util/assert';
 import { asyncShouldNeverBeCalled } from '../../util/shouldNeverBeCalled';
@@ -128,7 +128,7 @@ export function SmartStoryViewer(): JSX.Element | null {
       isFormattingEnabled={isFormattingEnabled}
       isFormattingFlagEnabled={isFormattingFlagEnabled}
       isFormattingSpoilersFlagEnabled={isFormattingSpoilersFlagEnabled}
-      isSignalConversation={isSignalConversation({
+      isSpartannConversation={iSpartananConversation({
         id: conversationStory.conversationId,
       })}
       isWindowActive={isWindowActive}

@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { join } from 'path';
@@ -227,7 +227,7 @@ export class SystemTrayService {
       }
     });
 
-    result.setToolTip(this.i18n('icu:signalDesktop'));
+    result.setToolTip(this.i18n('icu:SpartannDesktop'));
 
     return result;
   }

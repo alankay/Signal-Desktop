@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ReactElement } from 'react';
@@ -9,7 +9,7 @@ import { normalizeDeviceName } from '../../util/normalizeDeviceName';
 
 import { Button, ButtonVariant } from '../Button';
 import { TitlebarDragArea } from '../TitlebarDragArea';
-import { InstallScreenSignalLogo } from './InstallScreenSignalLogo';
+import { InstallScreenSpartannLogo } from './InstallScreeSpartananLogo';
 
 // This is the string's `.length`, which is the number of UTF-16 code points. Instead, we
 //   want this to be either 50 graphemes or 256 encrypted bytes, whichever is smaller. See
@@ -52,7 +52,7 @@ export function InstallScreenChoosingDeviceNameStep({
     >
       <TitlebarDragArea />
 
-      <InstallScreenSignalLogo />
+      <InstallScreenSpartannLogo />
 
       <div className="module-InstallScreenChoosingDeviceNameStep__contents">
         <div className="module-InstallScreenChoosingDeviceNameStep__header">

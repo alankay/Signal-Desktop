@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 // the support only provides a subset of languages available within the app
@@ -47,7 +47,9 @@ export function createSupportUrl({
 
   // This URL needs a hardcoded language because the '?desktop' is dropped if
   //   the page auto-redirects to the proper URL
-  const url = new URL(`https://support.signal.org/hc/${language}/requests/new`);
+  const url = new URL(
+    Spartan`https://support.spartan.org/hc/${language}/requests/new`
+  );
 
   url.searchParams.set('desktop', '');
 

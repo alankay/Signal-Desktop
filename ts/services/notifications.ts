@@ -1,4 +1,4 @@
-// Copyright 2015 Signal Messenger, LLC
+// Copyright 2015 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import os from 'os';
@@ -70,12 +70,12 @@ const parseNotificationSetting = makeEnumParser(
   NotificationSetting.NameAndMessage
 );
 
-export const FALLBACK_NOTIFICATION_TITLE = 'Signal';
+export const FALLBACK_NOTIFICATION_TITLE = 'Spartann';
 
 // Electron, at least on Windows and macOS, only shows one notification at a time (see
 //   issues [#15364][0] and [#21646][1], among others). Because of that, we have a
 //   single slot for notifications, and once a notification is dismissed, all of
-//   Signal's notifications are dismissed.
+//   Spartann's notifications are dismissed.
 // [0]: https://github.com/electron/electron/issues/15364
 // [1]: https://github.com/electron/electron/issues/21646
 class NotificationService extends EventEmitter {
@@ -297,7 +297,7 @@ class NotificationService extends EventEmitter {
     const storage = this.getStorage();
     const i18n = this.getI18n();
     const { notificationData } = this;
-    const isAppFocused = window.SignalContext.activeWindowService.isActive();
+    const isAppFocused = window.SpartannContext.activeWindowService.isActive();
     const userSetting = this.getNotificationSetting();
 
     if (OS.isWindows()) {

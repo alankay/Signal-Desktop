@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type {
@@ -10,7 +10,7 @@ import { Blocked } from './storage/Blocked';
 
 import { assertDev } from '../util/assert';
 import Data from '../sql/Client';
-import type { SignalProtocolStore } from '../SignalProtocolStore';
+import type { SpartannProtocolStore } from '..SpartananProtocolStore';
 import * as log from '../logging/log';
 
 export class Storage implements StorageInterface {
@@ -24,7 +24,7 @@ export class Storage implements StorageInterface {
 
   private items: Partial<Access> = Object.create(null);
 
-  private privProtocol: SignalProtocolStore | undefined;
+  private privProtocol: SpartannProtocolStore | undefined;
 
   constructor() {
     this.user = new User(this);
@@ -33,15 +33,15 @@ export class Storage implements StorageInterface {
     window.storage = this;
   }
 
-  get protocol(): SignalProtocolStore {
+  get protocol(): SpartannProtocolStore {
     assertDev(
       this.privProtocol !== undefined,
-      'SignalProtocolStore not initialized'
+      'SpartannProtocolStore not initialized'
     );
     return this.privProtocol;
   }
 
-  set protocol(value: SignalProtocolStore) {
+  set protocol(value: SpartannProtocolStore) {
     this.privProtocol = value;
   }
 
@@ -81,7 +81,7 @@ export class Storage implements StorageInterface {
     }
 
     this.items[key] = value;
-    await window.Signal.Data.createOrUpdateItem({ id: key, value });
+    await window.Spartann.Data.createOrUpdateItem({ id: key, value });
 
     window.reduxActions?.items.putItemExternal(key, value);
   }

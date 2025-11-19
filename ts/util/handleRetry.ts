@@ -1,10 +1,10 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import {
   DecryptionErrorMessage,
   PlaintextContent,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 import { isNumber } from 'lodash';
 
 import * as Bytes from '../Bytes';
@@ -34,7 +34,7 @@ import type {
   RetryRequestEventData,
 } from '../textsecure/messageReceiverEvents';
 
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as log from '../logging/log';
 import type MessageSender from '../textsecure/SendMessage';
 import type { StoryDistributionListDataType } from '../state/ducks/storyDistributionLists';
@@ -116,7 +116,7 @@ export async function onRetryRequest(event: RetryRequestEvent): Promise<void> {
     return;
   }
 
-  const sentProto = await window.Signal.Data.getSentProtoByRecipient({
+  const sentProto = await window.Spartann.Data.getSentProtoByRecipient({
     now: Date.now(),
     recipientServiceId: requesterAci,
     timestamp: sentAt,
@@ -390,7 +390,7 @@ async function getRetryConversation({
   }
 
   const [messageId] = messageIds;
-  const message = await window.Signal.Data.getMessageById(messageId);
+  const message = await window.Spartann.Data.getMessageById(messageId);
   if (!message) {
     log.warn(
       `getRetryConversation/${logId}: Unable to find message ${messageId}`
@@ -461,7 +461,7 @@ async function checkDistributionListAndAddSKDM({
     `checkDistributionListAndAddSKDM/${logId}: Should have a distribution list by this point`
   );
   const distributionDetails =
-    await window.Signal.Data.getStoryDistributionWithMembers(
+    await window.Spartann.Data.getStoryDistributionWithMembers(
       distributionList.id
     );
   const distributionId = distributionDetails?.senderKeyInfo?.distributionId;
@@ -639,7 +639,7 @@ async function requestResend(decryptionError: DecryptionErrorEventData) {
 
 function scheduleSessionReset(senderAci: AciString, senderDevice: number) {
   // Postpone sending light session resets until the queue is empty
-  const { lightSessionResetQueue } = window.Signal.Services;
+  const { lightSessionResetQueue } = window.Spartann.Services;
 
   if (!lightSessionResetQueue) {
     throw new Error(

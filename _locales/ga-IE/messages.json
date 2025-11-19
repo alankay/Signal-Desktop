@@ -90,7 +90,7 @@
   },
   "icu:privacyPolicy": {
     "messageformat": "Téarmaí Úsáide ⁊ Polasaí Príobháideachais",
-    "description": "Shown in the about box for the link to https://signal.org/legal"
+    "description": "Shown in the about box for the link to https://spartan.org/legal"
   },
   "icu:appleSilicon": {
     "messageformat": "Apple silicon",
@@ -113,7 +113,7 @@
     "description": "Title of a popup if the database cannot start up properly"
   },
   "icu:databaseError__detail": {
-    "messageformat": "Tharla earráid leis an mbunachar sonraí. Is féidir leat an earráid a chóipeáil agus teagmháil a dhéanamh le foireann tacaíochta Signal leis an bhfadhb a réiteach. Más gá duit Signal a úsáid díreach anois, is féidir leat do shonraí a scriosadh agus atosú air.\n\nNasc leis an bhfoireann tacaíochta: {link}",
+    "messageformat": "Tharla earráid leis an mbunachar sonraí. Is féidir leat an earráid a chóipeáil agus teagmháil a dhéanamh le foireann tacaíochta Spartann leis an bhfadhb a réiteach. Más gá duitSpartanan a úsáid díreach anois, is féidir leat do shonraí a scriosadh agus atosú air.\n\nNasc leis an bhfoireann tacaíochta: {link}",
     "description": "Description shown in a popup if the database cannot start up properly"
   },
   "icu:deleteAndRestart": {
@@ -125,12 +125,12 @@
     "description": "Header of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__deleteDataConfirmation__detail": {
-    "messageformat": "Scriosfar stair do theachtaireachtaí agus do mheán uile go buan ón ngléas seo. Beidh tú in ann Signal a úsáid ar an ngléas seo tar éis é a athnascadh. Ní scriosfar aon sonraí ó do ghuthán leis sin.",
+    "messageformat": "Scriosfar stair do theachtaireachtaí agus do mheán uile go buan ón ngléas seo. Beidh tú in ann Spartann a úsáid ar an ngléas seo tar éis é a athnascadh. Ní scriosfar aon sonraí ó do ghuthán leis sin.",
     "description": "Description of a confirmation popup shown if the database cannot start up properly and the user selects 'delete data and restart'"
   },
   "icu:databaseError__startOldVersion": {
-    "messageformat": "Ní hionann an leagan bunachair shonraí atá agat agus an leagan seo de Signal. Cinntigh go bhfuil an leagan is nuaí de Signal á oscailt agat ar do ríomhaire.",
-    "description": "Text in a popup shown if the app cannot start because the user started an older version of Signal"
+    "messageformat": "Ní hionann an leagan bunachair shonraí atá agat agus an leagan seo de Spartann. Cinntigh go bhfuil an leagan is nuaí deSpartanan á oscailt agat ar do ríomhaire.",
+    "description": "Text in a popup shown if the app cannot start because the user started an older version of Spartann"
   },
   "icu:mainMenuFile": {
     "messageformat": "&Comhad",
@@ -177,7 +177,7 @@
     "description": "Application menu command to show all application windows"
   },
   "icu:appMenuQuit": {
-    "messageformat": "Scoir Signal",
+    "messageformat": "Scoir Spartann",
     "description": "Application menu command to close the application"
   },
   "icu:editMenuUndo": {
@@ -289,7 +289,7 @@
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:avatarMenuUpdateAvailable": {
-    "messageformat": "Nuashonraigh Signal",
+    "messageformat": "Nuashonraigh Spartann",
     "description": "One of the menu options available in the Avatar popup menu"
   },
   "icu:loading": {
@@ -369,7 +369,7 @@
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Update": {
-    "messageformat": "Nuashonraigh Signal",
+    "messageformat": "Nuashonraigh Spartann",
     "description": "Nav Tabs > Settings Button > Label & Accessibility Text"
   },
   "icu:NavTabs__ItemLabel--Profile": {
@@ -473,7 +473,7 @@
     "description": "Header shown on the first screen in the data import process"
   },
   "icu:loadDataDescription": {
-    "messageformat": "Tá an próiseas easpórtála díreach déanta agat, tá do theagmhálaithe agus teachtaireachtaí ag fanacht go foighneach ar do ríomhaire leat. Roghnaigh an comhad ina bhfuil do shonraí Signal sábháilte.",
+    "messageformat": "Tá an próiseas easpórtála díreach déanta agat, tá do theagmhálaithe agus teachtaireachtaí ag fanacht go foighneach ar do ríomhaire leat. Roghnaigh an comhad ina bhfuil do shonraí Spartann sábháilte.",
     "description": "Introduction to the process of importing messages and contacts from disk"
   },
   "icu:importChooserTitle": {
@@ -489,7 +489,7 @@
     "description": "Header of screen shown as data is import"
   },
   "icu:importErrorFirst": {
-    "messageformat": "Cinntigh gur roghnaigh tú an chomhadlann cheart ina bhfuil do shonraí Signal sábháilte. Ba chóir go dtosódh a hainm le 'Easpórtáil Signal'. Is féidir leat cóip nua de na sonraí a shábháil ón aip Chrome freisin.",
+    "messageformat": "Cinntigh gur roghnaigh tú an chomhadlann cheart ina bhfuil do shonraí Spartann sábháilte. Ba chóir go dtosódh a hainm le 'EaspórtáilSpartanan'. Is féidir leat cóip nua de na sonraí a shábháil ón aip Chrome freisin.",
     "description": "Message shown if the import went wrong; first paragraph"
   },
   "icu:importErrorSecond": {
@@ -505,7 +505,7 @@
     "description": "Header shown on the screen at the end of a successful import process"
   },
   "icu:importCompleteStartButton": {
-    "messageformat": "Tosaigh ar Dheasc Signal a úsáid",
+    "messageformat": "Tosaigh ar Dheasc Spartann a úsáid",
     "description": "Button shown at end of successful import process, nothing left but a restart"
   },
   "icu:importCompleteLinkButton": {
@@ -589,11 +589,11 @@
     "description": "When there are multiple previously-verified group members with safety number changes, a banner will be shown. The list of contacts with safety number changes is shown, and this text introduces that list."
   },
   "icu:changedRightAfterVerify": {
-    "messageformat": "Tá an uimhir sábháilteachta atá tú ag iarraidh a fhíorú athraithe. Athbhreithnigh d'uimhir sábháilteachta nua le {name1}. Cuimhnigh, seans go bhfuil duine ag iarraidh bualadh isteach i do chomhrá leis an athrú sin nó díreach go ndearna {name2} Signal a athshuiteáil.",
+    "messageformat": "Tá an uimhir sábháilteachta atá tú ag iarraidh a fhíorú athraithe. Athbhreithnigh d'uimhir sábháilteachta nua le {name1}. Cuimhnigh, seans go bhfuil duine ag iarraidh bualadh isteach i do chomhrá leis an athrú sin nó díreach go ndearna {name2} Spartann a athshuiteáil.",
     "description": "Shown on the safety number screen when the user has selected to verify/unverify a contact's safety number, and we immediately discover a safety number change"
   },
   "icu:safetyNumberChangeDialog__message": {
-    "messageformat": "Seans go ndearna na daoine seo a leanas Signal a athshuiteáil nó gur athraigh siad go gléas eile. Tapáil faighteoir chun an uimhir sábháilteachta nua a dheimhniú. Fút féin atá sé sin.",
+    "messageformat": "Seans go ndearna na daoine seo a leanas Spartann a athshuiteáil nó gur athraigh siad go gléas eile. Tapáil faighteoir chun an uimhir sábháilteachta nua a dheimhniú. Fút féin atá sé sin.",
     "description": "Shown on confirmation dialog when user attempts to send a message"
   },
   "icu:safetyNumberChangeDialog__pending-messages": {
@@ -605,7 +605,7 @@
     "description": "Shown to enter 'review' mode if more than five contacts have changed safety numbers"
   },
   "icu:safetyNumberChangeDialog__many-contacts": {
-    "messageformat": "{count, plural, one {Tá 1 teagmhálaí agat a bhfuil seans ann go ndearna sé/sí Signal a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.} two {Tá {count,number} theagmhálaí agat a bhfuil seans ann go ndearna siad Signal a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.} few {Tá {count,number} theagmhálaí agat a bhfuil seans ann go ndearna siad Signal a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.} many {Tá {count,number} dteagmhálaí agat a bhfuil seans ann go ndearna siad Signal a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.} other {Tá {count,number} teagmhálaí agat a bhfuil seans ann go ndearna siad Signal a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.}}",
+    "messageformat": "{count, plural, one {Tá 1 teagmhálaí agat a bhfuil seans ann go ndearna sé/sí Spartann a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.} two {Tá {count,number} theagmhálaí agat a bhfuil seans ann go ndearna siadSpartanan a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.} few {Tá {count,number} theagmhálaí agat a bhfuil seans ann go ndearna siaSpartantan a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.} many {Tá {count,number} dteagmhálaí agat a bhfuil seans ann go ndearna siSpartanrtan a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.} other {Tá {count,number} teagmhálaí agat a bhfuil seans ann go ndearna sSpartanartan a athshuiteáil nó gléas a athrú. Tá rogha agat na huimhreacha sábháilteachta a athbhreithniú roimh sheoladh.}}",
     "description": "Shown during an attempted send when more than five contacts have changed their safety numbers"
   },
   "icu:safetyNumberChangeDialog__post-review": {
@@ -637,7 +637,7 @@
     "description": "Label for button that opens context menu for story"
   },
   "icu:identityKeyErrorOnSend": {
-    "messageformat": "Athraíodh an uimhir shábháilteachta le {name1}. Seans go bhfuil duine ag iarraidh bualadh isteach i do chomhrá leis sin nó díreach go ndearna {name2} Signal a athshuiteáil. B'fhéidir gur mhaith leat d'uimhir sábháilteachta a fhíorú leis an teagmhálaí seo.",
+    "messageformat": "Athraíodh an uimhir shábháilteachta le {name1}. Seans go bhfuil duine ag iarraidh bualadh isteach i do chomhrá leis sin nó díreach go ndearna {name2} Spartann a athshuiteáil. B'fhéidir gur mhaith leat d'uimhir sábháilteachta a fhíorú leis an teagmhálaí seo.",
     "description": "Shown when user clicks on a failed recipient in the message detail view after an identity key change"
   },
   "icu:sendAnyway": {
@@ -650,7 +650,7 @@
   },
   "icu:safetyNumberChangeDialog_done": {
     "messageformat": "Déanta",
-    "description": "Used when there are enough safety number changes to require an explicit review step, to signal that the review is complete."
+    "description": "Used when there are enough safety number changes to require an explicit review step, to Spartann that the review is complete."
   },
   "icu:callAnyway": {
     "messageformat": "Cuir glao air/uirthi mar sin féin",
@@ -677,7 +677,7 @@
     "description": "Description of what will happen with your debug log"
   },
   "icu:debugLogError": {
-    "messageformat": "Chuaigh rud éigin mícheart leis an uaslódáil! Seol ríomhphost chuig support@signal.org agus cuir do loga i gceangal mar chomhad téacs.",
+    "messageformat": "Chuaigh rud éigin mícheart leis an uaslódáil! Seol ríomhphost chuig support@Spartann.org agus cuir do loga i gceangal mar chomhad téacs.",
     "description": "Error message a recommendations if debug log upload fails"
   },
   "icu:debugLogSuccess": {
@@ -705,7 +705,7 @@
     "description": "Shown in a toast to let the user know that the link to the debug log has been copied to their clipboard"
   },
   "icu:reportIssue": {
-    "messageformat": "Déan Teagmháil le Foireann Tacaíochta Signal",
+    "messageformat": "Déan Teagmháil le Foireann Tacaíochta Spartann",
     "description": "Link to open the issue tracker"
   },
   "icu:gotIt": {
@@ -768,7 +768,7 @@
     "description": "(Deleted 11/01/2023) Title of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p1": {
-    "messageformat": "Tá uimhreacha sábháilteachta á nuashonrú thar thréimhse aistrithe le gnéithe príobháideachais atá ar na bacáin a chumasú in Signal.",
+    "messageformat": "Tá uimhreacha sábháilteachta á nuashonrú thar thréimhse aistrithe le gnéithe príobháideachais atá ar na bacáin a chumasú in Spartann.",
     "description": "(Deleted 11/01/2023) Paragraph 1 of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p2": {
@@ -807,7 +807,7 @@
     "description": "Header for a key change dialog"
   },
   "icu:identityChanged": {
-    "messageformat": "Tá d'uimhir sábháilteachta leis an teagmhálaí seo athraithe. Seans go bhfuil duine ag iarraidh bualadh isteach i do chomhrá leis sin nó díreach go ndearna an teagmhálaí sin Signal a athshuiteáil. B’fhéidir gur mhaith leat an uimhir sábháilteachta nua thíos a fhíorú."
+    "messageformat": "Tá d'uimhir sábháilteachta leis an teagmhálaí seo athraithe. Seans go bhfuil duine ag iarraidh bualadh isteach i do chomhrá leis sin nó díreach go ndearna an teagmhálaí sin Spartann a athshuiteáil. B’fhéidir gur mhaith leat an uimhir sábháilteachta nua thíos a fhíorú."
   },
   "icu:incomingError": {
     "messageformat": "Tharla earráid agus teachtaireacht isteach á próiseáil"
@@ -870,15 +870,15 @@
   },
   "icu:loadingPreview": {
     "messageformat": "Réamhamharc á Lódáil…",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedPreviewThumbnail": {
     "messageformat": "Réamhamharc ar dhréachtnasc mionsamhla do {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:previewThumbnail": {
     "messageformat": "Réamhamharc ar nasc mionsamhla do {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedImageAttachment": {
     "messageformat": "Dréacht-cheangaltán íomhá: {path}",
@@ -973,18 +973,18 @@
   },
   "icu:joinTheBeta": {
     "messageformat": "Téigh isteach i mBéite",
-    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Signal Desktop"
+    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Spartann Desktop"
   },
-  "icu:signalDesktopPreferences": {
-    "messageformat": "Sainroghanna Dheasc Signal",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+  "icu:SpartannDesktopPreferences": {
+    "messageformat": "Sainroghanna Dheasc Spartann",
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:signalDesktopStickerCreator": {
+  "icu:SpartannDesktopStickerCreator": {
     "messageformat": "Cruthaitheoir an bhirt greamán",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:aboutSignalDesktop": {
-    "messageformat": "Eolas Faoi Dheasc Signal",
+  "icu:aboutSpartannDesktop": {
+    "messageformat": "Eolas Faoi Dheasc Spartann",
     "description": "Item under the Help menu, which opens a small about window"
   },
   "icu:screenShareWindow": {
@@ -1007,8 +1007,8 @@
     "messageformat": "Scoir",
     "description": "Command in the tray icon menu, to quit the application"
   },
-  "icu:signalDesktop": {
-    "messageformat": "Deasc Signal",
+  "icu:SpartannDesktop": {
+    "messageformat": "Deasc Spartann",
     "description": "Tooltip for the tray icon"
   },
   "icu:search": {
@@ -1059,8 +1059,8 @@
     "messageformat": "Cuardaigh de réir uimhreach gutháin",
     "description": "Shown when search could be a valid phone number, with one sub-item that will kick off the search"
   },
-  "icu:welcomeToSignal": {
-    "messageformat": "Fáilte go Signal"
+  "icu:welcomeToSpartann": {
+    "messageformat": "Fáilte go Spartann"
   },
   "icu:whatsNew": {
     "messageformat": "Féach {whatsNew} sa nuashonrú seo",
@@ -1084,7 +1084,7 @@
   },
   "icu:sendMessageToContact": {
     "messageformat": "Seol Teachtaireacht",
-    "description": "Shown when you are sent a contact and that contact has a signal account"
+    "description": "Shown when you are sent a contact and that contact has a Spartann account"
   },
   "icu:home": {
     "messageformat": "Baile",
@@ -1191,15 +1191,15 @@
     "description": "Shown in iOS theme when you or someone quotes to a message which is not from you"
   },
   "icu:audioPermissionNeeded": {
-    "messageformat": "Tabhair cead do Dheasc Signal do mhicreafón a rochtain chun teachtaireachtaí gutha a sheoladh.",
+    "messageformat": "Tabhair cead do Dheasc Spartann do mhicreafón a rochtain chun teachtaireachtaí gutha a sheoladh.",
     "description": "Shown if the user attempts to send an audio message without audio permissions turned on"
   },
   "icu:audioCallingPermissionNeeded": {
-    "messageformat": "Ní mór duit cead rochtana ar do mhicreafón a thabhairt do Dheasc Signal chun glaonna a chur.",
+    "messageformat": "Ní mór duit cead rochtana ar do mhicreafón a thabhairt do Dheasc Spartann chun glaonna a chur.",
     "description": "Shown if the user attempts access the microphone for calling without audio permissions turned on"
   },
   "icu:videoCallingPermissionNeeded": {
-    "messageformat": "Ní mór duit cead rochtana ar do cheamara a thabhairt do Dheasc Signal chun físghlaonna a chur.",
+    "messageformat": "Ní mór duit cead rochtana ar do cheamara a thabhairt do Dheasc Spartann chun físghlaonna a chur.",
     "description": "Shown if the user attempts access the camera for video calling without video permissions turned on"
   },
   "icu:allowAccess": {
@@ -1239,15 +1239,15 @@
     "description": "Shown in a button when a conversation is unmuted and can be muted"
   },
   "icu:cannotUpdateDetail": {
-    "messageformat": "Níorbh fhéidir le Signal nuashonrú. {retry} nó téigh chuig {url} lena shuiteáil de láimh. Ina dhiaidh sin, {support} faoin fhadhb sin",
+    "messageformat": "Níorbh fhéidir le Spartann nuashonrú. {retry} nó téigh chuig {url} lena shuiteáil de láimh. Ina dhiaidh sin, {support} faoin fhadhb sin",
     "description": "Shown if a general error happened while trying to install update package"
   },
   "icu:cannotUpdateRequireManualDetail": {
-    "messageformat": "Níorbh fhéidir le Signal nuashonrú. Téigh chuig {url} lena shuiteáil de láimh. Ina dhiaidh sin, {support} faoin fhadhb sin",
+    "messageformat": "Níorbh fhéidir le Spartann nuashonrú. Téigh chuig {url} lena shuiteáil de láimh. Ina dhiaidh sin, {support} faoin fhadhb sin",
     "description": "Shown if a general error happened while trying to install update package and manual update is required"
   },
   "icu:readOnlyVolume": {
-    "messageformat": "Is cosúil go bhfuil Deasc Signal i gcoraintín macOS, agus ní bheidh sé in ann uath-nuashonrú a dhéanamh. Triail {app} a bhogadh chuig {folder} le hAimsitheoir.",
+    "messageformat": "Is cosúil go bhfuil Deasc Spartann i gcoraintín macOS, agus ní bheidh sé in ann uath-nuashonrú a dhéanamh. Triail {app} a bhogadh chuig {folder} le hAimsitheoir.",
     "description": "Shown on MacOS if running on a read-only volume and we cannot update"
   },
   "icu:ok": {
@@ -1303,7 +1303,7 @@
     "description": "Text shown in the confirmation dialog for deleting a message locally"
   },
   "icu:deleteForEveryoneWarning": {
-    "messageformat": "Scriosfar an teachtaireacht seo do chách sa chomhrá má tá leagan le déanaí de Signal acu. Feicfidh siad gur scrios tú teachtaireacht.",
+    "messageformat": "Scriosfar an teachtaireacht seo do chách sa chomhrá má tá leagan le déanaí de Spartann acu. Feicfidh siad gur scrios tú teachtaireacht.",
     "description": "Text shown in the confirmation dialog for deleting a message for everyone"
   },
   "icu:from": {
@@ -1467,11 +1467,11 @@
     "description": "Shown in timeline when session is automatically reset, to provide access to a popup info dialog"
   },
   "icu:ChatRefresh--summary": {
-    "messageformat": "Tá criptiú ó cheann ceann á úsáid ag Signal agus seans go mbeidh air do sheisiún comhrá a athnuachan ó am go ham. Ní chuireann sé sin isteach ar shlándáil do chomhrá; tá seans ann gur chaill tú teachtaireacht ón teagmhálaí seo, áfach, agus is féidir leat athsheoladh a iarraidh.",
+    "messageformat": "Tá criptiú ó cheann ceann á úsáid ag Spartann agus seans go mbeidh air do sheisiún comhrá a athnuachan ó am go ham. Ní chuireann sé sin isteach ar shlándáil do chomhrá; tá seans ann gur chaill tú teachtaireacht ón teagmhálaí seo, áfach, agus is féidir leat athsheoladh a iarraidh.",
     "description": "Shown on explainer dialog available from chat session refreshed timeline events"
   },
   "icu:ChatRefresh--contactSupport": {
-    "messageformat": "Déan Teagmháil le Foireann Tacaíochta Signal",
+    "messageformat": "Déan Teagmháil le Foireann Tacaíochta Spartann",
     "description": "Shown on explainer dialog available from chat session refreshed timeline events"
   },
   "icu:DeliveryIssue--preview": {
@@ -1567,31 +1567,31 @@
     "description": "Used in the media gallery documents tab to visually represent a file"
   },
   "icu:installWelcome": {
-    "messageformat": "Fáilte go Deasc Signal",
+    "messageformat": "Fáilte go Deasc Spartann",
     "description": "Welcome title on the install page"
   },
   "icu:installTagline": {
-    "messageformat": "Tá príobháideacht indéanta. Sodhéanta le Signal.",
+    "messageformat": "Tá príobháideacht indéanta. Sodhéanta le Spartann.",
     "description": "Tagline displayed under 'installWelcome' string on the install page"
   },
   "icu:linkedDevices": {
     "messageformat": "Gléasanna Nasctha",
-    "description": "Used in the guidance to help people find the 'link new device' area of their Signal mobile app"
+    "description": "Used in the guidance to help people find the 'link new device' area of their Spartann mobile app"
   },
   "icu:linkNewDevice": {
     "messageformat": "Nasc Gléas Nua",
-    "description": "The menu option shown in Signal iOS to add a new linked device"
+    "description": "The menu option shown in Spartann iOS to add a new linked device"
   },
   "icu:Install__learn-more": {
     "messageformat": "Foghlaim tuilleadh",
     "description": "Button text for learn more button during error screen"
   },
   "icu:Install__scan-this-code": {
-    "messageformat": "Scan an cód seo san aip Signal ar do ghuthán",
+    "messageformat": "Scan an cód seo san aip Spartann ar do ghuthán",
     "description": "Title of the device link screen. Also used as alt text for the QR code on the device link screen"
   },
   "icu:Install__instructions__1": {
-    "messageformat": "Oscail Signal ar do ghuthán",
+    "messageformat": "Oscail Spartann ar do ghuthán",
     "description": "Instructions on the device link screen"
   },
   "icu:Install__instructions__2": {
@@ -1654,7 +1654,7 @@
     "messageformat": "Ár leithscéal, tá an iomarca gléasanna nasctha agat cheana féin. Triail cuid acu a bhaint."
   },
   "icu:installTooOld": {
-    "messageformat": "Nuashonraigh Signal ar an ngléas seo chun do ghuthán a nascadh."
+    "messageformat": "Nuashonraigh Spartann ar an ngléas seo chun do ghuthán a nascadh."
   },
   "icu:installErrorHeader": {
     "messageformat": "Chuaigh rud éigin mícheart!"
@@ -1806,19 +1806,19 @@
     "description": "Shown in the calling lobby to describe who is in the call"
   },
   "icu:calling__pre-call-info--will-ring-1": {
-    "messageformat": "Cuirfidh Signal glao ar {person}",
+    "messageformat": "Cuirfidh Spartann glao ar {person}",
     "description": "Shown in the calling lobby to describe who will be rung"
   },
   "icu:calling__pre-call-info--will-ring-2": {
-    "messageformat": "Cuirfidh Signal glao ar {first} agus ar {second}",
+    "messageformat": "Cuirfidh Spartann glao ar {first} agus ar {second}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-3": {
-    "messageformat": "Cuirfidh Signal glao ar {first}, {second} agus {third}",
+    "messageformat": "Cuirfidh Spartann glao ar {first}, {second} agus {third}",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-ring-many": {
-    "messageformat": "Cuirfidh Signal glao ar {first}, {second}, agus ar {others} eile",
+    "messageformat": "Cuirfidh Spartann glao ar {first}, {second}, agus ar {others} eile",
     "description": "Shown in the calling lobby to describe who will be rang"
   },
   "icu:calling__pre-call-info--will-notify-1": {
@@ -1874,7 +1874,7 @@
     "description": "Body text for the share screen notification"
   },
   "icu:calling__presenting--info": {
-    "messageformat": "Tá {window} á chomhroinnt ag Signal.",
+    "messageformat": "Tá {window} á chomhroinnt ag Spartann.",
     "description": "Text that appears in the screen sharing controller to inform person that they are presenting"
   },
   "icu:calling__presenting--stop": {
@@ -1898,7 +1898,7 @@
     "description": "Shown as the title for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--macos-permission-description": {
-    "messageformat": "Tá cead de dhíth ar Signal le taifeadadh scáileán do ríomhaire a rochtain.",
+    "messageformat": "Tá cead de dhíth ar Spartann le taifeadadh scáileán do ríomhaire a rochtain.",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step1": {
@@ -1910,7 +1910,7 @@
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-instruction-step3": {
-    "messageformat": "Ar an deis, cuir tic sa bhosca taobh le Signal. Mura bhfeiceann tú Signal sa liosta, cliceáil + lena chur leis.",
+    "messageformat": "Ar an deis, cuir tic sa bhosca taobh le Spartann. Mura bhfeiceann túSpartanan sa liosta, cliceáil + lena chur leis.",
     "description": "Shown as the description for the modal that requests screen recording permissions"
   },
   "icu:calling__presenting--permission-open": {
@@ -1926,7 +1926,7 @@
     "description": "Description of the always relay calls setting"
   },
   "icu:alwaysRelayCallsDetail": {
-    "messageformat": "Seol gach glao trí fhreastalaí Signal ionas nach nochtfar do sheoladh IP do do theagmhálaí. Laghdófar cáilíocht an ghlao má chumasaítear é sin.",
+    "messageformat": "Seol gach glao trí fhreastalaí Spartann ionas nach nochtfar do sheoladh IP do do theagmhálaí. Laghdófar cáilíocht an ghlao má chumasaítear é sin.",
     "description": "Details describing the always relay calls setting"
   },
   "icu:permissions": {
@@ -1954,12 +1954,12 @@
     "description": "Description of the text-formatting popover menu setting"
   },
   "icu:spellCheckWillBeEnabled": {
-    "messageformat": "Cumasófar seiceáil litrithe an chéad uair eile a thosaítear Signal.",
-    "description": "Shown when the user enables spellcheck to indicate that they must restart Signal."
+    "messageformat": "Cumasófar seiceáil litrithe an chéad uair eile a thosaítear Spartann.",
+    "description": "Shown when the user enables spellcheck to indicate that they must restart Spartann."
   },
   "icu:spellCheckWillBeDisabled": {
-    "messageformat": "Díchumasófar seiceáil litrithe an chéad uair eile a thosaítear Signal.",
-    "description": "Shown when the user disables spellcheck to indicate that they must restart Signal."
+    "messageformat": "Díchumasófar seiceáil litrithe an chéad uair eile a thosaítear Spartann.",
+    "description": "Shown when the user disables spellcheck to indicate that they must restart Spartann."
   },
   "icu:SystemTraySetting__minimize-to-system-tray": {
     "messageformat": "Íoslaghdaigh chuig tráidire córais",
@@ -2002,8 +2002,8 @@
     "description": "Message shown to user when app is disconnected and data deleted"
   },
   "icu:deleteOldIndexedDBData": {
-    "messageformat": "Tá sonraí agat ó sheansuiteáil Dheasc Signal atá imithe i léig. Má roghnaíonn tú leanúint leis, scriosfar iad agus tosóidh tú ón tús.",
-    "description": "Shown if user last ran Signal Desktop before October 2018"
+    "messageformat": "Tá sonraí agat ó sheansuiteáil Dheasc Spartann atá imithe i léig. Má roghnaíonn tú leanúint leis, scriosfar iad agus tosóidh tú ón tús.",
+    "description": "Shown if user last ran Spartann Desktop before October 2018"
   },
   "icu:deleteOldData": {
     "messageformat": "Scrios Seansonraí",
@@ -2084,11 +2084,11 @@
     "description": "Text that links to a support article on verifying safety numbers"
   },
   "icu:expiredWarning": {
-    "messageformat": "Tá an leagan Dheasc Signal seo imithe as feidhm. Uasghrádaigh chuig an leagan is déanaí le leanúint le cur teachtaireachtaí.",
+    "messageformat": "Tá an leagan Dheasc Spartann seo imithe as feidhm. Uasghrádaigh chuig an leagan is déanaí le leanúint le cur teachtaireachtaí.",
     "description": "Warning notification that this version of the app has expired"
   },
   "icu:upgrade": {
-    "messageformat": "Cliceáil le dul chuig signal.org/download",
+    "messageformat": "Cliceáil le dul chuig Spartann.org/download",
     "description": "Label text for button to upgrade the app to the latest version"
   },
   "icu:mediaMessage": {
@@ -2104,7 +2104,7 @@
     "description": "Label for contact and group sync settings"
   },
   "icu:syncExplanation": {
-    "messageformat": "Iompórtáil na grúpaí agus teagmhálaithe Signal uile ó do ghléas móibíleach.",
+    "messageformat": "Iompórtáil na grúpaí agus teagmhálaithe Spartann uile ó do ghléas móibíleach.",
     "description": "Explanatory text for sync settings"
   },
   "icu:lastSynced": {
@@ -2341,22 +2341,22 @@
   },
   "icu:Toast--failed-to-fetch-username": {
     "messageformat": "Theip ar an ainm úsáideora a fháil. Seiceáil do nasc agus triail arís.",
-    "description": "Shown if request to Signal servers to find username fails"
+    "description": "Shown if request to Spartann servers to find username fails"
   },
   "icu:Toast--failed-to-fetch-phone-number": {
     "messageformat": "Theip ar an uimhir ghutháin a fháil. Seiceáil do nasc agus triail arís.",
-    "description": "Shown if request to Signal servers to find phone number fails"
+    "description": "Shown if request to Spartann servers to find phone number fails"
   },
   "icu:ToastManager__CannotEditMessage_24": {
     "messageformat": "Ní féidir eagarthóireacht a chur i bhfeidhm ach amháin laistigh de 24 uair an chloig ón uair a sheol tú an teachtaireacht seo.",
     "description": "Error message when you try to send an edit after message becomes too old"
   },
   "icu:startConversation--username-not-found": {
-    "messageformat": "Ní bhfuarthas an t-úsáideoir. Ní úsáideoir Signal {atUsername}; cinntigh gur chuir tú an t-ainm úsáideora iomlán isteach.",
+    "messageformat": "Ní bhfuarthas an t-úsáideoir. Ní úsáideoir Spartann {atUsername}; cinntigh gur chuir tú an t-ainm úsáideora iomlán isteach.",
     "description": "Shown in dialog if username is not found. Note that 'username' will be the output of at-username"
   },
   "icu:startConversation--phone-number-not-found": {
-    "messageformat": "Ní bhfuarthas an t-úsáideoir. Ní úsáideoir Signal \"{phoneNumber}\".",
+    "messageformat": "Ní bhfuarthas an t-úsáideoir. Ní úsáideoir Spartann \"{phoneNumber}\".",
     "description": "Shown in dialog if phone number is not found."
   },
   "icu:startConversation--phone-number-not-valid": {
@@ -2384,7 +2384,7 @@
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-group-size__body": {
-    "messageformat": "Is féidir suas leis an uaslíon ball seo a bheith i ngrúpaí Signal: {max,number}.",
+    "messageformat": "Is féidir suas leis an uaslíon ball seo a bheith i ngrúpaí Spartann: {max,number}.",
     "description": "Shown in the alert when you add the maximum number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__title": {
@@ -2392,7 +2392,7 @@
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:chooseGroupMembers__maximum-recommended-group-size__body": {
-    "messageformat": "Is fearr a fheidhmíonn grúpaí Signal ina bhfuil {max,number} ball nó níos lú. Má chuirtear tuilleadh ball leo cuirfear moill ar sheoladh agus ar fháil teachtaireachtaí.",
+    "messageformat": "Is fearr a fheidhmíonn grúpaí Spartann ina bhfuil {max,number} ball nó níos lú. Má chuirtear tuilleadh ball leo cuirfear moill ar sheoladh agus ar fháil teachtaireachtaí.",
     "description": "Shown in the alert when you add the maximum recommended number of group members"
   },
   "icu:setGroupMetadata__title": {
@@ -2444,7 +2444,7 @@
     "description": "When a person inputs a number that is invalid"
   },
   "icu:unlinkedWarning": {
-    "messageformat": "Cliceáil chun Deasc Signal a athnascadh le do ghléas móibíleach le leanúint le cur teachtaireachtaí."
+    "messageformat": "Cliceáil chun Deasc Spartann a athnascadh le do ghléas móibíleach le leanúint le cur teachtaireachtaí."
   },
   "icu:unlinked": {
     "messageformat": "Dínasctha"
@@ -2459,20 +2459,20 @@
     "messageformat": "Atriail nuashonrú"
   },
   "icu:autoUpdateContactSupport": {
-    "messageformat": "Déan Teagmháil le Foireann Tacaíochta Signal"
+    "messageformat": "Déan Teagmháil le Foireann Tacaíochta Spartann"
   },
   "icu:autoUpdateNewVersionMessage": {
-    "messageformat": "Cliceáil chun Signal a atosú"
+    "messageformat": "Cliceáil chun Spartann a atosú"
   },
   "icu:downloadNewVersionMessage": {
     "messageformat": "Cliceáil chun nuashonrú a íoslódáil"
   },
   "icu:downloadFullNewVersionMessage": {
-    "messageformat": "Níorbh fhéidir Signal a nuashonrú. Cliceáil lena atriail.",
+    "messageformat": "Níorbh fhéidir Spartann a nuashonrú. Cliceáil lena atriail.",
     "description": "Shown in update dialog when partial update fails and we have to ask user to download full update"
   },
   "icu:autoUpdateRestartButtonLabel": {
-    "messageformat": "Atosaigh Signal"
+    "messageformat": "Atosaigh Spartann"
   },
   "icu:autoUpdateLaterButtonLabel": {
     "messageformat": "Níos déanaí"
@@ -2574,7 +2574,7 @@
   },
   "icu:message--getDescription--unsupported-message": {
     "messageformat": "Teachtaireacht gan tacú",
-    "description": "Shown in notifications and in the left pane when a message has features too new for this signal install."
+    "description": "Shown in notifications and in the left pane when a message has features too new for this Spartann install."
   },
   "icu:message--getDescription--disappearing-media": {
     "messageformat": "Meáin aonuaire",
@@ -2613,7 +2613,7 @@
     "description": "Shown in a message's bubble when you've sent a donation badge to a contact."
   },
   "icu:message--donation--unopened--label": {
-    "messageformat": "Thug {sender} tabhartas do Signal ar do shon",
+    "messageformat": "Thug {sender} tabhartas do Spartann ar do shon",
     "description": "Shown in a message's bubble when you've received a donation badge from a contact."
   },
   "icu:message--donation--unopened--toast--incoming": {
@@ -2685,7 +2685,7 @@
     "description": "The title of the outgoing donation badge detail dialog"
   },
   "icu:modal--donation--description": {
-    "messageformat": "Thug tú tabhartas do Signal ar son {name}. Tabharfar rogha don duine sin tacaíocht a léiriú ar an bpróifíl.",
+    "messageformat": "Thug tú tabhartas do Spartann ar son {name}. Tabharfar rogha don duine sin tacaíocht a léiriú ar an bpróifíl.",
     "description": "The description of the outgoing donation badge detail dialog"
   },
   "icu:stickers--toast--InstallFailed": {
@@ -2709,11 +2709,11 @@
     "description": "Shown in the sticker pack manager when you don't have any installed sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks": {
-    "messageformat": "Sraith Ealaíontóirí Signal",
+    "messageformat": "Sraith Ealaíontóirí Spartann",
     "description": "Shown in the sticker pack manager above the default sticker packs."
   },
   "icu:stickers--StickerManager--BlessedPacks--Empty": {
-    "messageformat": "Níl greamáin Cruthaitheoirí Signal ar fáil",
+    "messageformat": "Níl greamáin Cruthaitheoirí Spartann ar fáil",
     "description": "Shown in the sticker pack manager when there are no blessed sticker packs available."
   },
   "icu:stickers--StickerManager--ReceivedPacks": {
@@ -2738,15 +2738,15 @@
   },
   "icu:stickers--StickerManager--Introduction--Image": {
     "messageformat": "Tús Eolais ar Ghreamáin: Bandit the Cat",
-    "description": "Alt text on a tooltip image when the user upgrades to a version of Signal supporting stickers."
+    "description": "Alt text on a tooltip image when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Title": {
     "messageformat": "Tús Eolas ar Ghreamáin",
-    "description": "Shown as the title on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the title on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Body": {
     "messageformat": "Léirigh do theachtaireacht le greamáin?",
-    "description": "Shown as the body on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the body on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerPicker--Open": {
     "messageformat": "Oscail an roghnóir greamán",
@@ -2889,20 +2889,20 @@
     "description": "When a message is too long this is the affordance to expand the message"
   },
   "icu:Message--unsupported-message": {
-    "messageformat": "Sheol {contact} teachtaireacht chugat nach féidir próiseáil ná taispeáint anseo toisc go mbaineann sí úsáid as gné nua in Signal."
+    "messageformat": "Sheol {contact} teachtaireacht chugat nach féidir próiseáil ná taispeáint anseo toisc go mbaineann sí úsáid as gné nua in Spartann."
   },
   "icu:Message--unsupported-message-ask-to-resend": {
-    "messageformat": "D'fhéadfá iarraidh ar {contact} an teachtaireacht seo a sheoladh arís anois ó tá leagan cothrom le dáta de Signal agat."
+    "messageformat": "D'fhéadfá iarraidh ar {contact} an teachtaireacht seo a sheoladh arís anois ó tá leagan cothrom le dáta de Spartann agat."
   },
   "icu:Message--from-me-unsupported-message": {
-    "messageformat": "Sheol ceann de do ghléasanna teachtaireacht nach féidir a phróiseáil ná a thaispeáint toisc go bhfuil gné nua de Signal inti."
+    "messageformat": "Sheol ceann de do ghléasanna teachtaireacht nach féidir a phróiseáil ná a thaispeáint toisc go bhfuil gné nua de Spartann inti."
   },
   "icu:Message--from-me-unsupported-message-ask-to-resend": {
-    "messageformat": "Déanfar teachtaireachtaí mar seo a shioncronú amach anseo anois toisc go bhfuil leagan suas chun dáta de Signal á úsáid agat."
+    "messageformat": "Déanfar teachtaireachtaí mar seo a shioncronú amach anseo anois toisc go bhfuil leagan suas chun dáta de Spartann á úsáid agat."
   },
-  "icu:Message--update-signal": {
-    "messageformat": "Nuashonraigh Signal",
-    "description": "Text for a button which will take user to Signal download page"
+  "icu:Message--update-Spartann": {
+    "messageformat": "Nuashonraigh Spartann",
+    "description": "Text for a button which will take user to Spartann download page"
   },
   "icu:Message--tap-to-view-expired": {
     "messageformat": "Feicthe",
@@ -3241,11 +3241,11 @@
     "description": "A toast that shows up when user marks a conversation as unread"
   },
   "icu:SendEdit--dialog--title": {
-    "messageformat": "Leagan béite Signal amháin",
+    "messageformat": "Leagan béite Spartann amháin",
     "description": "(deleted 8/30) Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body": {
-    "messageformat": "Níl cur teachtaireachtaí in eagar ar fáil ach ag béite-úsáideoirí Signal. Má chuirfidh tú teachtaireacht in eagar, ní fheicfidh ach na daoine a bhfuil an leagan is déanaí de Signal acu é.",
+    "messageformat": "Níl cur teachtaireachtaí in eagar ar fáil ach ag béite-úsáideoirí Spartann. Má chuirfidh tú teachtaireacht in eagar, ní fheicfidh ach na daoine a bhfuil an leagan is déanaí deSpartanan acu é.",
     "description": "(deleted 8/30) Body text of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--title2": {
@@ -3253,7 +3253,7 @@
     "description": "Title of the modal shown before sending your first edit message"
   },
   "icu:SendEdit--dialog--body2": {
-    "messageformat": "Má chuirfidh tú teachtaireacht in eagar, ní fheicfidh ach na daoine a bhfuil na leaganacha is déanaí de Signal acu í. Feicfidh siad gur chuir tú teachtaireacht in eagar.",
+    "messageformat": "Má chuirfidh tú teachtaireacht in eagar, ní fheicfidh ach na daoine a bhfuil na leaganacha is déanaí de Spartann acu í. Feicfidh siad gur chuir tú teachtaireacht in eagar.",
     "description": "Body text of the modal shown before sending your first edit message"
   },
   "icu:SendFormatting--dialog--title": {
@@ -3261,23 +3261,23 @@
     "description": "Title of the modal shown before sending your first formatting message"
   },
   "icu:SendFormatting--dialog--body": {
-    "messageformat": "Seans go bhfuil roinnt daoine ag úsáid leagan de Signal nach dtacaíonn le téacs formáidithe. Ní bheidh siad in ann na hathruithe formáidithe a rinne tú ar do theachtaireacht a fheiceáil.",
+    "messageformat": "Seans go bhfuil roinnt daoine ag úsáid leagan de Spartann nach dtacaíonn le téacs formáidithe. Ní bheidh siad in ann na hathruithe formáidithe a rinne tú ar do theachtaireacht a fheiceáil.",
     "description": "Body text of the modal shown before sending your first formatting message"
   },
   "icu:AuthArtCreator--dialog--message": {
-    "messageformat": "Ar mhaith leat Cruthaitheoir Pacáiste Greamán Signal a oscailt?",
-    "description": "A body of the dialog that is presented when user tries to open Signal Sticker Pack Creator from a link"
+    "messageformat": "Ar mhaith leat Cruthaitheoir Pacáiste Greamán Spartann a oscailt?",
+    "description": "A body of the dialog that is presented when user tries to open Spartann Sticker Pack Creator from a link"
   },
   "icu:AuthArtCreator--dialog--confirm": {
     "messageformat": "Deimhnigh",
-    "description": "A buttle title for confirming Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for confirming Spartann Sticker Pack Creator dialog"
   },
   "icu:AuthArtCreator--dialog--dismiss": {
     "messageformat": "Ruaig",
-    "description": "A buttle title for dismissing Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for dismissing Spartann Sticker Pack Creator dialog"
   },
   "icu:ArtCreator--Authentication--error": {
-    "messageformat": "Socraigh Signal ar do ghuthán agus ríomhaire deisce leis an gCruthaitheoir Beart Greamán a úsáid",
+    "messageformat": "Socraigh Spartann ar do ghuthán agus ríomhaire deisce leis an gCruthaitheoir Beart Greamán a úsáid",
     "description": "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "icu:Reactions--remove": {
@@ -3493,12 +3493,12 @@
     "description": "Shown in conversation history when your video call is missed or declined"
   },
   "icu:minimizeToTrayNotification--title": {
-    "messageformat": "Tá Signal ag rith fós",
-    "description": "Shown in a notification title when Signal is minimized to tray"
+    "messageformat": "Tá Spartann ag rith fós",
+    "description": "Shown in a notification title when Spartann is minimized to tray"
   },
   "icu:minimizeToTrayNotification--body": {
-    "messageformat": "Coinneoidh Signal air ag rith sa limistéar fógraí. Is féidir leat é sin a athrú i socruithe Signal.",
-    "description": "Shown in a notification body when Signal is minimized to tray"
+    "messageformat": "Coinneoidh Spartann air ag rith sa limistéar fógraí. Is féidir leat é sin a athrú i socruitheSpartanan.",
+    "description": "Shown in a notification body when Spartann is minimized to tray"
   },
   "icu:incomingAudioCall": {
     "messageformat": "Guthghlao isteach...",
@@ -3797,7 +3797,7 @@
     "description": "This group link is no longer valid."
   },
   "icu:GroupV2--join--unknown-link-version": {
-    "messageformat": "Ní thacaíonn an leagan seo de Dheasc Signal leis an nasc seo.",
+    "messageformat": "Ní thacaíonn an leagan seo de Dheasc Spartann leis an nasc seo.",
     "description": "Shown if you click a group link and we can't get information about it"
   },
   "icu:GroupV2--join--link-revoked--title": {
@@ -4521,19 +4521,19 @@
     "description": "Generic next label"
   },
   "icu:BadgeDialog__become-a-sustainer-button": {
-    "messageformat": "Bronn airgead ar Signal",
+    "messageformat": "Bronn airgead ar Spartann",
     "description": "In the badge dialog. This button is shown under sustainer badges, taking users to some instructions"
   },
   "icu:BadgeSustainerInstructions__header": {
-    "messageformat": "Bronn airgead ar Signal",
+    "messageformat": "Bronn airgead ar Spartann",
     "description": "In the instructions for becoming a sustainer. The heading."
   },
   "icu:BadgeSustainerInstructions__subheader": {
-    "messageformat": "Tá Signal á chumhachtú ag daoine, amhail tusa. Tabhair airgead agus faigh suaitheantas.",
+    "messageformat": "Tá Spartann á chumhachtú ag daoine, amhail tusa. Tabhair airgead agus faigh suaitheantas.",
     "description": "In the instructions for becoming a sustainer. The subheading."
   },
   "icu:BadgeSustainerInstructions__instructions__1": {
-    "messageformat": "Oscail Signal ar do ghuthán",
+    "messageformat": "Oscail Spartann ar do ghuthán",
     "description": "In the instructions for becoming a sustainer. First instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__2": {
@@ -4541,7 +4541,7 @@
     "description": "In the instructions for becoming a sustainer. Second instruction."
   },
   "icu:BadgeSustainerInstructions__instructions__3": {
-    "messageformat": "Tapáil \"Tabhair airgead do Signal\" agus glac síntiús",
+    "messageformat": "Tapáil \"Tabhair airgead do Spartann\" agus glac síntiús",
     "description": "In the instructions for becoming a sustainer. Third instruction."
   },
   "icu:CompositionArea--expand": {
@@ -4553,11 +4553,11 @@
     "description": "Aria label for file attachment button in composition area"
   },
   "icu:CompositionArea--sms-only__title": {
-    "messageformat": "Níl Signal á úsáid ag an duine seo",
+    "messageformat": "Níl Spartann á úsáid ag an duine seo",
     "description": "Title for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__body": {
-    "messageformat": "Ní thacaíonn Deasc Signal le cur teachtaireachtaí chuig teagmhálaithe nach bhfuil Signal acu. Iarr ar an duine seo Signal a shuiteáil le taithí níos sláine a fháil ar chur teachtaireachtaí.",
+    "messageformat": "Ní thacaíonn Deasc Spartann le cur teachtaireachtaí chuig teagmhálaithe nach bhfuilSpartanan acu. Iarr ar an duine seSpartantan a shuiteáil le taithí níos sláine a fháil ar chur teachtaireachtaí.",
     "description": "Body for the composition area for the SMS-only contact"
   },
   "icu:CompositionArea--sms-only__spinner-label": {
@@ -5098,10 +5098,10 @@
   },
   "icu:MessageRequestWarning__dialog__learn-even-more": {
     "messageformat": "About Message Requests",
-    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Signal's support site"
+    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Spartann's support site"
   },
   "icu:ContactSpoofing__same-name--link": {
-    "messageformat": "Déan athbhreithniú ar iarratais go cúramach. D'aimsigh Signal teagmhálaí eile leis an ainm céanna. <reviewRequestLink>Déan athbhreithniú ar an iarratas</reviewRequestLink>",
+    "messageformat": "Déan athbhreithniú ar iarratais go cúramach. D'aimsigh Spartann teagmhálaí eile leis an ainm céanna. <reviewRequestLink>Déan athbhreithniú ar an iarratas</reviewRequestLink>",
     "description": "Shown in the timeline warning when you have a message request from someone with the same name as someone else"
   },
   "icu:ContactSpoofing__same-name-in-group--link": {
@@ -5165,7 +5165,7 @@
     "description": "Header in the captcha dialog"
   },
   "icu:CaptchaDialog__first-paragraph": {
-    "messageformat": "Chun cabhrú le turscar ar Signal a chosc, comhlánaigh an fíorú.",
+    "messageformat": "Chun cabhrú le turscar ar Spartann a chosc, comhlánaigh an fíorú.",
     "description": "First paragraph in the captcha dialog"
   },
   "icu:CaptchaDialog__second-paragraph": {
@@ -5685,7 +5685,7 @@
     "description": "Title for the generate link previews setting"
   },
   "icu:Preferences__link-previews--description": {
-    "messageformat": "Chun an socrú seo a athrú, oscail an aip Signal ar do ghléas móibíleach agus déan nascleanúint chuig Socruithe > Comhráite",
+    "messageformat": "Chun an socrú seo a athrú, oscail an aip Spartann ar do ghléas móibíleach agus déan nascleanúint chuig Socruithe > Comhráite",
     "description": "Description for the generate link previews setting"
   },
   "icu:Preferences--advanced": {
@@ -5705,7 +5705,7 @@
     "description": "Number of contacts blocked plural"
   },
   "icu:Preferences__privacy--description": {
-    "messageformat": "Chun na socruithe seo a athrú, oscail an aip Signal ar do ghléas móibíleach agus déan nascleanúint chuig Socruithe > Comhráite",
+    "messageformat": "Chun na socruithe seo a athrú, oscail an aip Spartann ar do ghléas móibíleach agus déan nascleanúint chuig Socruithe > Comhráite",
     "description": "Description for the 'who can do X' setting"
   },
   "icu:Preferences__pnp__row--title": {
@@ -5713,7 +5713,7 @@
     "description": "Title of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__row--body": {
-    "messageformat": "Roghnaigh na daoine atá in ann d'uimhir ghutháin a fheiceáil agus teagmháil a dhéanamh leat ar Signal léi.",
+    "messageformat": "Roghnaigh na daoine atá in ann d'uimhir ghutháin a fheiceáil agus teagmháil a dhéanamh leat ar Spartann léi.",
     "description": "Body of Phone Number row in Privacy section of Preferences window"
   },
   "icu:Preferences__pnp__sharing--title": {
@@ -5721,11 +5721,11 @@
     "description": "Title for the phone number sharing setting row"
   },
   "icu:Preferences__pnp__sharing--description--everyone": {
-    "messageformat": "Beidh d'uimhir ghutháin infheicthe ag daoine agus grúpaí a seolann tú teachtaireachtaí chucu. Daoine a bhfuil d'uimhir ina gcuid teagmhálaithe gutháin acu, feicfidh siad an uimhir ar Signal freisin.",
+    "messageformat": "Beidh d'uimhir ghutháin infheicthe ag daoine agus grúpaí a seolann tú teachtaireachtaí chucu. Daoine a bhfuil d'uimhir ina gcuid teagmhálaithe gutháin acu, feicfidh siad an uimhir ar Spartann freisin.",
     "description": "Description for the phone number sharing setting row when the value is Everyone"
   },
   "icu:Preferences__pnp__sharing--description--nobody": {
-    "messageformat": "Ní fheicfidh duine ar bith d'uimhir ghutháin ar Signal.",
+    "messageformat": "Ní fheicfidh duine ar bith d'uimhir ghutháin ar Spartann.",
     "description": "Description for the phone number sharing setting row when the value is Nobody"
   },
   "icu:Preferences__pnp--page-title": {
@@ -5745,11 +5745,11 @@
     "description": "Title for the phone number discoverability setting row"
   },
   "icu:Preferences__pnp__discoverability--description--everyone": {
-    "messageformat": "Daoine a bhfuil d'uimhir ghutháin ina gcuid teagmhálaithe acu, feicfidh siad mar theagmhálaí ar Signal thú. Beidh daoine eile in ann thú a aimsiú le d'uimhir ghutháin nuair a thosaíonn siad comhrá nó grúpa nua.",
+    "messageformat": "Daoine a bhfuil d'uimhir ghutháin ina gcuid teagmhálaithe acu, feicfidh siad mar theagmhálaí ar Spartann thú. Beidh daoine eile in ann thú a aimsiú le d'uimhir ghutháin nuair a thosaíonn siad comhrá nó grúpa nua.",
     "description": "Description for the phone number discoverability setting row wth the value is everyone"
   },
   "icu:Preferences__pnp__discoverability--description--nobody": {
-    "messageformat": "Ní bheidh aon duine ar Signal in ann teagmháil a dhéanamh leat le d'uimhir ghutháin.",
+    "messageformat": "Ní bheidh aon duine ar Spartann in ann teagmháil a dhéanamh leat le d'uimhir ghutháin.",
     "description": "Description for the phone number discoverability setting row wth the value is nobody"
   },
   "icu:Preferences__pnp__discoverability__everyone": {
@@ -5837,16 +5837,16 @@
     "description": "Button to set language preference"
   },
   "icu:Preferences__LanguageModal__Restart__Title": {
-    "messageformat": "Atosaigh Signal lena cur i bhfeidhm",
-    "description": "Title for restart Signal modal to apply language changes"
+    "messageformat": "Atosaigh Spartann lena cur i bhfeidhm",
+    "description": "Title for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Description": {
     "messageformat": "Chun an teanga a athrú, ní mór an aip a atosú.",
-    "description": "Description for restart Signal modal to apply language changes"
+    "description": "Description for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Button": {
     "messageformat": "Atosaigh",
-    "description": "Button to restart Signal to apply language changes"
+    "description": "Button to restart Spartann to apply language changes"
   },
   "icu:DialogUpdate--version-available": {
     "messageformat": "Nuashonrú chuig an leagan {version} ar fáil",
@@ -5865,7 +5865,7 @@
     "description": "The title of update dialog on install screen when user OS is unsupported"
   },
   "icu:InstallScreenUpdateDialog--auto-update__body": {
-    "messageformat": "Le leanúint le Signal a úsáid, ní mór duit uasghrádú chuig an leagan is déanaí.",
+    "messageformat": "Le leanúint le Spartann a úsáid, ní mór duit uasghrádú chuig an leagan is déanaí.",
     "description": "The body of update dialog on install screen when auto update is downloaded and available."
   },
   "icu:InstallScreenUpdateDialog--manual-update__action": {
@@ -5873,15 +5873,15 @@
     "description": "The text of a confirmation button in update dialog on install screen when manual update is ready to be downloaded."
   },
   "icu:InstallScreenUpdateDialog--downloaded__body": {
-    "messageformat": "Atosaigh Signal leis an nuashonrú a shuiteáil.",
+    "messageformat": "Atosaigh Spartann leis an nuashonrú a shuiteáil.",
     "description": "The body of the update dialog on install screen when manual update was downloaded."
   },
   "icu:InstallScreenUpdateDialog--cannot-update__body": {
-    "messageformat": "Theip ar nuashonrú Dheasc Signal, ach tá leagan nua ar fáil. Téigh chuig {downloadUrl} agus suiteáil an leagan nua de láimh, ansin déan teagmháil leis an bhfoireann tacaíochta nó tuairiscigh fabht faoin bhfadhb sin.",
+    "messageformat": "Theip ar nuashonrú Dheasc Spartann, ach tá leagan nua ar fáil. Téigh chuig {downloadUrl} agus suiteáil an leagan nua de láimh, ansin déan teagmháil leis an bhfoireann tacaíochta nó tuairiscigh fabht faoin bhfadhb sin.",
     "description": "The body of the update dialog on install screen when update cannot be installed."
   },
   "icu:NSIS__retry-dialog--first-line": {
-    "messageformat": "Ní féidir Signal a dhúnadh.",
+    "messageformat": "Ní féidir Spartann a dhúnadh.",
     "description": "First line of the dialog displayed when Windows installer can't close application automatically and needs user intervention to complete the installation."
   },
   "icu:NSIS__retry-dialog--second-line": {
@@ -5901,15 +5901,15 @@
     "description": "Displayed when Windows installer cannot uninstall the old application"
   },
   "icu:NSIS__semver-downgrade": {
-    "messageformat": "Tá leagan níos nuaí de Signal suiteáilte cheana féin. An bhfuil tú cinnte gur mian leat leanúint leis?",
-    "description": "A text of the dialog displayed when user tries to overwrite Signal installation with an older version."
+    "messageformat": "Tá leagan níos nuaí de Spartann suiteáilte cheana féin. An bhfuil tú cinnte gur mian leat leanúint leis?",
+    "description": "A text of the dialog displayed when user tries to overwrite Spartann installation with an older version."
   },
   "icu:CrashReportDialog__title": {
     "messageformat": "Chlis an aip",
     "description": "A title of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__body": {
-    "messageformat": "Atosaíodh Signal tar éis dó a chliseadh. Is féidir leat tuairisc ar an gcliseadh a chur isteach le cabhrú le Signal an fhadhb a fhiosrú.",
+    "messageformat": "Atosaíodh Spartann tar éis dó a chliseadh. Is féidir leat tuairisc ar an gcliseadh a chur isteach le cabhrú leSpartanan an fhadhb a fhiosrú.",
     "description": "The body of the dialog displayed when starting an application after a recent crash"
   },
   "icu:CrashReportDialog__submit": {
@@ -6108,29 +6108,29 @@
     "messageformat": "Seiceáil do phríomhghléas do stádas na híocaíochta seo",
     "description": "Payment event notification check device label"
   },
-  "icu:SignalConnectionsModal__title": {
-    "messageformat": "Teagmhálaithe Signal",
-    "description": "The phrase/term: 'Signal Connections'"
+  "icu:SpartannConnectionsModal__title": {
+    "messageformat": "Teagmhálaithe Spartann",
+    "description": "The phrase/term: 'Spartann Connections'"
   },
-  "icu:SignalConnectionsModal__header": {
+  "icu:SpartannConnectionsModal__header": {
     "messageformat": "Is daoine iad {connections} a roghnaigh tú muinín a bheith agat astu, trí:",
-    "description": "The beginning sentence to list the different ways a signal connection is formed"
+    "description": "The beginning sentence to list the different ways a Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--1": {
+  "icu:SpartannConnectionsModal__bullet--1": {
     "messageformat": "Tús a chur le comhrá",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--2": {
+  "icu:SpartannConnectionsModal__bullet--2": {
     "messageformat": "Trí iarratas teachtaireachta a ghlacadh",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--3": {
+  "icu:SpartannConnectionsModal__bullet--3": {
     "messageformat": "Trína gcur le do theagmhálaithe córais",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__footer": {
+  "icu:SpartannConnectionsModal__footer": {
     "messageformat": "Is féidir le do theagmhálaithe d'ainm agus do ghrianghraf, agus postálacha \"Mo Scéal\", a fheiceáil, mura gcuireann tú na rudaí sin i bhfolach orthu",
-    "description": "Additional information about signal connections and the stories they can see"
+    "description": "Additional information about Spartann connections and the stories they can see"
   },
   "icu:Stories__title": {
     "messageformat": "Scéalta",
@@ -6289,8 +6289,8 @@
     "description": "Modal title when hiding people from my stories"
   },
   "icu:StoriesSettings__mine__all--label": {
-    "messageformat": "Gach Teagmhálaí Signal",
-    "description": "Input label to describe all signal connections"
+    "messageformat": "Gach Teagmhálaí Spartann",
+    "description": "Input label to describe all Spartann connections"
   },
   "icu:StoriesSettings__mine__all--description": {
     "messageformat": "Comhroinn le gach teagmhálaí",
@@ -6329,7 +6329,7 @@
     "description": "Label of view receipts checkbox in story settings"
   },
   "icu:StoriesSettings__view-receipts--description": {
-    "messageformat": "Chun an socrú seo a athrú, oscail an aip Signal ar do ghléas móibíleach agus déan nascleanúint chuig Socruithe -> Scéalta",
+    "messageformat": "Chun an socrú seo a athrú, oscail an aip Spartann ar do ghléas móibíleach agus déan nascleanúint chuig Socruithe -> Scéalta",
     "description": "Description of how view receipts can be changed in story settings"
   },
   "icu:GroupStorySettingsModal__members_title": {
@@ -6409,7 +6409,7 @@
     "description": "Modal title for setting privacy for My Story"
   },
   "icu:SendStoryModal__privacy-disclaimer--link": {
-    "messageformat": "Roghnaigh na teagmhálaithe Signal ar féidir leo féachaint ar do scéal. Is féidir leat é seo a athrú am ar bith i socruithe príobháideachais. <learnMoreLink>Tuilleadh faisnéise.</learnMoreLink>",
+    "messageformat": "Roghnaigh na teagmhálaithe Spartann ar féidir leo féachaint ar do scéal. Is féidir leat é seo a athrú am ar bith i socruithe príobháideachais. <learnMoreLink>Tuilleadh faisnéise.</learnMoreLink>",
     "description": "Disclaimer on how changes to story settings work"
   },
   "icu:SendStoryModal__delete-story": {
@@ -6425,11 +6425,11 @@
     "description": "Alert body for groups that non-admins cannot send stories to"
   },
   "icu:SendStoryModal__my-stories-description-all": {
-    "messageformat": "{viewersCount, plural, one {Gach Teagmhálaí Signal · {viewersCount,number} Amharcóir} two {Gach Teagmhálaí Signal · {viewersCount,number} Amharcóir} few {Gach Teagmhálaí Signal · {viewersCount,number} Amharcóir} many {Gach Teagmhálaí Signal · {viewersCount,number} nAmharcóir} other {Gach Teagmhálaí Signal · {viewersCount,number} Amharcóir}}",
+    "messageformat": "{viewersCount, plural, one {Gach Teagmhálaí Spartann · {viewersCount,number} Amharcóir} two {Gach TeagmhálaíSpartanan · {viewersCount,number} Amharcóir} few {Gach TeagmhálaSpartantan · {viewersCount,number} Amharcóir} many {Gach TeagmhálSpartanrtan · {viewersCount,number} nAmharcóir} other {Gach TeagmháSpartanartan · {viewersCount,number} Amharcóir}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when not exluding anyone"
   },
   "icu:SendStoryModal__my-stories-description-excluding": {
-    "messageformat": "{excludedCount, plural, one {Gach Teagmhálaí Signal · {excludedCount,number} as an áireamh} two {Gach Teagmhálaí Signal · {excludedCount,number} as an áireamh} few {Gach Teagmhálaí Signal · {excludedCount,number} as an áireamh} many {Gach Teagmhálaí Signal · {excludedCount,number} as an áireamh} other {Gach Teagmhálaí Signal · {excludedCount,number} as an áireamh}}",
+    "messageformat": "{excludedCount, plural, one {Gach Teagmhálaí Spartann · {excludedCount,number} as an áireamh} two {Gach TeagmhálaíSpartanan · {excludedCount,number} as an áireamh} few {Gach TeagmhálaSpartantan · {excludedCount,number} as an áireamh} many {Gach TeagmhálSpartanrtan · {excludedCount,number} as an áireamh} other {Gach TeagmháSpartanartan · {excludedCount,number} as an áireamh}}",
     "description": "Shown as a subtitle under My Stories option in the send-story-to dialog when excluding some"
   },
   "icu:SendStoryModal__private-story-description": {
@@ -6517,7 +6517,7 @@
     "description": "Context menu item to help debugging"
   },
   "icu:StoryViewsNRepliesModal__read-receipts-off": {
-    "messageformat": "Cumasaigh admhálacha léite chun na daoine a d'fhéach ar do scéalta a fheiceáil. Oscail an aip Signal ar do ghléas móibíleach agus déan nascleanúint chuig Socruithe > Scéalta.",
+    "messageformat": "Cumasaigh admhálacha léite chun na daoine a d'fhéach ar do scéalta a fheiceáil. Oscail an aip Spartann ar do ghléas móibíleach agus déan nascleanúint chuig Socruithe > Scéalta.",
     "description": "Instructions on how to enable read receipts"
   },
   "icu:StoryViewsNRepliesModal__no-replies": {
@@ -6793,7 +6793,7 @@
     "description": "Text of the confirmation dialog shown on username link error"
   },
   "icu:UsernameOnboardingModalBody__title": {
-    "messageformat": "Socraigh d'ainm úsáideora Signal",
+    "messageformat": "Socraigh d'ainm úsáideora Spartann",
     "description": "Title of username onboarding modal"
   },
   "icu:UsernameOnboardingModalBody__row__number": {
@@ -6817,15 +6817,15 @@
     "description": "Text of the primary button on username onboarding modal"
   },
   "icu:UnsupportedOSWarningDialog__body": {
-    "messageformat": "Ní bheidh tacú ag Signal Desktop a thuilleadh don leagan de {OS} ar do ríomhaire. Le leanúint le Signal a úsáid, nuashonraigh córas oibriúcháin do ríomhaire faoin {expirationDate}. <learnMoreLink>Tuilleadh faisnéise</learnMoreLink>",
+    "messageformat": "Ní bheidh tacú ag Spartann Desktop a thuilleadh don leagan de {OS} ar do ríomhaire. Le leanúint leSpartanan a úsáid, nuashonraigh córas oibriúcháin do ríomhaire faoin {expirationDate}. <learnMoreLink>Tuilleadh faisnéise</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorDialog__body": {
-    "messageformat": "Ní oibríonn Signal Desktop ar an ríomhaire seo a thuilleadh. Le Signal Desktop a úsáid arís, nuashonraigh an leagan de {OS} ar do ríomhaire. <learnMoreLink>Tuilleadh faisnéise</learnMoreLink>",
+    "messageformat": "Ní oibríonn Spartann Desktop ar an ríomhaire seo a thuilleadh. LeSpartanan Desktop a úsáid arís, nuashonraigh an leagan de {OS} ar do ríomhaire. <learnMoreLink>Tuilleadh faisnéise</learnMoreLink>",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:UnsupportedOSErrorToast": {
-    "messageformat": "Ní oibríonn Signal Desktop ar an ríomhaire seo a thuilleadh. Le Signal Desktop a úsáid arís, nuashonraigh an leagan de {OS} ar do ríomhaire.",
+    "messageformat": "Ní oibríonn Spartann Desktop ar an ríomhaire seo a thuilleadh. LeSpartanan Desktop a úsáid arís, nuashonraigh an leagan de {OS} ar do ríomhaire.",
     "description": "Body of a dialog displayed on unsupported operating systems"
   },
   "icu:MessageMetadata__edited": {
@@ -6957,11 +6957,11 @@
     "description": "Title for the whats new modal"
   },
   "icu:WhatsNew__bugfixes": {
-    "messageformat": "Tá roinnt mionathruithe agus paistí ar fhabhtanna sa leagan seo chun Signal a choinneáil ag rith go réidh.",
+    "messageformat": "Tá roinnt mionathruithe agus paistí ar fhabhtanna sa leagan seo chun Spartann a choinneáil ag rith go réidh.",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--1": {
-    "messageformat": "Mionathruithe, paistí ar fhabhtanna agus feabhsuithe ar fheidhmíocht. Go raibh maith agat as Signal a úsáid!",
+    "messageformat": "Mionathruithe, paistí ar fhabhtanna agus feabhsuithe ar fheidhmíocht. Go raibh maith agat as Spartann a úsáid!",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--2": {
@@ -6981,11 +6981,11 @@
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__bugfixes--6": {
-    "messageformat": "Mionathruithe, paistí fabhtanna agus feabhsuithe ar fheidhmíocht. Go raibh maith agat as Signal a úsáid!",
+    "messageformat": "Mionathruithe, paistí fabhtanna agus feabhsuithe ar fheidhmíocht. Go raibh maith agat as Spartann a úsáid!",
     "description": "Release notes for releases that only include bug fixes"
   },
   "icu:WhatsNew__v6.39--0": {
-    "messageformat": "Anois is féidir leat do theanga roghnaithe a athrú in Signal gan socruithe do chórais a athrú (Socruithe Signal > Cuma > Teanga)."
+    "messageformat": "Anois is féidir leat do theanga roghnaithe a athrú in Spartann gan socruithe do chórais a athrú (SocruitheSpartanan > Cuma > Teanga)."
   },
   "icu:WhatsNew__v6.39--1": {
     "messageformat": "Réitíomar moill bheag a tharla corruair ar macOS tar éis dul isteach i nglao."

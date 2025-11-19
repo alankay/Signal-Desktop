@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -13,7 +13,7 @@ import {
   showConversationRoute,
   showWindowRoute,
   startCallLobbyRoute,
-} from '../ts/util/signalRoutes';
+} from '../ts/util/SpartannRoutes';
 
 function pathToUri(path: string) {
   return `file:///${encodeURI(path.replace(/\\/g, '/'))}`;

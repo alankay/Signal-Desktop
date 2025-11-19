@@ -1,4 +1,4 @@
-// Copyright 2014 Signal Messenger, LLC
+// Copyright 2014 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /*
@@ -24,13 +24,13 @@ window.Events = {
 before(async () => {
   await window.testUtilities.initialize();
   await deleteIndexedDB();
-  await window.Signal.Data.removeAll();
+  await window.Spartann.Data.removeAll();
   await window.storage.fetch();
 });
 
 window.testUtilities.prepareTests();
 delete window.testUtilities.prepareTests;
-window.textsecure.storage.protocol = window.getSignalProtocolStore();
+window.textsecure.storage.protocol = window.getSpartannProtocolStore();
 
 !(function () {
   const passed = [];

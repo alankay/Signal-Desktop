@@ -1,11 +1,11 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { createReadStream } from 'fs';
 import { Transform } from 'stream';
 import { pipeline } from 'stream/promises';
 
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import protobuf from '../protobuf/wrap';
 import { normalizeAci } from '../util/normalizeAci';
 import { isAciString } from '../util/isAciString';
@@ -147,7 +147,7 @@ export class ParseContactsTransform extends Transform {
           const hash = computeHash(data);
 
           // eslint-disable-next-line no-await-in-loop
-          const path = await window.Signal.Migrations.writeNewAttachmentData(
+          const path = await window.Spartann.Migrations.writeNewAttachmentData(
             avatarData
           );
 
@@ -160,7 +160,7 @@ export class ParseContactsTransform extends Transform {
             this.contacts.push(prepared);
           } else {
             // eslint-disable-next-line no-await-in-loop
-            await window.Signal.Migrations.deleteAttachmentData(path);
+            await window.Spartann.Migrations.deleteAttachmentData(path);
           }
           this.activeContact = undefined;
 

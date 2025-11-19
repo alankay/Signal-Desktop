@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { join } from 'path';
@@ -16,7 +16,7 @@ if (config.has('storagePath')) {
 } else if (config.has('storageProfile')) {
   userData = join(
     app.getPath('appData'),
-    `Signal-${config.get('storageProfile')}`
+    `Spartann-${config.get('storageProfile')}`
   );
 }
 

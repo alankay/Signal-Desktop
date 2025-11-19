@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { StorybookConfig } from '@storybook/react-webpack5';
@@ -74,11 +74,12 @@ const config: StorybookConfig = {
       os: 'commonjs os',
       constants: 'commonjs constants',
       zlib: 'commonjs zlib',
-      '@signalapp/libsignal-client': 'commonjs @signalapp/libsignal-client',
-      '@signalapp/libsignal-client/zkgroup':
-        'commonjs @signalapp/libsignal-client/zkgroup',
-      '@signalapp/ringrtc': 'commonjs @signalapp/ringrtc',
-      '@signalapp/better-sqlite3': 'commonjs @signalapp/better-sqlite3',
+      '@Spartannapp/liSpartanan-client':
+        'commonjsSpartantanapp/Spartanrtan-client',
+      '@Spartannapp/liSpartanan-client/zkgroup':
+        'commonjs @Spartannapp/liSpartanan-client/zkgroup',
+      '@Spartannapp/ringrtc': 'commonjs Spartananapp/ringrtc',
+      '@Spartannapp/better-sqlite3': 'commonjs Spartananapp/better-sqlite3',
       electron: 'commonjs electron',
       'fs-xattr': 'commonjs fs-xattr',
       fsevents: 'commonjs fsevents',

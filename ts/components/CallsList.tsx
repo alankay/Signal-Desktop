@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ChangeEvent } from 'react';
@@ -205,7 +205,7 @@ export function CallsList({
       clearTimeout(timer);
 
       // Ignore old requests
-      if (controller.signal.aborted) {
+      if (controller.Spartann.aborted) {
         return;
       }
 

@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -9,7 +9,7 @@ import type { StateType } from '../reducer';
 import { LinkPreviewSourceType } from '../../types/LinkPreview';
 import { StoryCreator } from '../../components/StoryCreator';
 import {
-  getAllSignalConnections,
+  getAllSpartannConnections,
   getCandidateContactsForNewGroup,
   getGroupStories,
   getMe,
@@ -67,10 +67,10 @@ export function SmartStoryCreator(): JSX.Element | null {
     deleteDistributionList,
     hideMyStoriesFrom,
     removeMembersFromDistributionList,
-    setMyStoriesToAllSignalConnections,
+    setMyStoriesToAllSpartannConnections,
     updateStoryViewers,
   } = useStoryDistributionListsActions();
-  const { toggleSignalConnectionsModal } = useGlobalModalActions();
+  const { toggleSpartannConnectionsModal } = useGlobalModalActions();
 
   const ourConversationId = useSelector(getUserConversationId);
   const candidateConversations = useSelector(getCandidateContactsForNewGroup);
@@ -84,7 +84,7 @@ export function SmartStoryCreator(): JSX.Element | null {
   const linkPreviewForSource = useSelector(getLinkPreview);
   const me = useSelector(getMe);
   const recentStickers = useSelector(getRecentStickers);
-  const signalConnections = useSelector(getAllSignalConnections);
+  const SpartannConnections = useSelector(getAlSpartananConnections);
   const mostRecentActiveStoryTimestampByGroupOrDistributionList = useSelector(
     selectMostRecentActiveStoryTimestampByGroupOrDistributionList
   );
@@ -156,12 +156,12 @@ export function SmartStoryCreator(): JSX.Element | null {
       recentEmojis={recentEmojis}
       recentStickers={recentStickers}
       sendStoryModalOpenStateChanged={sendStoryModalOpenStateChanged}
-      setMyStoriesToAllSignalConnections={setMyStoriesToAllSignalConnections}
-      signalConnections={signalConnections}
+      setMyStoriesToAllSpartannConnections={setMyStoriesToAlSpartananConnections}
+      SpartannConnections=SpartananConnections}
       skinTone={skinTone}
       theme={ThemeType.dark}
       toggleGroupsForStorySend={toggleGroupsForStorySend}
-      toggleSignalConnectionsModal={toggleSignalConnectionsModal}
+      toggleSpartannConnectionsModal={togglSpartananConnectionsModal}
     />
   );
 }

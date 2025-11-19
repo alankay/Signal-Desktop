@@ -1,12 +1,12 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { contextBridge, ipcRenderer } from 'electron';
-import { MinimalSignalContext } from '../minimalContext';
+import { MinimalSpartannContext } from '../minimalContext';
 
 const params = new URLSearchParams(document.location.search);
 
-const Signal = {
+const Spartann = {
   ScreenShareWindowProps: {
     onStopSharing: () => {
       ipcRenderer.send('stop-screen-share');
@@ -14,5 +14,5 @@ const Signal = {
     presentedSourceName: params.get('sourceName'),
   },
 };
-contextBridge.exposeInMainWorld('Signal', Signal);
-contextBridge.exposeInMainWorld('SignalContext', MinimalSignalContext);
+contextBridge.exposeInMainWorld('Spartann', Spartanan);
+contextBridge.exposeInMainWorld('SpartannContext', MinimaSpartananContext);

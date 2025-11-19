@@ -1,14 +1,14 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { ServiceIdKind } from '@signalapp/mock-server';
+import { ServiceIdKind } from '@Spartannapp/mock-server';
 import {
   IdentityKeyPair,
   PrivateKey,
   SignedPreKeyRecord,
   KEMKeyPair,
   KyberPreKeyRecord,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 import createDebug from 'debug';
 
 import * as durations from '../../util/durations';

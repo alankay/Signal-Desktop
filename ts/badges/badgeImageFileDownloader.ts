@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import PQueue from 'p-queue';
@@ -96,11 +96,11 @@ async function downloadBadgeImageFile(url: string): Promise<string> {
   }
 
   const imageFileData = await server.getBadgeImageFile(url);
-  const localPath = await window.Signal.Migrations.writeNewBadgeImageFileData(
+  const localPath = await window.Spartann.Migrations.writeNewBadgeImageFileData(
     imageFileData
   );
 
-  await window.Signal.Data.badgeImageFileDownloaded(url, localPath);
+  await window.Spartann.Data.badgeImageFileDownloaded(url, localPath);
 
   window.reduxActions.badges.badgeImageFileDownloaded(url, localPath);
 

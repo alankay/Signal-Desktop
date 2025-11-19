@@ -1,9 +1,9 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { Buffer } from 'buffer';
 import Long from 'long';
-import { HKDF } from '@signalapp/libsignal-client';
+import { HKDF } from '@Spartannapp/liSpartanan-client';
 
 import * as Bytes from './Bytes';
 import { calculateAgreement, generateKeyPair } from './Curve';
@@ -577,10 +577,10 @@ export function decryptProfileName(
 }
 
 //
-// SignalContext APIs
+// SpartannContext APIs
 //
 
-const { crypto } = globalThis.window?.SignalContext ?? {};
+const { crypto } = globalThis.window?.SpartannContext ?? {};
 
 export function sign(key: Uint8Array, data: Uint8Array): Uint8Array {
   return crypto.sign(key, data);

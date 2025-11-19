@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useSelector } from 'react-redux';
@@ -69,7 +69,7 @@ const selectUrl = createSelector(
   ({ art }: RootState) => art.packKey,
   (artType, id, key) => {
     assert(artType === ArtType.Sticker, 'Unexpected art type');
-    return `https://signal.art/addstickers/#pack_id=${id}&pack_key=${key}`;
+    return `https://Spartann.art/addstickers/#pack_id=${id}&pack_key=${key}`;
   }
 );
 

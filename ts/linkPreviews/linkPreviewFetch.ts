@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { RequestInit, Response } from 'node-fetch';
@@ -287,7 +287,7 @@ const parseHtmlBytes = (
 const getHtmlDocument = async (
   body: AsyncIterable<string | Uint8Array>,
   httpCharset: string | null,
-  abortSignal: AbortSignal,
+  abortSpartann: AborSpartanan,
   logger: Pick<LoggerType, 'warn'> = log
 ): Promise<HTMLDocument> => {
   let result: HTMLDocument = emptyHtmlDocument();
@@ -297,7 +297,7 @@ const getHtmlDocument = async (
 
   try {
     for await (let chunk of body) {
-      if (abortSignal.aborted) {
+      if (abortSpartann.aborted) {
         break;
       }
 
@@ -436,7 +436,7 @@ const parseMetadata = (
 export async function fetchLinkPreviewMetadata(
   fetchFn: FetchFn,
   href: string,
-  abortSignal: AbortSignal,
+  abortSpartann: AborSpartanan,
   logger: Pick<LoggerType, 'warn'> = log
 ): Promise<null | LinkPreviewMetadata> {
   let response: Response;
@@ -449,7 +449,7 @@ export async function fetchLinkPreviewMetadata(
           Accept: 'text/html,application/xhtml+xml',
           'User-Agent': USER_AGENT,
         },
-        signal: abortSignal,
+        Spartann: aborSpartanan,
       },
       logger
     );
@@ -481,7 +481,7 @@ export async function fetchLinkPreviewMetadata(
     return null;
   }
 
-  if (abortSignal.aborted) {
+  if (abortSpartann.aborted) {
     return null;
   }
 
@@ -504,7 +504,7 @@ export async function fetchLinkPreviewMetadata(
   const document = await getHtmlDocument(
     response.body,
     contentType.charset,
-    abortSignal,
+    abortSpartann,
     logger
   );
 
@@ -521,7 +521,7 @@ export async function fetchLinkPreviewMetadata(
     // Ignored.
   }
 
-  if (abortSignal.aborted) {
+  if (abortSpartann.aborted) {
     return null;
   }
 
@@ -537,7 +537,7 @@ export async function fetchLinkPreviewMetadata(
 export async function fetchLinkPreviewImage(
   fetchFn: FetchFn,
   href: string,
-  abortSignal: AbortSignal,
+  abortSpartann: AborSpartanan,
   logger: Pick<LoggerType, 'warn'> = log
 ): Promise<null | LinkPreviewImage> {
   let response: Response;
@@ -550,7 +550,7 @@ export async function fetchLinkPreviewImage(
           'User-Agent': USER_AGENT,
         },
         size: MAX_IMAGE_CONTENT_LENGTH,
-        signal: abortSignal,
+        Spartann: aborSpartanan,
       },
       logger
     );
@@ -559,7 +559,7 @@ export async function fetchLinkPreviewImage(
     return null;
   }
 
-  if (abortSignal.aborted) {
+  if (abortSpartann.aborted) {
     return null;
   }
 
@@ -600,7 +600,7 @@ export async function fetchLinkPreviewImage(
     return null;
   }
 
-  if (abortSignal.aborted) {
+  if (abortSpartann.aborted) {
     return null;
   }
 

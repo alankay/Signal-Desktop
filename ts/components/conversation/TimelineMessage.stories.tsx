@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -7,7 +7,7 @@ import { isBoolean, noop } from 'lodash';
 import { action } from '@storybook/addon-actions';
 import type { Meta, StoryFn } from '@storybook/react';
 
-import { SignalService } from '../../protobuf';
+import { SpartannService } from '../../protobuf';
 import { ConversationColors } from '../../types/Colors';
 import { EmojiPicker } from '../emoji/EmojiPicker';
 import type { AudioAttachmentProps } from './Message';
@@ -417,7 +417,7 @@ export function EmojiMessages(): JSX.Element {
         {...createProps({
           previews: [
             {
-              domain: 'signal.org',
+              domain: 'Spartann.org',
               image: fakeAttachment({
                 contentType: IMAGE_PNG,
                 fileName: 'the-sax.png',
@@ -426,10 +426,10 @@ export function EmojiMessages(): JSX.Element {
                 width: 320,
               }),
               isStickerPack: false,
-              title: 'Signal',
+              title: 'Spartann',
               description:
                 'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.',
-              url: 'https://www.signal.org',
+              url: 'https://www.Spartann.org',
               date: new Date(2020, 2, 10).valueOf(),
             },
           ],
@@ -484,7 +484,7 @@ export function EmojiMessages(): JSX.Element {
           attachments: [
             fakeAttachment({
               contentType: VIDEO_MP4,
-              flags: SignalService.AttachmentPointer.Flags.GIF,
+              flags: SpartannService.AttachmentPointer.Flags.GIF,
               fileName: 'cat-gif.mp4',
               url: '/fixtures/cat-gif.mp4',
               width: 400,
@@ -885,7 +885,7 @@ export const LinkPreviewInGroup = Template.bind({});
 LinkPreviewInGroup.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       image: fakeAttachment({
         contentType: IMAGE_PNG,
         fileName: 'the-sax.png',
@@ -894,15 +894,15 @@ LinkPreviewInGroup.args = {
         width: 320,
       }),
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description:
         'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.',
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
       date: new Date(2020, 2, 10).valueOf(),
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
   conversationType: 'group',
 };
 
@@ -922,7 +922,7 @@ LinkPreviewWithQuote.args = {
   },
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       image: fakeAttachment({
         contentType: IMAGE_PNG,
         fileName: 'the-sax.png',
@@ -931,15 +931,15 @@ LinkPreviewWithQuote.args = {
         width: 320,
       }),
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description:
         'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.',
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
       date: new Date(2020, 2, 10).valueOf(),
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
   conversationType: 'group',
 };
 
@@ -947,7 +947,7 @@ export const LinkPreviewWithSmallImage = Template.bind({});
 LinkPreviewWithSmallImage.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       image: fakeAttachment({
         contentType: IMAGE_PNG,
         fileName: 'the-sax.png',
@@ -956,74 +956,74 @@ LinkPreviewWithSmallImage.args = {
         width: 50,
       }),
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description:
         'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.',
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
       date: new Date(2020, 2, 10).valueOf(),
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
 };
 
 export const LinkPreviewWithoutImage = Template.bind({});
 LinkPreviewWithoutImage.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description:
         'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.',
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
       date: new Date(2020, 2, 10).valueOf(),
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
 };
 
 export const LinkPreviewWithNoDescription = Template.bind({});
 LinkPreviewWithNoDescription.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       isStickerPack: false,
-      title: 'Signal',
-      url: 'https://www.signal.org',
+      title: 'Spartann',
+      url: 'https://www.Spartann.org',
       date: Date.now(),
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
 };
 
 export const LinkPreviewWithLongDescription = Template.bind({});
 LinkPreviewWithLongDescription.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description: Array(10)
         .fill(
           'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.'
         )
         .join(' '),
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
       date: Date.now(),
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
 };
 
 export const LinkPreviewWithSmallImageLongDescription = Template.bind({});
 LinkPreviewWithSmallImageLongDescription.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       image: fakeAttachment({
         contentType: IMAGE_PNG,
         fileName: 'the-sax.png',
@@ -1032,25 +1032,25 @@ LinkPreviewWithSmallImageLongDescription.args = {
         width: 50,
       }),
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description: Array(10)
         .fill(
           'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.'
         )
         .join(' '),
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
       date: Date.now(),
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
 };
 
 export const LinkPreviewWithNoDate = Template.bind({});
 LinkPreviewWithNoDate.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       image: fakeAttachment({
         contentType: IMAGE_PNG,
         fileName: 'the-sax.png',
@@ -1059,21 +1059,21 @@ LinkPreviewWithNoDate.args = {
         width: 320,
       }),
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description:
         'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.',
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
 };
 
 export const LinkPreviewWithTooNewADate = Template.bind({});
 LinkPreviewWithTooNewADate.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       image: fakeAttachment({
         contentType: IMAGE_PNG,
         fileName: 'the-sax.png',
@@ -1082,15 +1082,15 @@ LinkPreviewWithTooNewADate.args = {
         width: 320,
       }),
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description:
         'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.',
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
       date: Date.now() + 3000000000,
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
 };
 
 export function Image(): JSX.Element {
@@ -1318,7 +1318,7 @@ Gif.args = {
   attachments: [
     fakeAttachment({
       contentType: VIDEO_MP4,
-      flags: SignalService.AttachmentPointer.Flags.GIF,
+      flags: SpartannService.AttachmentPointer.Flags.GIF,
       fileName: 'cat-gif.mp4',
       url: '/fixtures/cat-gif.mp4',
       width: 400,
@@ -1333,7 +1333,7 @@ GifInAGroup.args = {
   attachments: [
     fakeAttachment({
       contentType: VIDEO_MP4,
-      flags: SignalService.AttachmentPointer.Flags.GIF,
+      flags: SpartannService.AttachmentPointer.Flags.GIF,
       fileName: 'cat-gif.mp4',
       url: '/fixtures/cat-gif.mp4',
       width: 400,
@@ -1349,7 +1349,7 @@ NotDownloadedGif.args = {
   attachments: [
     fakeAttachment({
       contentType: VIDEO_MP4,
-      flags: SignalService.AttachmentPointer.Flags.GIF,
+      flags: SpartannService.AttachmentPointer.Flags.GIF,
       fileName: 'cat-gif.mp4',
       fileSize: '188.61 KB',
       blurHash: 'LDA,FDBnm+I=p{tkIUI;~UkpELV]',
@@ -1366,7 +1366,7 @@ PendingGif.args = {
     fakeAttachment({
       pending: true,
       contentType: VIDEO_MP4,
-      flags: SignalService.AttachmentPointer.Flags.GIF,
+      flags: SpartannService.AttachmentPointer.Flags.GIF,
       fileName: 'cat-gif.mp4',
       fileSize: '188.61 KB',
       blurHash: 'LDA,FDBnm+I=p{tkIUI;~UkpELV]',
@@ -1551,7 +1551,7 @@ TapToViewGif.args = {
   attachments: [
     fakeAttachment({
       contentType: VIDEO_MP4,
-      flags: SignalService.AttachmentPointer.Flags.GIF,
+      flags: SpartannService.AttachmentPointer.Flags.GIF,
       fileName: 'cat-gif.mp4',
       url: '/fixtures/cat-gif.mp4',
       width: 400,
@@ -1663,7 +1663,7 @@ export const NotApprovedWithLinkPreview = Template.bind({});
 NotApprovedWithLinkPreview.args = {
   previews: [
     {
-      domain: 'signal.org',
+      domain: 'Spartann.org',
       image: fakeAttachment({
         contentType: IMAGE_PNG,
         fileName: 'the-sax.png',
@@ -1672,15 +1672,15 @@ NotApprovedWithLinkPreview.args = {
         width: 320,
       }),
       isStickerPack: false,
-      title: 'Signal',
+      title: 'Spartann',
       description:
         'Say "hello" to a different messaging experience. An unexpected focus on privacy, combined with all of the features you expect.',
-      url: 'https://www.signal.org',
+      url: 'https://www.Spartann.org',
       date: new Date(2020, 2, 10).valueOf(),
     },
   ],
   status: 'sent',
-  text: 'Be sure to look at https://www.signal.org',
+  text: 'Be sure to look at https://www.Spartann.org',
   isMessageRequestAccepted: false,
 };
 

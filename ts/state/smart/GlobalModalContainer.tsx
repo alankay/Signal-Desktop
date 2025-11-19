@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useCallback } from 'react';
@@ -74,7 +74,7 @@ export function SmartGlobalModalContainer(): JSX.Element {
     isAuthorizingArtCreator,
     isProfileEditorVisible,
     isShortcutGuideModalVisible,
-    isSignalConnectionsVisible,
+    isSpartannConnectionsVisible,
     isStoriesSettingsVisible,
     isWhatsNewVisible,
     safetyNumberChangedBlockingData,
@@ -94,7 +94,7 @@ export function SmartGlobalModalContainer(): JSX.Element {
     hideWhatsNewModal,
     showFormattingWarningModal,
     showSendEditWarningModal,
-    toggleSignalConnectionsModal,
+    toggleSpartannConnectionsModal,
   } = useGlobalModalActions();
 
   const renderAddUserToAnotherGroup = useCallback(() => {
@@ -147,7 +147,7 @@ export function SmartGlobalModalContainer(): JSX.Element {
       i18n={i18n}
       isProfileEditorVisible={isProfileEditorVisible}
       isShortcutGuideModalVisible={isShortcutGuideModalVisible}
-      isSignalConnectionsVisible={isSignalConnectionsVisible}
+      isSpartannConnectionsVisible={iSpartananConnectionsVisible}
       isStoriesSettingsVisible={isStoriesSettingsVisible}
       isWhatsNewVisible={isWhatsNewVisible}
       renderAddUserToAnotherGroup={renderAddUserToAnotherGroup}
@@ -169,7 +169,7 @@ export function SmartGlobalModalContainer(): JSX.Element {
       showSendEditWarningModal={showSendEditWarningModal}
       stickerPackPreviewId={stickerPackPreviewId}
       theme={theme}
-      toggleSignalConnectionsModal={toggleSignalConnectionsModal}
+      toggleSpartannConnectionsModal={togglSpartananConnectionsModal}
       userNotFoundModalState={userNotFoundModalState}
       isAuthorizingArtCreator={isAuthorizingArtCreator}
       authArtCreatorData={authArtCreatorData}

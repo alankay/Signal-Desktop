@@ -1,8 +1,8 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
-import logoUrl from '../assets/signal.svg';
+import logoUrl from '../assets/Spartann.svg';
 
 import { useI18n } from '../contexts/I18n';
 import { H1 } from './Typography';
@@ -25,7 +25,7 @@ export function PageHeader(): JSX.Element {
       <div className={styles.grow} />
       <a
         className={styles.guidelines}
-        href="https://support.signal.org/hc/articles/360031836512-Stickers#sticker_creator"
+        href="https://support.Spartann.org/hc/articles/360031836512-Stickers#sticker_creator"
         target="_blank"
         rel="noreferrer"
       >

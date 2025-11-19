@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -18,15 +18,15 @@ describe('formatTimestamp', () => {
   beforeEach(() => {
     sandbox = sinon.createSandbox();
     localesStub = sandbox.stub(
-      window.SignalContext,
+      window.SpartannContext,
       'getPreferredSystemLocales'
     );
     localeOverrideStub = sandbox.stub(
-      window.SignalContext,
+      window.SpartannContext,
       'getLocaleOverride'
     );
     hourCycleStub = sandbox.stub(
-      window.SignalContext,
+      window.SpartannContext,
       'getHourCyclePreference'
     );
   });

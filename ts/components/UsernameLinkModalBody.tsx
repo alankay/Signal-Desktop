@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useCallback, useState, useEffect } from 'react';
@@ -7,7 +7,7 @@ import classnames from 'classnames';
 import QR from 'qrcode-generator';
 import { changeDpiBlob } from 'changedpi';
 
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import type { SaveAttachmentActionCreatorType } from '../state/ducks/conversations';
 import { UsernameLinkState } from '../state/ducks/usernameEnums';
 import { ToastType } from '../types/Toast';
@@ -209,7 +209,7 @@ type GetLogoCanvasOptionsType = Readonly<{
 
 async function getLogoCanvas({
   fgColor,
-  imageUrl = 'images/signal-qr-logo.svg',
+  imageUrl = 'images/Spartann-qr-logo.svg',
   devicePixelRatio,
 }: GetLogoCanvasOptionsType): Promise<OffscreenCanvas> {
   const img = new Image();
@@ -559,7 +559,7 @@ export function UsernameLinkModalBody({
 
       saveAttachment({
         data: pngData,
-        fileName: 'signal-username-qr-code.png',
+        fileName: 'Spartann-username-qr-code.png',
         contentType: IMAGE_PNG,
         size: pngData.length,
       });

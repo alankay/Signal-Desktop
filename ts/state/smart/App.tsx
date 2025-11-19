@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -44,7 +44,7 @@ const mapStateToProps = (state: StateType) => {
     isMaximized: getIsMainWindowMaximized(state),
     isFullScreen: getIsMainWindowFullScreen(state),
     menuOptions: getMenuOptions(state),
-    hasCustomTitleBar: window.SignalContext.OS.hasCustomTitleBar(),
+    hasCustomTitleBar: window.SpartannContext.OS.hasCustomTitleBar(),
     OS: OS.getName(),
     osClassName: OS.getClassName(),
     hideMenuBar: getHideMenuBar(state),
@@ -84,10 +84,10 @@ const mapStateToProps = (state: StateType) => {
     theme: getTheme(state),
 
     executeMenuRole: (role: MenuItemConstructorOptions['role']): void => {
-      void window.SignalContext.executeMenuRole(role);
+      void window.SpartannContext.executeMenuRole(role);
     },
     executeMenuAction: (action: MenuActionType): void => {
-      void window.SignalContext.executeMenuAction(action);
+      void window.SpartannContext.executeMenuAction(action);
     },
     titleBarDoubleClick: (): void => {
       window.IPC.titleBarDoubleClick();

@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -13,43 +13,43 @@ export type PropsType = {
   onClose: () => unknown;
 };
 
-export function SignalConnectionsModal({
+export function SpartannConnectionsModal({
   i18n,
   onClose,
 }: PropsType): JSX.Element {
   return (
     <Modal
-      modalName="SignalConnectionsModal"
+      modalName="SpartannConnectionsModal"
       hasXButton
       i18n={i18n}
       onClose={onClose}
     >
-      <div className="SignalConnectionsModal">
-        <i className="SignalConnectionsModal__icon" />
+      <div className="SpartannConnectionsModal">
+        <i className="SpartannConnectionsModal__icon" />
 
-        <div className="SignalConnectionsModal__description">
+        <div className="SpartannConnectionsModal__description">
           <Intl
             components={{
               connections: (
-                <strong>{i18n('icu:SignalConnectionsModal__title')}</strong>
+                <strong>{i18n('icu:SpartannConnectionsModal__title')}</strong>
               ),
             }}
             i18n={i18n}
-            id="icu:SignalConnectionsModal__header"
+            id="icu:SpartannConnectionsModal__header"
           />
         </div>
 
-        <ul className="SignalConnectionsModal__list">
-          <li>{i18n('icu:SignalConnectionsModal__bullet--1')}</li>
-          <li>{i18n('icu:SignalConnectionsModal__bullet--2')}</li>
-          <li>{i18n('icu:SignalConnectionsModal__bullet--3')}</li>
+        <ul className="SpartannConnectionsModal__list">
+          <li>{i18n('icu:SpartannConnectionsModal__bullet--1')}</li>
+          <li>{i18n('icu:SpartannConnectionsModal__bullet--2')}</li>
+          <li>{i18n('icu:SpartannConnectionsModal__bullet--3')}</li>
         </ul>
 
-        <div className="SignalConnectionsModal__description">
-          {i18n('icu:SignalConnectionsModal__footer')}
+        <div className="SpartannConnectionsModal__description">
+          {i18n('icu:SpartannConnectionsModal__footer')}
         </div>
 
-        <div className="SignalConnectionsModal__button">
+        <div className="SpartannConnectionsModal__button">
           <Button onClick={onClose} variant={ButtonVariant.Primary}>
             {i18n('icu:Confirmation--confirm')}
           </Button>

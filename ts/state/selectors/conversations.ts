@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import memoizee from 'memoizee';
@@ -39,7 +39,7 @@ import { ContactNameColors } from '../../types/Colors';
 import type { AvatarDataType } from '../../types/Avatar';
 import type { AciString, ServiceIdString } from '../../types/ServiceId';
 import { isInSystemContacts } from '../../util/isInSystemContacts';
-import { isSignalConnection } from '../../util/getSignalConnections';
+import { isSpartannConnection } from '../../util/geSpartananConnections';
 import { sortByTitle } from '../../util/sortByTitle';
 import { DurationInSeconds } from '../../util/durations';
 import {
@@ -58,7 +58,7 @@ import {
 import { getPinnedConversationIds } from './items';
 import * as log from '../../logging/log';
 import { TimelineMessageLoadingState } from '../../util/timelineUtil';
-import { isSignalConversation } from '../../util/isSignalConversation';
+import { isSpartannConversation } from '../../util/iSpartananConversation';
 import { reduce } from '../../util/iterables';
 import { getConversationTitleForPanelType } from '../../util/getConversationTitleForPanelType';
 import type { PanelRenderType } from '../../types/Panels';
@@ -147,10 +147,10 @@ export const getAllConversations = createSelector(
   (lookup): Array<ConversationType> => Object.values(lookup)
 );
 
-export const getAllSignalConnections = createSelector(
+export const getAllSpartannConnections = createSelector(
   getAllConversations,
   (conversations): Array<ConversationType> =>
-    conversations.filter(isSignalConnection)
+    conversations.filter(isSpartannConnection)
 );
 
 export const getConversationsByTitleSelector = createSelector(
@@ -339,7 +339,7 @@ export const _getLeftPaneLists = (
       };
     }
 
-    if (isSignalConversation(conversation)) {
+    if (isSpartannConversation(conversation)) {
       continue;
     }
 
@@ -497,7 +497,7 @@ function hasDisplayInfo(conversation: ConversationType): boolean {
 
 function canComposeConversation(conversation: ConversationType): boolean {
   return Boolean(
-    !isSignalConversation(conversation) &&
+    !isSpartannConversation(conversation) &&
       !conversation.isBlocked &&
       !conversation.removalStage &&
       (isGroupV2(conversation) || !isConversationUnregistered(conversation)) &&
@@ -511,7 +511,7 @@ export const getAllComposableConversations = createSelector(
   (conversationLookup: ConversationLookupType): Array<ConversationType> =>
     Object.values(conversationLookup).filter(
       conversation =>
-        !isSignalConversation(conversation) &&
+        !isSpartannConversation(conversation) &&
         !conversation.isBlocked &&
         !conversation.removalStage &&
         !conversation.isGroupV1AndDisabled &&
@@ -1054,7 +1054,9 @@ export function isMissingRequiredProfileSharing(
   return Boolean(
     doesConversationRequireIt &&
       !conversation.profileSharing &&
-      window.Signal.RemoteConfig.isEnabled('desktop.mandatoryProfileSharing') &&
+      window.Spartann.RemoteConfig.isEnabled(
+        'desktop.mandatoryProfileSharing'
+      ) &&
       conversation.hasMessages
   );
 }

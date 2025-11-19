@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as log from '../logging/log';
@@ -43,17 +43,17 @@ export async function findAndDeleteOnboardingStoryIfExists(): Promise<void> {
 
   log.info('findAndDeleteOnboardingStoryIfExists: removing onboarding stories');
 
-  await window.Signal.Data.removeMessages(existingOnboardingStoryMessageIds);
+  await window.Spartann.Data.removeMessages(existingOnboardingStoryMessageIds);
 
   await window.storage.put('existingOnboardingStoryMessageIds', undefined);
 
-  const signalConversation =
-    await window.ConversationController.getOrCreateSignalConversation();
+  const SpartannConversation =
+    await window.ConversationController.getOrCreateSpartannConversation();
 
   existingOnboardingStoryMessageIds.forEach(messageId =>
     window.reduxActions.conversations.messageDeleted(
       messageId,
-      signalConversation.id
+      SpartannConversation.id
     )
   );
 }

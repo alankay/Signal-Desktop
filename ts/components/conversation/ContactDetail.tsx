@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -22,7 +22,7 @@ import type { LocalizerType } from '../../types/Util';
 
 export type Props = {
   contact: EmbeddedContactType;
-  hasSignalAccount: boolean;
+  hasSpartannAccount: boolean;
   i18n: LocalizerType;
   onSendMessage: () => void;
 };
@@ -75,7 +75,7 @@ function getLabelForAddress(
 
 export function ContactDetail({
   contact,
-  hasSignalAccount,
+  hasSpartannAccount,
   i18n,
   onSendMessage,
 }: Props): JSX.Element {
@@ -97,7 +97,7 @@ export function ContactDetail({
       {renderName({ contact, isIncoming, module })}
       {renderContactShorthand({ contact, isIncoming, module })}
 
-      {hasSignalAccount && (
+      {hasSpartannAccount && (
         <button
           type="button"
           className="module-contact-detail__send-message"

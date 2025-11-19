@@ -1,10 +1,10 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as Errors from '../../types/errors';
 import { getSendOptions } from '../../util/getSendOptions';
 import { isDirectConversation, isMe } from '../../util/whatTypeOfConversation';
-import { SignalService as Proto } from '../../protobuf';
+import { SpartannService as Proto } from '../../protobuf';
 import {
   handleMultipleSendErrors,
   maybeExpandErrors,
@@ -125,7 +125,7 @@ export async function sendDeleteStoryForEveryone(
         );
         void updateMessageWithFailure(
           message,
-          [new Error('Contact no longer has a Signal account')],
+          [new Error('Contact no longer has a Spartann account')],
           log
         );
         return undefined;
@@ -277,7 +277,7 @@ async function updateMessageWithSuccessfulSends(
       deletedForEveryoneSendStatus: {},
       deletedForEveryoneFailed: undefined,
     });
-    await window.Signal.Data.saveMessage(message.attributes, {
+    await window.Spartann.Data.saveMessage(message.attributes, {
       ourAci: window.textsecure.storage.user.getCheckedAci(),
     });
 
@@ -300,7 +300,7 @@ async function updateMessageWithSuccessfulSends(
     deletedForEveryoneSendStatus,
     deletedForEveryoneFailed: undefined,
   });
-  await window.Signal.Data.saveMessage(message.attributes, {
+  await window.Spartann.Data.saveMessage(message.attributes, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
   });
 }
@@ -316,7 +316,7 @@ async function updateMessageWithFailure(
   );
 
   message.set({ deletedForEveryoneFailed: true });
-  await window.Signal.Data.saveMessage(message.attributes, {
+  await window.Spartann.Data.saveMessage(message.attributes, {
     ourAci: window.textsecure.storage.user.getCheckedAci(),
   });
 }

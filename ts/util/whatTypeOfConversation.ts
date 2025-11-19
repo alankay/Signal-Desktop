@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { ConversationAttributesType } from '../model-types.d';
@@ -50,7 +50,7 @@ export function isGroupV1(
   }
 
   const buffer = Bytes.fromBinary(groupId);
-  return buffer.byteLength === window.Signal.Groups.ID_V1_LENGTH;
+  return buffer.byteLength === window.Spartann.Groups.ID_V1_LENGTH;
 }
 
 export function isGroupV2(
@@ -67,7 +67,7 @@ export function isGroupV2(
   try {
     return (
       groupVersion === 2 &&
-      Bytes.fromBase64(groupId).byteLength === window.Signal.Groups.ID_LENGTH
+      Bytes.fromBase64(groupId).byteLength === window.Spartann.Groups.ID_LENGTH
     );
   } catch (error) {
     log.error('isGroupV2: Failed to process groupId in base64!');

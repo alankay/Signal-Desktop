@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import memoize from '@formatjs/fast-memoize';
@@ -14,7 +14,7 @@ import type {
 import englishMessages from '../assets/locales/en/messages.json';
 import { assert } from './assert';
 
-const debug = createDebug('signal:i18n');
+const debug = createDebug('Spartann:i18n');
 
 export const formatters = {
   getNumberFormat: memoize((locale, opts) => {

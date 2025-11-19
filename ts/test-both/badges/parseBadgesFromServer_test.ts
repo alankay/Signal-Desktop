@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -9,7 +9,7 @@ import { BadgeImageTheme } from '../../badges/BadgeImageTheme';
 import { parseBadgesFromServer } from '../../badges/parseBadgesFromServer';
 
 describe('parseBadgesFromServer', () => {
-  const UPDATES_URL = 'https://updates2.signal.org/desktop';
+  const UPDATES_URL = 'https://updates2.Spartann.org/desktop';
 
   const validBadgeData = {
     id: 'fake-badge-id',
@@ -30,15 +30,15 @@ describe('parseBadgesFromServer', () => {
     images: [
       ...['small', 'medium', 'large'].map(size => ({
         [BadgeImageTheme.Dark]: {
-          url: `https://updates2.signal.org/static/badges/${size}%20badge%20dark.svg`,
+          url: `https://updates2.Spartann.org/static/badges/${size}%20badge%20dark.svg`,
         },
         [BadgeImageTheme.Light]: {
-          url: `https://updates2.signal.org/static/badges/${size}%20badge%20light.svg`,
+          url: `https://updates2.Spartann.org/static/badges/${size}%20badge%20light.svg`,
         },
       })),
       {
         [BadgeImageTheme.Transparent]: {
-          url: 'https://updates2.signal.org/static/badges/huge%20badge.svg',
+          url: 'https://updates2.Spartann.org/static/badges/huge%20badge.svg',
         },
       },
     ],

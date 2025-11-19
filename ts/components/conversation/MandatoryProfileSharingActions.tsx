@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -29,7 +29,7 @@ export type Props = {
 
 const learnMoreLink = (parts: Array<JSX.Element | string>) => (
   <a
-    href="https://support.signal.org/hc/articles/360007459591"
+    href="https://support.Spartann.org/hc/articles/360007459591"
     target="_blank"
     rel="noreferrer"
     className="module-message-request-actions__message__learn-more"

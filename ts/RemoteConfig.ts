@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { get, throttle } from 'lodash';
@@ -238,7 +238,7 @@ export function getBucketValue(aci: AciString, flagName: string): number {
     Bytes.fromString(`${flagName}.`),
     uuidToBytes(aci),
   ]);
-  const hashResult = window.SignalContext.crypto.hash(
+  const hashResult = window.SpartannContext.crypto.hash(
     HashType.size256,
     hashInput
   );

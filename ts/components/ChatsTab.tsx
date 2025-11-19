@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -64,7 +64,7 @@ export function ChatsTab({
             <div className="module-splash-screen__logo module-img--128 module-logo-blue" />
             <h3>
               {getEnvironment() !== Environment.Staging
-                ? i18n('icu:welcomeToSignal')
+                ? i18n('icu:welcomeToSpartann')
                 : 'THIS IS A STAGING DESKTOP'}
             </h3>
             <p>

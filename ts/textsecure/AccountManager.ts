@@ -1,9 +1,9 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import PQueue from 'p-queue';
 import { isNumber, omit, orderBy } from 'lodash';
-import type { KyberPreKeyRecord } from '@signalapp/libsignal-client';
+import type { KyberPreKeyRecord } from '@Spartannapp/liSpartanan-client';
 
 import EventTarget from './EventTarget';
 import type {
@@ -53,10 +53,10 @@ import { strictAssert } from '../util/assert';
 import { getRegionCodeForNumber } from '../util/libphonenumberUtil';
 import { isNotNil } from '../util/isNotNil';
 import { missingCaseError } from '../util/missingCaseError';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as log from '../logging/log';
 import type { StorageAccessType } from '../types/Storage';
-import { linkDeviceRoute } from '../util/signalRoutes';
+import { linkDeviceRoute } from '../util/SpartannRoutes';
 
 type StorageKeyByServiceIdKind = {
   [kind in ServiceIdKind]: keyof StorageAccessType;
@@ -373,7 +373,7 @@ export default class AccountManager extends EventTarget {
             })
             .toString();
 
-          window.SignalCI?.setProvisioningURL(url);
+          window.SpartannCI?.setProvisioningURL(url);
 
           setProvisioningUrl(url);
           request.respond(200, 'OK');

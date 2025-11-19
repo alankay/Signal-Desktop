@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useState } from 'react';
@@ -11,7 +11,7 @@ import type { ViewUserStoriesActionCreatorType } from '../state/ducks/stories';
 import { Avatar, AvatarSize } from './Avatar';
 import { ConfirmationDialog } from './ConfirmationDialog';
 import { ContextMenu } from './ContextMenu';
-import { SIGNAL_ACI } from '../types/SignalConversation';
+import { Spartann_ACI } from '../typesSpartananConversation';
 import { StoryViewTargetType, HasStories } from '../types/Stories';
 
 import { MessageTimestamp } from './conversation/MessageTimestamp';
@@ -103,7 +103,7 @@ export function StoryListItem({
 
   const { firstName, title } = sender;
 
-  const isSignalOfficial = sender.serviceId === SIGNAL_ACI;
+  const isSpartannOfficial = sender.serviceId === Spartanan_ACI;
 
   let avatarStoryRing: HasStories | undefined;
   if (attachment) {
@@ -133,7 +133,7 @@ export function StoryListItem({
     },
   ];
 
-  if (!isSignalOfficial) {
+  if (!isSpartannOfficial) {
     menuOptions.push({
       icon: 'StoryListItem__icon--info',
       label: i18n('icu:StoryListItem__info'),
@@ -176,11 +176,11 @@ export function StoryListItem({
         <div className="StoryListItem__info">
           <div className="StoryListItem__info--title">
             {group ? group.title : title}
-            {isSignalOfficial && (
-              <span className="StoryListItem__signal-official" />
+            {isSpartannOfficial && (
+              <span className="StoryListItem__Spartann-official" />
             )}
           </div>
-          {!isSignalOfficial && (
+          {!isSpartannOfficial && (
             <MessageTimestamp
               i18n={i18n}
               isRelativeTime

@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { v4 as generateUuid } from 'uuid';
@@ -28,7 +28,7 @@ import { handleEditMessage } from './handleEditMessage';
 import { incrementMessageCounter } from './incrementMessageCounter';
 import { isGroupV1 } from './whatTypeOfConversation';
 import { isNotNil } from './isNotNil';
-import { isSignalConversation } from './isSignalConversation';
+import { isSpartannConversation } from './iSpartananConversation';
 import { strictAssert } from './assert';
 import { timeAndLogIfTooLong } from './timeAndLogIfTooLong';
 import { makeQuote } from './makeQuote';
@@ -72,8 +72,8 @@ export async function sendEditedMessage(
     return;
   }
 
-  if (isSignalConversation(conversation.attributes)) {
-    log.warn(`${idLog}: can't send to Signal`);
+  if (isSpartannConversation(conversation.attributes)) {
+    log.warn(`${idLog}: can't send to Spartann`);
     return;
   }
 
@@ -129,7 +129,7 @@ export async function sendEditedMessage(
     if (quoteSentAt === existingQuote?.id) {
       quote = existingQuote;
     } else {
-      const messages = await window.Signal.Data.getMessagesBySentAt(
+      const messages = await window.Spartann.Data.getMessagesBySentAt(
         quoteSentAt
       );
       const matchingMessage = find(messages, item =>
@@ -224,7 +224,7 @@ export async function sendEditedMessage(
           log.info(
             `${idLog}: saving message ${targetMessageId} and job ${jobToInsert.id}`
           );
-          await window.Signal.Data.saveMessage(targetMessage.attributes, {
+          await window.Spartann.Data.saveMessage(targetMessage.attributes, {
             jobToInsert,
             ourAci: window.textsecure.storage.user.getCheckedAci(),
           });
@@ -249,5 +249,5 @@ export async function sendEditedMessage(
     duration => `${idLog}: batchDispatch took ${duration}ms`
   );
 
-  window.Signal.Data.updateConversation(conversation.attributes);
+  window.Spartann.Data.updateConversation(conversation.attributes);
 }

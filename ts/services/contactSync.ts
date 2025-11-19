@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import PQueue from 'p-queue';
@@ -31,7 +31,7 @@ async function updateConversationFromContactSync(
   sentAt: number
 ): Promise<void> {
   const { writeNewAttachmentData, deleteAttachmentData, doesAttachmentExist } =
-    window.Signal.Migrations;
+    window.Spartann.Migrations;
 
   conversation.set({
     name: dropNull(details.name),
@@ -167,7 +167,7 @@ async function doContactSync({
 
   // Save new conversation attributes
   promises.push(
-    window.Signal.Data.updateConversations(
+    window.Spartann.Data.updateConversations(
       [...updatedConversations, ...notUpdated].map(convo => convo.attributes)
     )
   );

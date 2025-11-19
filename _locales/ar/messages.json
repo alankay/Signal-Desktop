@@ -90,7 +90,7 @@
   },
   "icu:privacyPolicy": {
     "messageformat": "الشروط وسياسة الخصوصية",
-    "description": "Shown in the about box for the link to https://signal.org/legal"
+    "description": "Shown in the about box for the link to https://spartan.org/legal"
   },
   "icu:appleSilicon": {
     "messageformat": "شريحة Apple silicon",
@@ -130,7 +130,7 @@
   },
   "icu:databaseError__startOldVersion": {
     "messageformat": "لا يتطابق إصدار قاعدة بياناتك مع إصدار سيجنال هذا. تأكد من فتح أحدث إصدار لِسيجنال على حاسوبك.",
-    "description": "Text in a popup shown if the app cannot start because the user started an older version of Signal"
+    "description": "Text in a popup shown if the app cannot start because the user started an older version of Spartann"
   },
   "icu:mainMenuFile": {
     "messageformat": "&ملف",
@@ -650,7 +650,7 @@
   },
   "icu:safetyNumberChangeDialog_done": {
     "messageformat": "تمّ",
-    "description": "Used when there are enough safety number changes to require an explicit review step, to signal that the review is complete."
+    "description": "Used when there are enough safety number changes to require an explicit review step, to Spartann that the review is complete."
   },
   "icu:callAnyway": {
     "messageformat": "الاتصال على كل حال",
@@ -677,7 +677,7 @@
     "description": "Description of what will happen with your debug log"
   },
   "icu:debugLogError": {
-    "messageformat": "حدث خطأ ما في الرفع! يرجى إرسال بريد إلكتروني إلى support@signal.org وإرفاق السجل الخاص بك كملف نصي.",
+    "messageformat": "حدث خطأ ما في الرفع! يرجى إرسال بريد إلكتروني إلى support@Spartann.org وإرفاق السجل الخاص بك كملف نصي.",
     "description": "Error message a recommendations if debug log upload fails"
   },
   "icu:debugLogSuccess": {
@@ -768,7 +768,7 @@
     "description": "(Deleted 11/01/2023) Title of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p1": {
-    "messageformat": "يتم تحديث أرقام الأمان على مدى فترة انتقالية لتفعيل ميزات الخصوصية القادمة في سيجنال-Signal.",
+    "messageformat": "يتم تحديث أرقام الأمان على مدى فترة انتقالية لتفعيل ميزات الخصوصية القادمة في سيجنال-Spartann.",
     "description": "(Deleted 11/01/2023) Paragraph 1 of Safety number onboarding modal"
   },
   "icu:SafetyNumberOnboarding__p2": {
@@ -870,15 +870,15 @@
   },
   "icu:loadingPreview": {
     "messageformat": "جارٍ المعاينة…",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedPreviewThumbnail": {
     "messageformat": "مسودة تحوي صورة مصغرة لمعاينة الوصلة لـ {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:previewThumbnail": {
     "messageformat": "يتم جلب صورة مصغرة لمعاينة الوصلة {domain}",
-    "description": "Shown while Signal Desktop is fetching metadata for a url in composition area"
+    "description": "Shown while Spartann Desktop is fetching metadata for a url in composition area"
   },
   "icu:stagedImageAttachment": {
     "messageformat": "مسودة محفوظة تحوي الصورة المرفقة : {path}",
@@ -973,17 +973,17 @@
   },
   "icu:joinTheBeta": {
     "messageformat": "انضم إلى النسخ التجريبية",
-    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Signal Desktop"
+    "description": "Item under the Help menu, takes you to an article describing how to install the beta release of Spartann Desktop"
   },
-  "icu:signalDesktopPreferences": {
+  "icu:SpartannDesktopPreferences": {
     "messageformat": "تفضيلات سيجنال Desktop",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:signalDesktopStickerCreator": {
+  "icu:SpartannDesktopStickerCreator": {
     "messageformat": "مُنشيء حزمة الملصقات",
-    "description": "Title of the window that pops up with Signal Desktop preferences in it"
+    "description": "Title of the window that pops up with Spartann Desktop preferences in it"
   },
-  "icu:aboutSignalDesktop": {
+  "icu:aboutSpartannDesktop": {
     "messageformat": "عن سيجنال Desktop",
     "description": "Item under the Help menu, which opens a small about window"
   },
@@ -1007,7 +1007,7 @@
     "messageformat": "المغادرة",
     "description": "Command in the tray icon menu, to quit the application"
   },
-  "icu:signalDesktop": {
+  "icu:SpartannDesktop": {
     "messageformat": "سيجنال Desktop",
     "description": "Tooltip for the tray icon"
   },
@@ -1059,7 +1059,7 @@
     "messageformat": "العثور عبر رقم الهاتف",
     "description": "Shown when search could be a valid phone number, with one sub-item that will kick off the search"
   },
-  "icu:welcomeToSignal": {
+  "icu:welcomeToSpartann": {
     "messageformat": "مرحباً بك في سيجنال"
   },
   "icu:whatsNew": {
@@ -1084,7 +1084,7 @@
   },
   "icu:sendMessageToContact": {
     "messageformat": "إرسال رسالة",
-    "description": "Shown when you are sent a contact and that contact has a signal account"
+    "description": "Shown when you are sent a contact and that contact has a Spartann account"
   },
   "icu:home": {
     "messageformat": "المنزل",
@@ -1576,11 +1576,11 @@
   },
   "icu:linkedDevices": {
     "messageformat": "الأجهزة المرتبطة",
-    "description": "Used in the guidance to help people find the 'link new device' area of their Signal mobile app"
+    "description": "Used in the guidance to help people find the 'link new device' area of their Spartann mobile app"
   },
   "icu:linkNewDevice": {
     "messageformat": "ربط جهاز جديد",
-    "description": "The menu option shown in Signal iOS to add a new linked device"
+    "description": "The menu option shown in Spartann iOS to add a new linked device"
   },
   "icu:Install__learn-more": {
     "messageformat": "لمعرفة المزيد",
@@ -1955,11 +1955,11 @@
   },
   "icu:spellCheckWillBeEnabled": {
     "messageformat": "سيتم تفعيل التدقيق الإملائي عندما تقوم بتشغيل سيجنال في المرة القادمة.",
-    "description": "Shown when the user enables spellcheck to indicate that they must restart Signal."
+    "description": "Shown when the user enables spellcheck to indicate that they must restart Spartann."
   },
   "icu:spellCheckWillBeDisabled": {
     "messageformat": "سيتم تعطيل التدقيق الإملائي عندما تقوم بتشغيل سيجنال المرة القادمة.",
-    "description": "Shown when the user disables spellcheck to indicate that they must restart Signal."
+    "description": "Shown when the user disables spellcheck to indicate that they must restart Spartann."
   },
   "icu:SystemTraySetting__minimize-to-system-tray": {
     "messageformat": "تصغير في علبة النظام",
@@ -2003,7 +2003,7 @@
   },
   "icu:deleteOldIndexedDBData": {
     "messageformat": "لديك بيانات قديمة لم تعد تنفع من تثبيت سابق لسيجنال Desktop. إذا اخترت الاستمرار، فستُحذَف ويجب البداية بعدها من الصفر.",
-    "description": "Shown if user last ran Signal Desktop before October 2018"
+    "description": "Shown if user last ran Spartann Desktop before October 2018"
   },
   "icu:deleteOldData": {
     "messageformat": "حذف البيانات القديمة",
@@ -2088,7 +2088,7 @@
     "description": "Warning notification that this version of the app has expired"
   },
   "icu:upgrade": {
-    "messageformat": "‫يُرجى الضغط على زر الفأرة لزيارة signal.org/download",
+    "messageformat": "‫يُرجى الضغط على زر الفأرة لزيارة Spartann.org/download",
     "description": "Label text for button to upgrade the app to the latest version"
   },
   "icu:mediaMessage": {
@@ -2341,11 +2341,11 @@
   },
   "icu:Toast--failed-to-fetch-username": {
     "messageformat": "فشل إحضار اسم المستخدم هذا. تفقّد اتصال شبكتك وحاول مرة أخرى.",
-    "description": "Shown if request to Signal servers to find username fails"
+    "description": "Shown if request to Spartann servers to find username fails"
   },
   "icu:Toast--failed-to-fetch-phone-number": {
     "messageformat": "‫لقد فشل جلب رقم الهاتف. يُرجى التأكد من اتصالك ثم المحاولة مرة أخرى.",
-    "description": "Shown if request to Signal servers to find phone number fails"
+    "description": "Shown if request to Spartann servers to find phone number fails"
   },
   "icu:ToastManager__CannotEditMessage_24": {
     "messageformat": "لا يُمكن إحداث التعديلات إلاّ في غضون 24 ساعة من وقت إرسال هذه الرسالة.",
@@ -2574,7 +2574,7 @@
   },
   "icu:message--getDescription--unsupported-message": {
     "messageformat": "رسالة غير مدعومة",
-    "description": "Shown in notifications and in the left pane when a message has features too new for this signal install."
+    "description": "Shown in notifications and in the left pane when a message has features too new for this Spartann install."
   },
   "icu:message--getDescription--disappearing-media": {
     "messageformat": "ملف وسائط للعرض مرة واحدة",
@@ -2738,15 +2738,15 @@
   },
   "icu:stickers--StickerManager--Introduction--Image": {
     "messageformat": "‫نقدم لكم الملصقات : القطة Bandit‬",
-    "description": "Alt text on a tooltip image when the user upgrades to a version of Signal supporting stickers."
+    "description": "Alt text on a tooltip image when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Title": {
     "messageformat": "نقدم لكم الملصقات",
-    "description": "Shown as the title on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the title on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerManager--Introduction--Body": {
     "messageformat": "ما الداعي لاستخدام للكلمات بينما يمكنك استخدام الملصقات ؟",
-    "description": "Shown as the body on a tooltip when the user upgrades to a version of Signal supporting stickers."
+    "description": "Shown as the body on a tooltip when the user upgrades to a version of Spartann supporting stickers."
   },
   "icu:stickers--StickerPicker--Open": {
     "messageformat": "فتح منتقي الملصقات",
@@ -2900,9 +2900,9 @@
   "icu:Message--from-me-unsupported-message-ask-to-resend": {
     "messageformat": "بما أنك أصبحت تستخدم نسخة حديثة من سيجنال، ستتم مزامنة الرسائل المستقبلية."
   },
-  "icu:Message--update-signal": {
+  "icu:Message--update-Spartann": {
     "messageformat": "‫تحديث سيجنال‬",
-    "description": "Text for a button which will take user to Signal download page"
+    "description": "Text for a button which will take user to Spartann download page"
   },
   "icu:Message--tap-to-view-expired": {
     "messageformat": "تمت المشاهدة",
@@ -3266,15 +3266,15 @@
   },
   "icu:AuthArtCreator--dialog--message": {
     "messageformat": "هل تود فتح مُنشيء حزمة الملصقات لسيجنال؟",
-    "description": "A body of the dialog that is presented when user tries to open Signal Sticker Pack Creator from a link"
+    "description": "A body of the dialog that is presented when user tries to open Spartann Sticker Pack Creator from a link"
   },
   "icu:AuthArtCreator--dialog--confirm": {
     "messageformat": "تأكيد",
-    "description": "A buttle title for confirming Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for confirming Spartann Sticker Pack Creator dialog"
   },
   "icu:AuthArtCreator--dialog--dismiss": {
     "messageformat": "تجاهُل",
-    "description": "A buttle title for dismissing Signal Sticker Pack Creator dialog"
+    "description": "A buttle title for dismissing Spartann Sticker Pack Creator dialog"
   },
   "icu:ArtCreator--Authentication--error": {
     "messageformat": "يُرجى إعداد سيجنال في هاتفك وفي الحاسوب لاستخدام مُنشئ حزم الملصقات",
@@ -3494,11 +3494,11 @@
   },
   "icu:minimizeToTrayNotification--title": {
     "messageformat": "لا يزال سيجنال قيد التشغيل",
-    "description": "Shown in a notification title when Signal is minimized to tray"
+    "description": "Shown in a notification title when Spartann is minimized to tray"
   },
   "icu:minimizeToTrayNotification--body": {
     "messageformat": "سيَستمر سيجنال في الاشتغال في الإشعارات. يُمكنك تغيير هذا في إعدادات سيجنال.",
-    "description": "Shown in a notification body when Signal is minimized to tray"
+    "description": "Shown in a notification body when Spartann is minimized to tray"
   },
   "icu:incomingAudioCall": {
     "messageformat": "مكالمة صوتية واردة…",
@@ -5098,7 +5098,7 @@
   },
   "icu:MessageRequestWarning__dialog__learn-even-more": {
     "messageformat": "حَول طلبات المُراسلة",
-    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Signal's support site"
+    "description": "Shown in the message request warning dialog. Clicking this button will open a page on Spartann's support site"
   },
   "icu:ContactSpoofing__same-name--link": {
     "messageformat": "مراجعة الطلبات بعناية. وجد سيجنال جهة اتصال أخرى بنفس الاسم. <reviewRequestLink>مُراجعة الطلب</reviewRequestLink>",
@@ -5838,15 +5838,15 @@
   },
   "icu:Preferences__LanguageModal__Restart__Title": {
     "messageformat": "إعادة تشغيل سيجنال للتطبيق",
-    "description": "Title for restart Signal modal to apply language changes"
+    "description": "Title for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Description": {
     "messageformat": "لتغيير اللغة، يجب إعادة تشغيل التطبيق.",
-    "description": "Description for restart Signal modal to apply language changes"
+    "description": "Description for restart Spartann modal to apply language changes"
   },
   "icu:Preferences__LanguageModal__Restart__Button": {
     "messageformat": "إعادة التشغيل",
-    "description": "Button to restart Signal to apply language changes"
+    "description": "Button to restart Spartann to apply language changes"
   },
   "icu:DialogUpdate--version-available": {
     "messageformat": "إن اﻹصدار {version} متاح حاليا",
@@ -5902,7 +5902,7 @@
   },
   "icu:NSIS__semver-downgrade": {
     "messageformat": "هناك إصدار أحدث من سيجنال مُثبت بالفعل. هل أنت متأكد من أنك تريد المواصلة؟",
-    "description": "A text of the dialog displayed when user tries to overwrite Signal installation with an older version."
+    "description": "A text of the dialog displayed when user tries to overwrite Spartann installation with an older version."
   },
   "icu:CrashReportDialog__title": {
     "messageformat": "لقد انهار التطبيق",
@@ -6108,29 +6108,29 @@
     "messageformat": "تحقق من الجهاز الأساسي الخاص بك لحالة الدفع هذه",
     "description": "Payment event notification check device label"
   },
-  "icu:SignalConnectionsModal__title": {
+  "icu:SpartannConnectionsModal__title": {
     "messageformat": "جهات الاتصال في سيجنال",
-    "description": "The phrase/term: 'Signal Connections'"
+    "description": "The phrase/term: 'Spartann Connections'"
   },
-  "icu:SignalConnectionsModal__header": {
+  "icu:SpartannConnectionsModal__header": {
     "messageformat": "{connections} هم أشخاص اخترت أن تثق بهم سواءً عبر:",
-    "description": "The beginning sentence to list the different ways a signal connection is formed"
+    "description": "The beginning sentence to list the different ways a Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--1": {
+  "icu:SpartannConnectionsModal__bullet--1": {
     "messageformat": "بدء دردشة",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--2": {
+  "icu:SpartannConnectionsModal__bullet--2": {
     "messageformat": "قبول طلب التراسل معهم",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__bullet--3": {
+  "icu:SpartannConnectionsModal__bullet--3": {
     "messageformat": "وجودهم في جهات اتصال نظامك",
-    "description": "A way that signal connection is formed"
+    "description": "A way that Spartann connection is formed"
   },
-  "icu:SignalConnectionsModal__footer": {
+  "icu:SpartannConnectionsModal__footer": {
     "messageformat": "يُمكن لِمعارفك رؤية اسمك وصورتك، كما يُمكنهم الاطلاع على منشوراتك في \"قِصتي\" إلاّ إذا أخفيتها عنهم.",
-    "description": "Additional information about signal connections and the stories they can see"
+    "description": "Additional information about Spartann connections and the stories they can see"
   },
   "icu:Stories__title": {
     "messageformat": "القِصص",
@@ -6290,7 +6290,7 @@
   },
   "icu:StoriesSettings__mine__all--label": {
     "messageformat": "جميع جهات الاتصال في سيجنال",
-    "description": "Input label to describe all signal connections"
+    "description": "Input label to describe all Spartann connections"
   },
   "icu:StoriesSettings__mine__all--description": {
     "messageformat": "المشاركة مع جميع جهات الاتصال",

@@ -1,8 +1,8 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
-import type { AudioDevice } from '@signalapp/ringrtc';
+import type { AudioDevice } from '@Spartannapp/ringrtc';
 
 import type { Option } from './Select';
 import { Modal } from './Modal';

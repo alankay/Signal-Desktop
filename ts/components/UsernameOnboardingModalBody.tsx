@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -13,7 +13,7 @@ export type PropsType = Readonly<{
 
 const CLASS = 'UsernameOnboardingModalBody';
 
-const SUPPORT_URL = 'https://support.signal.org/hc/articles/5389476324250';
+const SUPPORT_URL = 'https://support.Spartann.org/hc/articles/5389476324250';
 
 export function UsernameOnboardingModalBody({
   i18n,

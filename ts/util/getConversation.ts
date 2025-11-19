@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import memoizee from 'memoizee';
@@ -97,7 +97,7 @@ export function getConversation(model: ConversationModel): ConversationType {
     hasDraft(attributes) && draftTimestamp && draftTimestamp >= (timestamp || 0)
   );
   const inboxPosition = attributes.inbox_position;
-  const messageRequestsEnabled = window.Signal.RemoteConfig.isEnabled(
+  const messageRequestsEnabled = window.Spartann.RemoteConfig.isEnabled(
     'desktop.messageRequests'
   );
   const ourConversationId =

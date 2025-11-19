@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type {
@@ -191,7 +191,7 @@ export type SenderKeyType = {
   // These two are combined into one string to give us the final id
   senderId: string;
   distributionId: string;
-  // Raw data to serialize/deserialize into signal-client SenderKeyRecord
+  // Raw data to serialize/deserialize into Spartann-client SenderKeyRecord
   data: Uint8Array;
   lastUpdatedDate: number;
 };

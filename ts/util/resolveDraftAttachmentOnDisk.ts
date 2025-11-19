@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { pick } from 'lodash';
@@ -16,11 +16,11 @@ export function resolveDraftAttachmentOnDisk(
   }
 
   if (attachment.screenshotPath) {
-    url = window.Signal.Migrations.getAbsoluteDraftPath(
+    url = window.Spartann.Migrations.getAbsoluteDraftPath(
       attachment.screenshotPath
     );
   } else if (!isVideoAttachment(attachment) && attachment.path) {
-    url = window.Signal.Migrations.getAbsoluteDraftPath(attachment.path);
+    url = window.Spartann.Migrations.getAbsoluteDraftPath(attachment.path);
   } else {
     log.warn(
       'resolveOnDiskAttachment: Attachment was missing both screenshotPath and path fields'

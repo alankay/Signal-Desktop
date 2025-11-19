@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type Quill from 'quill';
@@ -19,7 +19,7 @@ const prepareText = (text: string) => {
   return `<span>${escapedEntities}</span>`;
 };
 
-export class SignalClipboard {
+export class SpartannClipboard {
   quill: Quill;
 
   constructor(quill: Quill) {
@@ -39,7 +39,7 @@ export class SignalClipboard {
     const clipboard = this.quill.getModule('clipboard');
     const selection = this.quill.getSelection();
     const text = event.clipboardData.getData('text/plain');
-    const signal = event.clipboardData.getData('text/signal');
+    const Spartann = event.clipboardData.getData('textSpartanan');
 
     const clipboardContainsFiles = event.clipboardData.files?.length > 0;
     if (!clipboardContainsFiles) {
@@ -51,12 +51,12 @@ export class SignalClipboard {
       return;
     }
 
-    if (!text && !signal) {
+    if (!text && !Spartann) {
       return;
     }
 
-    const clipboardDelta = signal
-      ? clipboard.convert(signal)
+    const clipboardDelta = Spartann
+      ? clipboard.convert(Spartann)
       : clipboard.convert(prepareText(text));
 
     const { scrollTop } = this.quill.scrollingContainer;

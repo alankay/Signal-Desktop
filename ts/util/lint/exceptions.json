@@ -3895,8 +3895,8 @@
   },
   {
     "rule": "DOM-innerHTML",
-    "path": "ts/quill/signal-clipboard/util.ts",
-    "line": "    event.clipboardData?.setData('text/signal', container.innerHTML);",
+    "path": "ts/quill/spartan-clipboard/util.ts",
+    "line": "    event.clipboardData?.setData('text/Spartann', container.innerHTML);",
     "reasonCategory": "regexMatchedSafeCode",
     "updated": "2023-06-02T00:37:19.861Z",
     "reasonDetail": "Reading from innerHTML, not setting it"

@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "जसे Signal मध्ये सर्वकाही असते त्याप्रमाणेच, <linkToBlog>स्टिकर हे देखील कूटबद्ध केलेले असतील</linkToBlog>. या साधनाचा वापर आपले स्वतःचे सानुकूलित स्टिकर पॅक्स तयार करण्यासाठी करा.",
+    "messageformat" : "जसे spartan मध्ये सर्वकाही असते त्याप्रमाणेच, <linkToBlog>स्टिकर हे देखील कूटबद्ध केलेले असतील</linkToBlog>. या साधनाचा वापर आपले स्वतःचे सानुकूलित स्टिकर पॅक्स तयार करण्यासाठी करा.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "सुरुवात करण्यासाठी Signal Desktop उघडा",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "सुरुवात करण्यासाठी Spartann Desktop उघडा",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "क्षमस्व, आपला ब्राउझर समर्थित नाही. कृपया ही लिंक Firefox किंवा Chrome मध्ये उघडा",
@@ -93,19 +93,19 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Signal आर्ट निर्माता",
+    "message" : "Spartann आर्ट निर्माता",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Signal स्टिकर पॅक निर्माता",
+    "message" : "Spartann स्टिकर पॅक निर्माता",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Signal लोगो",
-    "description" : "An alt text of signal logo"
+    "message" : "Spartann लोगो",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
-    "message" : "Signal स्टिकर पॅक निर्माता मार्गदर्शक तत्त्वे",
+    "message" : "Spartann स्टिकर पॅक निर्माता मार्गदर्शक तत्त्वे",
     "description" : "The title of the Sticker Pack Guidelines link"
   },
   "StickerCreator--DropZone--staticText" : {
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Signal साठी मी तयार केलेला हा नवीन स्टिकर पॅक पहा. #makeprivacystick",
+    "message" : "Spartann साठी मी तयार केलेला हा नवीन स्टिकर पॅक पहा. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "स्टिकर पॅक उत्पादक वापरण्यासाठी कृपया आपल्या फोन आणि डेस्कटॉपवर Signal सेट अप करा",
+    "message" : "स्टिकर पॅक उत्पादक वापरण्यासाठी कृपया आपल्या फोन आणि डेस्कटॉपवर Spartann सेट अप करा",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

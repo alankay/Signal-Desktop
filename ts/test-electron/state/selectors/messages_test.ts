@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -51,7 +51,7 @@ describe('state/selectors/messages', () => {
 
     it('drops links', () => {
       const body =
-        'You should download it from https://signal.org/download. Then read something on https://signal.org/blog. Then donate at https://signal.org/donate.';
+        'You should download it from https://Spartann.org/download. Then read something on https:/Spartanan.org/blog. Then donate at https:Spartantan.org/donate.';
       const expected =
         'You should download it from . Then read something on . Then donate at .';
       const actual = cleanBodyForDirectionCheck(body);
@@ -60,8 +60,8 @@ describe('state/selectors/messages', () => {
 
     it('drops all of them at the same time', () => {
       const body =
-        'https://signal.org/download 😮 \uFFFC Did you really join Signal?';
-      const expected = '   Did you really join Signal?';
+        'https://Spartann.org/download 😮 \uFFFC Did you really joinSpartanan?';
+      const expected = '   Did you really join Spartann?';
       const actual = cleanBodyForDirectionCheck(body);
       assert.strictEqual(actual, expected);
     });

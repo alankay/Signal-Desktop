@@ -1,4 +1,4 @@
-// Copyright 2015 Signal Messenger, LLC
+// Copyright 2015 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -12,7 +12,7 @@ import protobuf from '../protobuf/wrap';
 import * as log from '../logging/log';
 import * as Bytes from '../Bytes';
 import * as Errors from '../types/errors';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import {
   ParseContactsTransform,
   parseContactsV2,
@@ -236,7 +236,7 @@ function verifyContact(
   strictAssert(path, 'Avatar needs path');
 
   const absoluteAttachmentPath =
-    window.Signal.Migrations.getAbsoluteAttachmentPath(path);
+    window.Spartann.Migrations.getAbsoluteAttachmentPath(path);
   const avatarBytes = readFileSync(absoluteAttachmentPath);
   unlinkSync(absoluteAttachmentPath);
 

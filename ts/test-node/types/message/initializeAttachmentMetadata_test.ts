@@ -1,10 +1,10 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
 
 import * as Message from '../../../types/message/initializeAttachmentMetadata';
-import { SignalService } from '../../../protobuf';
+import { SpartannService } from '../../../protobuf';
 import * as MIME from '../../../types/MIME';
 import * as Bytes from '../../../Bytes';
 import type { MessageAttributesType } from '../../../model-types.d';
@@ -118,7 +118,7 @@ describe('Message', () => {
         attachments: [
           {
             contentType: MIME.AUDIO_AAC,
-            flags: SignalService.AttachmentPointer.Flags.VOICE_MESSAGE,
+            flags: SpartannService.AttachmentPointer.Flags.VOICE_MESSAGE,
             data: Bytes.fromString('foo'),
             fileName: 'Voice Message.aac',
             size: 1111,
@@ -135,7 +135,7 @@ describe('Message', () => {
         attachments: [
           {
             contentType: MIME.AUDIO_AAC,
-            flags: SignalService.AttachmentPointer.Flags.VOICE_MESSAGE,
+            flags: SpartannService.AttachmentPointer.Flags.VOICE_MESSAGE,
             data: Bytes.fromString('foo'),
             fileName: 'Voice Message.aac',
             size: 1111,

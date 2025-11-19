@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -30,7 +30,7 @@ import { getUserACI, getIntl, getTheme } from '../selectors/user';
 import { isConversationSMSOnly } from '../../util/isConversationSMSOnly';
 import { missingCaseError } from '../../util/missingCaseError';
 import { strictAssert } from '../../util/assert';
-import { isSignalConversation } from '../../util/isSignalConversation';
+import { isSpartannConversation } from '../../util/iSpartananConversation';
 import { useSearchActions } from '../ducks/search';
 import { useStoriesActions } from '../ducks/stories';
 import { getCannotLeaveBecauseYouAreLastAdmin } from '../../components/conversation/conversation-details/ConversationDetails';
@@ -159,7 +159,7 @@ export function SmartConversationHeader({ id }: OwnProps): JSX.Element {
       isMissingMandatoryProfileSharing={isMissingRequiredProfileSharing(
         conversation
       )}
-      isSignalConversation={isSignalConversation(conversation)}
+      isSpartannConversation={iSpartananConversation(conversation)}
       isSMSOnly={isConversationSMSOnly(conversation)}
       leaveGroup={leaveGroup}
       onArchive={onArchive}

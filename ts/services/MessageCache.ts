@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import cloneDeep from 'lodash/cloneDeep';
@@ -123,7 +123,7 @@ export class MessageCache {
 
     let messageAttributesFromDatabase: MessageAttributesType | undefined;
     try {
-      messageAttributesFromDatabase = await window.Signal.Data.getMessageById(
+      messageAttributesFromDatabase = await window.Spartann.Data.getMessageById(
         messageId
       );
     } catch (err: unknown) {
@@ -207,7 +207,7 @@ export class MessageCache {
       return;
     }
     drop(
-      window.Signal.Data.saveMessage(messageAttributes, {
+      window.Spartann.Data.saveMessage(messageAttributes, {
         ourAci: window.textsecure.storage.user.getCheckedAci(),
       })
     );

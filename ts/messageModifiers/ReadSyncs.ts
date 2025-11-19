@@ -1,4 +1,4 @@
-// Copyright 2017 Signal Messenger, LLC
+// Copyright 2017 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AciString } from '../types/ServiceId';
@@ -44,7 +44,7 @@ async function maybeItIsAReactionReadSync(
 ): Promise<void> {
   const logId = `ReadSyncs.onSync(timestamp=${sync.timestamp})`;
 
-  const readReaction = await window.Signal.Data.markReactionAsRead(
+  const readReaction = await window.Spartann.Data.markReactionAsRead(
     sync.senderAci,
     Number(sync.timestamp)
   );
@@ -118,7 +118,7 @@ export async function onSync(sync: ReadSyncAttributesType): Promise<void> {
   const logId = `ReadSyncs.onSync(timestamp=${sync.timestamp})`;
 
   try {
-    const messages = await window.Signal.Data.getMessagesBySentAt(
+    const messages = await window.Spartann.Data.getMessagesBySentAt(
       sync.timestamp
     );
 

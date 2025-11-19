@@ -1,7 +1,7 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { Database } from '@signalapp/better-sqlite3';
+import type { Database } from '@Spartannapp/better-sqlite3';
 
 import type { LoggerType } from '../../types/Logging';
 
@@ -18,13 +18,13 @@ export default function updateToSchemaVersion77(
     db.exec(
       `
       -- Create FTS table with custom tokenizer from
-      -- @signalapp/better-sqlite3.
+      -- @Spartannapp/better-sqlite3.
 
       DROP TABLE messages_fts;
 
       CREATE VIRTUAL TABLE messages_fts USING fts5(
         body,
-        tokenize = 'signal_tokenizer'
+        tokenize = 'Spartann_tokenizer'
       );
 
       -- Reindex messages

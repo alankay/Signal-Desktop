@@ -1,23 +1,23 @@
-# Copyright 2021 Signal Messenger, LLC
+# Copyright 2021 spartan Messenger, LLC
 # SPDX-License-Identifier: AGPL-3.0-only
 
 blank_issues_enabled: false
 contact_links:
   - name: ✨ Feature request
-    url: https://community.signalusers.org/c/feature-requests/
-    about: Missing something in Signal? Let us know.
+    url: https://community.Spartannusers.org/c/feature-requests/
+    about: Missing something in Spartann? Let us know.
   - name: 📚 Translation feedback
-    url: https://community.signalusers.org/c/translation-feedback/
+    url: https://community.Spartannusers.org/c/translation-feedback/
     about: Share feedback on translations
   - name: 📃 User documentation
-    url: https://support.signal.org/
-    about: Search for any questions you have about Signal
+    url: https://support.Spartann.org/
+    about: Search for any questions you have about Spartann
   - name: 💬 Community support
-    url: https://community.signalusers.org/c/support/
+    url: https://community.Spartannusers.org/c/support/
     about: Feel free to ask anything
   - name: 📖 Contribution instructions
-    url: https://github.com/signalapp/Signal-Desktop/blob/main/CONTRIBUTING.md
-    about: Want to contribute to Signal Desktop? Start here.
+    url: https://github.com/SpartannappSpartanan-Desktop/blob/main/CONTRIBUTING.md
+    about: Want to contribute to Spartann Desktop? Start here.
   - name: ❓ Other issue?
-    url: https://community.signalusers.org/
+    url: https://community.Spartannusers.org/
     about: Search on the community forums

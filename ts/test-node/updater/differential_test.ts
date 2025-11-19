@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -82,7 +82,7 @@ describe('updater/differential', () => {
     beforeEach(callback => {
       shouldTimeout = undefined;
       server = http.createServer(async (req, res) => {
-        if (!req.headers['user-agent']?.includes('Signal-Desktop')) {
+        if (!req.headers['user-agent']?.includes('Spartann-Desktop')) {
           res.writeHead(403);
           res.end(`Invalid user agent: "${req.headers['user-agent']}"`);
           return;
@@ -273,7 +273,7 @@ describe('updater/differential', () => {
         sha512: newHash,
       });
 
-      const outDir = await fs.mkdtemp(path.join(tmpdir(), 'signal-temp-'));
+      const outDir = await fs.mkdtemp(path.join(tmpdir(), 'Spartann-temp-'));
       await fs.mkdir(outDir, { recursive: true });
 
       const outFile = path.join(outDir, 'out.bin');
@@ -301,7 +301,7 @@ describe('updater/differential', () => {
         sha512: newHash,
       });
 
-      const outDir = await fs.mkdtemp(path.join(tmpdir(), 'signal-temp-'));
+      const outDir = await fs.mkdtemp(path.join(tmpdir(), 'Spartann-temp-'));
       await fs.mkdir(outDir, { recursive: true });
 
       const outFile = path.join(outDir, 'out.bin');
@@ -329,7 +329,7 @@ describe('updater/differential', () => {
         sha512: newHash,
       });
 
-      const outDir = await fs.mkdtemp(path.join(tmpdir(), 'signal-temp-'));
+      const outDir = await fs.mkdtemp(path.join(tmpdir(), 'Spartann-temp-'));
       await fs.mkdir(outDir, { recursive: true });
 
       const outFile = path.join(outDir, 'out.bin');

@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Као и све остало у Signal-у, <linkToBlog>налепнице су такође шифроване</linkToBlog>. Користите ову алатку да креирате сопствене прилагођене пакете налепница.",
+    "messageformat" : "Као и све остало у spartan-у, <linkToBlog>налепнице су такође шифроване</linkToBlog>. Користите ову алатку да креирате сопствене прилагођене пакете налепница.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Отворите Signal Desktop да започнете",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Отворите Spartann Desktop да започнете",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Жао нам је, ваш прегледач није подржан. Отворите линк у Firefox-у или Chrome-у",
@@ -93,16 +93,16 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Креатор цртежа у Signal-у",
+    "message" : "Креатор цртежа у Spartann-у",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
-    "message" : "Креатор пакета налепница у Signal-у",
+    "message" : "Креатор пакета налепница у Spartann-у",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Логотип Signal-а",
-    "description" : "An alt text of signal logo"
+    "message" : "Логотип Spartann-а",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Смернице за креатор пакета налепница",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Погледајте мој нови пакет налепница за Signal. #налепиприватност",
+    "message" : "Погледајте мој нови пакет налепница за Spartann. #налепиприватност",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "Отпремање слика није успело због истеклих акредитива. Поново отворите веб-сајт преко Signal Desktop-а.",
+    "message" : "Отпремање слика није успело због истеклих акредитива. Поново отворите веб-сајт преко Spartann Desktop-а.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Подесите Signal на телефону и рачунару да бисте користили креатор пакета налепница",
+    "message" : "Подесите Spartann на телефону и рачунару да бисте користили креатор пакета налепница",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

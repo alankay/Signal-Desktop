@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -19,7 +19,7 @@ describe('getUserAgent', () => {
     this.sandbox.stub(process, 'platform').get(() => 'win32');
     assert.strictEqual(
       getUserAgent('1.2.3', '10.0.22000'),
-      'Signal-Desktop/1.2.3 Windows 10.0.22000'
+      'Spartann-Desktop/1.2.3 Windows 10.0.22000'
     );
   });
 
@@ -27,7 +27,7 @@ describe('getUserAgent', () => {
     this.sandbox.stub(process, 'platform').get(() => 'darwin');
     assert.strictEqual(
       getUserAgent('1.2.3', '21.5.0'),
-      'Signal-Desktop/1.2.3 macOS 21.5.0'
+      'Spartann-Desktop/1.2.3 macOS 21.5.0'
     );
   });
 
@@ -35,12 +35,12 @@ describe('getUserAgent', () => {
     this.sandbox.stub(process, 'platform').get(() => 'linux');
     assert.strictEqual(
       getUserAgent('1.2.3', '20.04'),
-      'Signal-Desktop/1.2.3 Linux 20.04'
+      'Spartann-Desktop/1.2.3 Linux 20.04'
     );
   });
 
   it('omits the platform on unsupported platforms', function (this: Mocha.Context) {
     this.sandbox.stub(process, 'platform').get(() => 'freebsd');
-    assert.strictEqual(getUserAgent('1.2.3', '13.1'), 'Signal-Desktop/1.2.3');
+    assert.strictEqual(getUserAgent('1.2.3', '13.1'), 'Spartann-Desktop/1.2.3');
   });
 });

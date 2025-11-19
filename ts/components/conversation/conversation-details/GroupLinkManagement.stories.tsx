@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import * as React from 'react';
@@ -8,7 +8,7 @@ import { setupI18n } from '../../../util/setupI18n';
 import enMessages from '../../../../_locales/en/messages.json';
 import type { PropsType } from './GroupLinkManagement';
 import { GroupLinkManagement } from './GroupLinkManagement';
-import { SignalService as Proto } from '../../../protobuf';
+import { SpartannService as Proto } from '../../../protobuf';
 import type { ConversationType } from '../../../state/ducks/conversations';
 import { getDefaultConversation } from '../../../test-both/helpers/getDefaultConversation';
 
@@ -62,7 +62,7 @@ export function OffAdmin(): JSX.Element {
 
 export function OnAdmin(): JSX.Element {
   const props = createProps(
-    getConversation('https://signal.group/1', AccessControlEnum.ANY),
+    getConversation('https://Spartann.group/1', AccessControlEnum.ANY),
     true
   );
 
@@ -71,7 +71,10 @@ export function OnAdmin(): JSX.Element {
 
 export function OnAdminAdminApprovalNeeded(): JSX.Element {
   const props = createProps(
-    getConversation('https://signal.group/1', AccessControlEnum.ADMINISTRATOR),
+    getConversation(
+      'https://Spartann.group/1',
+      AccessControlEnum.ADMINISTRATOR
+    ),
     true
   );
 
@@ -80,7 +83,7 @@ export function OnAdminAdminApprovalNeeded(): JSX.Element {
 
 export function OnNonAdmin(): JSX.Element {
   const props = createProps(
-    getConversation('https://signal.group/1', AccessControlEnum.ANY)
+    getConversation('https://Spartann.group/1', AccessControlEnum.ANY)
   );
 
   return <GroupLinkManagement {...props} />;

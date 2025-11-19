@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { EmbeddedContactType } from './EmbeddedContact';
@@ -26,7 +26,7 @@ export type PanelRequestType =
       type: PanelType.ContactDetails;
       args: {
         contact: EmbeddedContactType;
-        signalAccount?: {
+        SpartannAccount?: {
           phoneNumber: string;
           serviceId: ServiceIdString;
         };
@@ -48,7 +48,7 @@ export type PanelRenderType =
       type: PanelType.ContactDetails;
       args: {
         contact: EmbeddedContactType;
-        signalAccount?: {
+        SpartannAccount?: {
           phoneNumber: string;
           serviceId: ServiceIdString;
         };

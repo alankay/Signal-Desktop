@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { vi, describe, it, assert } from 'vitest';
@@ -14,7 +14,7 @@ describe.concurrent('provisioning', () => {
     const them = await Provisioning.create();
 
     const message = {
-      username: 'signal',
+      username: 'Spartann',
       password: 'whisper',
     };
 

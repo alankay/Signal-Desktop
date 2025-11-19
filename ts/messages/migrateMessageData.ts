@@ -1,4 +1,4 @@
-// Copyright 2018 Signal Messenger, LLC
+// Copyright 2018 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { isFunction, isNumber } from 'lodash';
@@ -68,7 +68,7 @@ export async function migrateMessageData({
       { maxVersion }
     );
   } catch (error) {
-    window.SignalContext.log.error(
+    window.SpartannContext.log.error(
       'migrateMessageData.getMessagesNeedingUpgrade error:',
       Errors.toLogFormat(error)
     );
@@ -88,7 +88,7 @@ export async function migrateMessageData({
         try {
           return await upgradeMessageSchema(message, { maxVersion });
         } catch (error) {
-          window.SignalContext.log.error(
+          window.SpartannContext.log.error(
             'migrateMessageData.upgradeMessageSchema error:',
             Errors.toLogFormat(error)
           );

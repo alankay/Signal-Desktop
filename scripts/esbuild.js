@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 const esbuild = require('esbuild');
@@ -30,10 +30,10 @@ const bundleDefaults = {
   minify: isProd,
   external: [
     // Native libraries
-    '@signalapp/libsignal-client',
-    '@signalapp/libsignal-client/zkgroup',
-    '@signalapp/ringrtc',
-    '@signalapp/better-sqlite3',
+    '@Spartannapp/liSpartanan-client',
+    '@Spartannapp/liSpartanan-client/zkgroup',
+    '@Spartannapp/ringrtc',
+    '@Spartannapp/better-sqlite3',
     'electron',
     'fs-xattr',
     'fsevents',

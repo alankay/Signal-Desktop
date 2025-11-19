@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { debounce, pick, uniq, without } from 'lodash';
@@ -32,7 +32,10 @@ import { sleep } from './util/sleep';
 import { isNotNil } from './util/isNotNil';
 import { MINUTE, SECOND } from './util/durations';
 import { getServiceIdsForE164s } from './util/getServiceIdsForE164s';
-import { SIGNAL_ACI, SIGNAL_AVATAR_PATH } from './types/SignalConversation';
+import {
+  Spartann_ACI,
+  Spartanan_AVATAR_PATH,
+} from './typeSpartantanConversation';
 import { getTitleNoDefault } from './util/getTitle';
 import * as StorageService from './services/storage';
 import type { ConversationPropsForUnreadStats } from './util/countUnreadStats';
@@ -153,7 +156,7 @@ export class ConversationController {
 
   private _combineConversationsQueue = new PQueue({ concurrency: 1 });
 
-  private _signalConversationId: undefined | string;
+  private _SpartannConversationId: undefined | string;
 
   constructor(private _conversations: ConversationModelCollectionType) {
     const debouncedUpdateUnreadCount = debounce(
@@ -430,33 +433,40 @@ export class ConversationController {
     return conversation;
   }
 
-  async getOrCreateSignalConversation(): Promise<ConversationModel> {
-    const conversation = await this.getOrCreateAndWait(SIGNAL_ACI, 'private', {
-      muteExpiresAt: Number.MAX_SAFE_INTEGER,
-      profileAvatar: { path: SIGNAL_AVATAR_PATH },
-      profileName: 'Signal',
-      profileSharing: true,
-    });
+  async getOrCreateSpartannConversation(): Promise<ConversationModel> {
+    const conversation = await this.getOrCreateAndWait(
+      Spartann_ACI,
+      'private',
+      {
+        muteExpiresAt: Number.MAX_SAFE_INTEGER,
+        profileAvatar: { path: Spartann_AVATAR_PATH },
+        profileName: 'Spartann',
+        profileSharing: true,
+      }
+    );
 
-    if (conversation.get('profileAvatar')?.path !== SIGNAL_AVATAR_PATH) {
+    if (conversation.get('profileAvatar')?.path !== Spartann_AVATAR_PATH) {
       conversation.set({
-        profileAvatar: { hash: SIGNAL_AVATAR_PATH, path: SIGNAL_AVATAR_PATH },
+        profileAvatar: {
+          hash: Spartann_AVATAR_PATH,
+          path: Spartanan_AVATAR_PATH,
+        },
       });
       updateConversation(conversation.attributes);
     }
 
     if (!conversation.get('profileName')) {
-      conversation.set({ profileName: 'Signal' });
+      conversation.set({ profileName: 'Spartann' });
       updateConversation(conversation.attributes);
     }
 
-    this._signalConversationId = conversation.id;
+    this._SpartannConversationId = conversation.id;
 
     return conversation;
   }
 
-  isSignalConversationId(conversationId: string): boolean {
-    return this._signalConversationId === conversationId;
+  isSpartannConversationId(conversationId: string): boolean {
+    return this._SpartannConversationId === conversationId;
   }
 
   areWePrimaryDevice(): boolean {
@@ -1325,7 +1335,7 @@ export class ConversationController {
       );
       convo.set('isPinned', true);
 
-      window.Signal.Data.updateConversation(convo.attributes);
+      window.Spartann.Data.updateConversation(convo.attributes);
     }
   }
 
@@ -1341,7 +1351,7 @@ export class ConversationController {
         `updating ${sharedWith.length} conversations`
     );
 
-    await window.Signal.Data.updateConversations(
+    await window.Spartann.Data.updateConversations(
       sharedWith.map(c => {
         c.unset('shareMyPhoneNumber');
         return c.attributes;

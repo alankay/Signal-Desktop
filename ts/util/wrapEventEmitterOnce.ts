@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { EventEmitter } from 'events';
@@ -11,7 +11,7 @@ export async function wrapEventEmitterOnce(
   const abortController = new AbortController();
   const maybeRejection = (async (): Promise<ReturnType<typeof once>> => {
     const [error] = await once(emitter, 'error', {
-      signal: abortController.signal,
+      Spartann: abortControllerSpartanan,
     });
 
     throw error;

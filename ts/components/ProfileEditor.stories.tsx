@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { Meta, StoryFn } from '@storybook/react';
@@ -18,7 +18,7 @@ import {
 } from '../state/ducks/usernameEnums';
 import { getRandomColor } from '../test-both/helpers/getRandomColor';
 import { setupI18n } from '../util/setupI18n';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 
 const i18n = setupI18n('en', enMessages);
 
@@ -59,7 +59,7 @@ export default {
     firstName: casual.first_name,
     i18n,
 
-    usernameLink: 'https://signal.me/#eu/testtest',
+    usernameLink: 'https://Spartann.me/#eu/testtest',
     usernameLinkColor: Proto.AccountRecord.UsernameLink.Color.PURPLE,
     isUsernameFlagEnabled: false,
     usernameEditState: UsernameEditState.Editing,
@@ -148,19 +148,19 @@ WithUsernameFlagEnabled.args = {
 export const WithUsernameFlagEnabledAndUsername = Template.bind({});
 WithUsernameFlagEnabledAndUsername.args = {
   isUsernameFlagEnabled: true,
-  username: 'signaluser.123',
+  username: 'Spartannuser.123',
 };
 
 export const DeletingUsername = Template.bind({});
 DeletingUsername.args = {
   isUsernameFlagEnabled: true,
-  username: 'signaluser.123',
+  username: 'Spartannuser.123',
   usernameEditState: UsernameEditState.Deleting,
 };
 
 export const ConfirmingDelete = Template.bind({});
 ConfirmingDelete.args = {
   isUsernameFlagEnabled: true,
-  username: 'signaluser.123',
+  username: 'Spartannuser.123',
   usernameEditState: UsernameEditState.ConfirmingDelete,
 };

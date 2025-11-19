@@ -26,7 +26,7 @@
     "description" : "A title of SignIn page"
   },
   "icu:SignIn--body" : {
-    "messageformat" : "Com tot a Signal, <linkToBlog>els adhesius també estan encriptats</linkToBlog>. Utilitza aquesta eina per crear els teus propis paquets d'adhesius personalitzats.",
+    "messageformat" : "Com tot a spartan, <linkToBlog>els adhesius també estan encriptats</linkToBlog>. Utilitza aquesta eina per crear els teus propis paquets d'adhesius personalitzats.",
     "description" : "A body of SignIn page"
   },
   "SignIn--qr" : {
@@ -34,8 +34,8 @@
     "description" : "An alt text of QR code displayed on sign in page"
   },
   "SignIn--link" : {
-    "message" : "Per començar, obre Signal per a Escriptori",
-    "description" : "A link text for signing into the website using Signal Desktop client"
+    "message" : "Per començar, obre Spartann per a Escriptori",
+    "description" : "A link text for signing into the website using Spartann Desktop client"
   },
   "UnsupportedBrowser--description" : {
     "message" : "Ho sentim, el teu navegador no és compatible. Obre aquest enllaç a Firefox o Chrome",
@@ -93,7 +93,7 @@
     "description" : "Name of the emoji picker category."
   },
   "ArtCreator--title" : {
-    "message" : "Creador artístic de Signal",
+    "message" : "Creador artístic de Spartann",
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--sticker" : {
@@ -101,8 +101,8 @@
     "description" : "The title of the Sticker Pack Creator window"
   },
   "StickerCreator--title--icon" : {
-    "message" : "Logo de Signal",
-    "description" : "An alt text of signal logo"
+    "message" : "Logo de Spartann",
+    "description" : "An alt text of Spartann logo"
   },
   "StickerCreator--guidelines" : {
     "message" : "Guia del creador de paquets d'adhesius",
@@ -257,7 +257,7 @@
     "description" : "Text for the create another sticker pack button on the share stage of the sticker creator"
   },
   "StickerCreator--ShareStage--socialMessage" : {
-    "message" : "Mireu aquest nou paquet d'adhesius que he creat per a Signal. #makeprivacystick",
+    "message" : "Mireu aquest nou paquet d'adhesius que he creat per a Spartann. #makeprivacystick",
     "description" : "Text which is shared to social media platforms for sticker packs"
   },
   "icu:StickerCreator--Toasts--imagesAdded" : {
@@ -301,7 +301,7 @@
     "description" : "Text for the toast displayed when connection to the server cannot be established."
   },
   "StickerCreator--Toasts--expired-credenitals" : {
-    "message" : "No s'han pogut carregar les imatges a causa de les credencials caducades. Si us plau, torna a obrir el lloc web des de Signal per a Escriptori.",
+    "message" : "No s'han pogut carregar les imatges a causa de les credencials caducades. Si us plau, torna a obrir el lloc web des de Spartann per a Escriptori.",
     "description" : "Text for the toast when a art pack cannot be uploaded due to expired credentials"
   },
   "StickerCreator--Toasts--linkedCopied" : {
@@ -317,7 +317,7 @@
     "description" : "Text for the sticker preview for the dark theme"
   },
   "StickerCreator--Authentication--error" : {
-    "message" : "Configura Signal tant al telèfon com a l'Escriptori per poder utilitzar el Creador de paquets d'adhesius",
+    "message" : "Configura Spartann tant al telèfon com a l'Escriptori per poder utilitzar el Creador de paquets d'adhesius",
     "description" : "The error message which appears when the user has not linked their account and attempts to use the Sticker Creator"
   },
   "EmojiButton__label" : {

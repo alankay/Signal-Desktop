@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React from 'react';
@@ -106,7 +106,7 @@ export function createIdenticon(
           }
 
           const data = new Uint8Array(arrayBuffer);
-          const path = await window.Signal.Migrations.writeNewTempData(data);
+          const path = await window.Spartann.Migrations.writeNewTempData(data);
           resolve({ url, path });
         });
         reader.readAsArrayBuffer(blob);

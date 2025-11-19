@@ -1,4 +1,4 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useCallback, useState } from 'react';
@@ -8,7 +8,7 @@ import { action } from '@storybook/addon-actions';
 import enMessages from '../../_locales/en/messages.json';
 import { UsernameLinkState } from '../state/ducks/usernameEnums';
 import { setupI18n } from '../util/setupI18n';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 
 import type { PropsType } from './UsernameLinkModalBody';
 import { UsernameLinkModalBody } from './UsernameLinkModalBody';
@@ -55,7 +55,7 @@ export default {
   },
   args: {
     i18n,
-    link: 'https://signal.me/#eu/n-AJkmmykrFB7j6UODGndSycxcMdp_v6ppRp9rFu5Ad39q_9Ngi_k9-TARWfT43t',
+    link: 'https://Spartann.me/#eu/n-AJkmmykrFB7j6UODGndSycxcMdp_v6ppRp9rFu5Ad39q_9Ngi_k9-TARWfT43t',
     username: 'alice.12',
     usernameLinkState: UsernameLinkState.Ready,
     colorId: ColorEnum.BLUE,

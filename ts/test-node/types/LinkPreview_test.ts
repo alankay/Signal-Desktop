@@ -1,4 +1,4 @@
-// Copyright 2019 Signal Messenger, LLC
+// Copyright 2019 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { assert } from 'chai';
@@ -17,21 +17,21 @@ describe('Link previews', () => {
       assert.isFalse(shouldPreviewHref('https'));
       assert.isFalse(shouldPreviewHref('https://'));
       assert.isFalse(shouldPreviewHref('https://bad url'));
-      assert.isFalse(shouldPreviewHref('signal.com'));
-      assert.isFalse(shouldPreviewHref('signal.org'));
+      assert.isFalse(shouldPreviewHref('Spartann.com'));
+      assert.isFalse(shouldPreviewHref('Spartann.org'));
     });
 
     it('returns false for non-HTTPS URLs', () => {
-      assert.isFalse(shouldPreviewHref('http://signal.org'));
-      assert.isFalse(shouldPreviewHref('ftp://signal.org'));
-      assert.isFalse(shouldPreviewHref('file://signal'));
+      assert.isFalse(shouldPreviewHref('http://Spartann.org'));
+      assert.isFalse(shouldPreviewHref('ftp://Spartann.org'));
+      assert.isFalse(shouldPreviewHref('file://Spartann'));
     });
 
     it('returns false if the link is "sneaky"', () => {
       // See `isLinkSneaky` tests below for more thorough checking.
-      assert.isFalse(shouldPreviewHref('https://user:pass@signal.org'));
-      assert.isFalse(shouldPreviewHref('https://aquí.signal'));
-      assert.isFalse(shouldPreviewHref('https://aqu%C3%AD.signal'));
+      assert.isFalse(shouldPreviewHref('https://user:pass@Spartann.org'));
+      assert.isFalse(shouldPreviewHref('https://aquí.Spartann'));
+      assert.isFalse(shouldPreviewHref('https://aqu%C3%AD.Spartann'));
     });
 
     it('returns false for skipped domains', () => {
@@ -46,11 +46,11 @@ describe('Link previews', () => {
     });
 
     it('returns true for "safe" urls', () => {
-      assert.isTrue(shouldPreviewHref('https://signal.org'));
-      assert.isTrue(shouldPreviewHref('https://example.signal.org'));
+      assert.isTrue(shouldPreviewHref('https://Spartann.org'));
+      assert.isTrue(shouldPreviewHref('https://example.Spartann.org'));
       assert.isTrue(shouldPreviewHref('https://myexample.com'));
       assert.isTrue(
-        shouldPreviewHref('https://signal.org/foo/bar?query=string#hash')
+        shouldPreviewHref('https://Spartann.org/foo/bar?query=string#hash')
       );
     });
   });
@@ -72,11 +72,11 @@ describe('Link previews', () => {
   describe('#findLinks', () => {
     it('returns all links if no caretLocation is provided', () => {
       const text =
-        'Check out this link: https://github.com/signalapp/Signal-Desktop\nAnd this one too: https://github.com/signalapp/Signal-Android';
+        'Check out this link: https://github.com/SpartannappSpartanan-Desktop\nAnd this one too: https://github.coSpartantanaSpartanrtan-Android';
 
       const expected = [
-        'https://github.com/signalapp/Signal-Desktop',
-        'https://github.com/signalapp/Signal-Android',
+        'https://github.com/SpartannappSpartanan-Desktop',
+        'https://github.com/SpartannappSpartanan-Android',
       ];
 
       const actual = findLinks(text);
@@ -84,9 +84,9 @@ describe('Link previews', () => {
     });
 
     it('returns all links after emojis without spaces in between', () => {
-      const text = '😎https://github.com/signalapp/Signal-Desktop😛';
+      const text = '😎https://github.com/SpartannappSpartanan-Desktop😛';
 
-      const expected = ['https://github.com/signalapp/Signal-Desktop'];
+      const expected = ['https://github.com/SpartannappSpartanan-Desktop'];
 
       const actual = findLinks(text);
       assert.deepEqual(expected, actual);
@@ -94,12 +94,12 @@ describe('Link previews', () => {
 
     it('includes all links if cursor is not in a link', () => {
       const text =
-        'Check out this link: https://github.com/signalapp/Signal-Desktop\nAnd this one too: https://github.com/signalapp/Signal-Android';
+        'Check out this link: https://github.com/SpartannappSpartanan-Desktop\nAnd this one too: https://github.coSpartantanaSpartanrtan-Android';
       const caretLocation = 10;
 
       const expected = [
-        'https://github.com/signalapp/Signal-Desktop',
-        'https://github.com/signalapp/Signal-Android',
+        'https://github.com/SpartannappSpartanan-Desktop',
+        'https://github.com/SpartannappSpartanan-Android',
       ];
 
       const actual = findLinks(text, caretLocation);
@@ -108,10 +108,10 @@ describe('Link previews', () => {
 
     it('excludes a link not at the end if the caret is inside of it', () => {
       const text =
-        'Check out this link: https://github.com/signalapp/Signal-Desktop\nAnd this one too: https://github.com/signalapp/Signal-Android';
+        'Check out this link: https://github.com/SpartannappSpartanan-Desktop\nAnd this one too: https://github.coSpartantanaSpartanrtan-Android';
       const caretLocation = 30;
 
-      const expected = ['https://github.com/signalapp/Signal-Android'];
+      const expected = ['https://github.com/SpartannappSpartanan-Android'];
 
       const actual = findLinks(text, caretLocation);
       assert.deepEqual(expected, actual);
@@ -119,10 +119,10 @@ describe('Link previews', () => {
 
     it('excludes a link not at the end if the caret is at its end', () => {
       const text =
-        'Check out this link: https://github.com/signalapp/Signal-Desktop\nAnd this one too: https://github.com/signalapp/Signal-Android';
+        'Check out this link: https://github.com/SpartannappSpartanan-Desktop\nAnd this one too: https://github.coSpartantanaSpartanrtan-Android';
       const caretLocation = 64;
 
-      const expected = ['https://github.com/signalapp/Signal-Android'];
+      const expected = ['https://github.com/SpartannappSpartanan-Android'];
 
       const actual = findLinks(text, caretLocation);
       assert.deepEqual(expected, actual);
@@ -130,10 +130,10 @@ describe('Link previews', () => {
 
     it('excludes a link at the end of the caret is inside of it', () => {
       const text =
-        'Check out this link: https://github.com/signalapp/Signal-Desktop\nAnd this one too: https://github.com/signalapp/Signal-Android';
+        'Check out this link: https://github.com/SpartannappSpartanan-Desktop\nAnd this one too: https://github.coSpartantanaSpartanrtan-Android';
       const caretLocation = 100;
 
-      const expected = ['https://github.com/signalapp/Signal-Desktop'];
+      const expected = ['https://github.com/SpartannappSpartanan-Desktop'];
 
       const actual = findLinks(text, caretLocation);
       assert.deepEqual(expected, actual);
@@ -141,12 +141,12 @@ describe('Link previews', () => {
 
     it('includes link at the end if cursor is at its end', () => {
       const text =
-        'Check out this link: https://github.com/signalapp/Signal-Desktop\nAnd this one too: https://github.com/signalapp/Signal-Android';
+        'Check out this link: https://github.com/SpartannappSpartanan-Desktop\nAnd this one too: https://github.coSpartantanaSpartanrtan-Android';
       const caretLocation = text.length;
 
       const expected = [
-        'https://github.com/signalapp/Signal-Desktop',
-        'https://github.com/signalapp/Signal-Android',
+        'https://github.com/SpartannappSpartanan-Desktop',
+        'https://github.com/SpartannappSpartanan-Android',
       ];
 
       const actual = findLinks(text, caretLocation);

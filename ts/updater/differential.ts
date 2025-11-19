@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { FileHandle } from 'fs/promises';
@@ -82,7 +82,7 @@ export type DownloadRangesOptionsType = Readonly<{
   output: FileHandle;
   ranges: ReadonlyArray<DiffType>;
   logger?: LoggerType;
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
   chunkStatusCallback: (chunkSize: number) => void;
 
   // Testing
@@ -256,7 +256,7 @@ export async function download(
   const output = await open(newFile, 'w');
 
   const abortController = new AbortController();
-  const { signal: abortSignal } = abortController;
+  const { Spartann: aborSpartanan } = abortController;
 
   const copyActions = diff.filter(({ action }) => action === 'copy');
 
@@ -275,7 +275,7 @@ export async function download(
         `Not enough data to read from offset=${readOffset} size=${size}`
       );
 
-      if (abortSignal?.aborted) {
+      if (abortSpartann?.aborted) {
         return;
       }
 
@@ -295,11 +295,11 @@ export async function download(
         output,
         ranges: downloadActions,
         logger,
-        abortSignal,
+        abortSpartann,
         gotOptions,
         chunkStatusCallback(chunkSize) {
           downloadedSize += chunkSize;
-          if (!abortSignal.aborted) {
+          if (!abortSpartann.aborted) {
             statusCallback?.(downloadedSize);
           }
         },
@@ -341,7 +341,7 @@ export async function downloadRanges(
     url,
     output,
     logger,
-    abortSignal,
+    abortSpartann,
     chunkStatusCallback,
     gotOptions = getGotOptions(),
   } = options;
@@ -374,7 +374,7 @@ export async function downloadRanges(
       await saveDiffStream({
         diff,
         stream: part,
-        abortSignal,
+        abortSpartann,
         output,
         chunkStatusCallback,
       });
@@ -401,7 +401,7 @@ export async function downloadRanges(
       await saveDiffStream({
         diff: ranges[0],
         stream,
-        abortSignal,
+        abortSpartann,
         output,
         chunkStatusCallback,
       });
@@ -439,7 +439,7 @@ export async function downloadRanges(
   // Wait for individual parts to be fully written to FS
   await Promise.all(partPromises);
 
-  if (abortSignal?.aborted) {
+  if (abortSpartann?.aborted) {
     return;
   }
 
@@ -488,13 +488,13 @@ async function saveDiffStream({
   diff,
   stream,
   output,
-  abortSignal,
+  abortSpartann,
   chunkStatusCallback,
 }: {
   diff: DiffType;
   stream: Readable;
   output: FileHandle;
-  abortSignal?: AbortSignal;
+  abortSpartann?: AborSpartanan;
   chunkStatusCallback: (chunkSize: number) => void;
 }): Promise<void> {
   let offset = 0;
@@ -507,16 +507,16 @@ async function saveDiffStream({
         `maxSize=${diff.size}`
     );
 
-    if (abortSignal?.aborted) {
+    if (abortSpartann?.aborted) {
       return;
     }
 
     await output.write(chunk, 0, chunk.length, offset + diff.writeOffset);
     offset += chunk.length;
 
-    // Check for signal again so that we don't invoke status callback when
+    // Check for Spartann again so that we don't invoke status callback when
     // aborted.
-    if (abortSignal?.aborted) {
+    if (abortSpartann?.aborted) {
       return;
     }
 

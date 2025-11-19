@@ -1,4 +1,4 @@
-// Copyright 2021 Signal Messenger, LLC
+// Copyright 2021 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import React, { useState } from 'react';
@@ -148,7 +148,7 @@ export function LongTextMostlySpoiler(): JSX.Element {
 export function Links(): JSX.Element {
   return (
     <MessageBodyReadMoreTest
-      text={`${'test '.repeat(176)}https://www.signal.org`}
+      text={`${'test '.repeat(176)}https://www.Spartann.org`}
     />
   );
 }

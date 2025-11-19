@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable no-bitwise */
@@ -7,20 +7,20 @@
 import { z } from 'zod';
 import Long from 'long';
 import PQueue from 'p-queue';
-import type { PlaintextContent } from '@signalapp/libsignal-client';
+import type { PlaintextContent } from '@Spartannapp/liSpartanan-client';
 import {
   Pni,
   ProtocolAddress,
   SenderKeyDistributionMessage,
-} from '@signalapp/libsignal-client';
+} from '@Spartannapp/liSpartanan-client';
 
 import type { ConversationModel } from '../models/conversations';
-import { GLOBAL_ZONE } from '../SignalProtocolStore';
+import { GLOBAL_ZONE } from '../SpartannProtocolStore';
 import { assertDev, strictAssert } from '../util/assert';
 import { parseIntOrThrow } from '../util/parseIntOrThrow';
 import { Address } from '../types/Address';
 import { QualifiedAddress } from '../types/QualifiedAddress';
-import { SenderKeys } from '../LibSignalStores';
+import { SenderKeys } from '../LibSpartannStores';
 import type {
   TextAttachmentType,
   UploadedAttachmentType,
@@ -69,7 +69,7 @@ import { concat, isEmpty, map } from '../util/iterables';
 import type { SendTypesType } from '../util/handleMessageSend';
 import { shouldSaveProto, sendTypesEnum } from '../util/handleMessageSend';
 import type { DurationInSeconds } from '../util/durations';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as log from '../logging/log';
 import type { EmbeddedContactWithUploadedAvatar } from '../types/EmbeddedContact';
 import {
@@ -1885,7 +1885,7 @@ export default class MessageSender {
       }
 
       if (initialSavePromise === undefined) {
-        initialSavePromise = window.Signal.Data.insertSentProto(
+        initialSavePromise = window.Spartann.Data.insertSentProto(
           {
             contentHint,
             proto,
@@ -1901,7 +1901,7 @@ export default class MessageSender {
         await initialSavePromise;
       } else {
         const id = await initialSavePromise;
-        await window.Signal.Data.insertProtoRecipients({
+        await window.Spartann.Data.insertProtoRecipients({
           id,
           recipientServiceId,
           deviceIds,
@@ -2178,16 +2178,16 @@ export default class MessageSender {
 
   async fetchLinkPreviewMetadata(
     href: string,
-    abortSignal: AbortSignal
+    abortSpartann: AborSpartanan
   ): Promise<null | LinkPreviewMetadata> {
-    return this.server.fetchLinkPreviewMetadata(href, abortSignal);
+    return this.server.fetchLinkPreviewMetadata(href, abortSpartann);
   }
 
   async fetchLinkPreviewImage(
     href: string,
-    abortSignal: AbortSignal
+    abortSpartann: AborSpartanan
   ): Promise<null | LinkPreviewImage> {
-    return this.server.fetchLinkPreviewImage(href, abortSignal);
+    return this.server.fetchLinkPreviewImage(href, abortSpartann);
   }
 
   async makeProxiedRequest(

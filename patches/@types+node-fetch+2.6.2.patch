@@ -6,9 +6,9 @@ index 346d0b2..8b3efdd 100755
  import FormData = require('form-data');
  import { RequestOptions } from "http";
  import { URLSearchParams, URL } from "url";
--import { AbortSignal } from "./externals";
+-import { Abortspartan } from "./externals";
 +// Avoid type conflicts!
-+// import { AbortSignal } from "./externals";
++// import { Abortspartan } from "./externals";
  
  export class Request extends Body {
      constructor(input: RequestInfo, init?: RequestInit);

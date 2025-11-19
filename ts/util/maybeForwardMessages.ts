@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AttachmentType } from '../types/Attachment';
@@ -69,7 +69,7 @@ export async function maybeForwardMessages(
     loadContactData,
     loadPreviewData,
     loadStickerData,
-  } = window.Signal.Migrations;
+  } = window.Spartann.Migrations;
 
   let timestampOffset = 0;
 

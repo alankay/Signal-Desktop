@@ -1,7 +1,7 @@
-// Copyright 2023 Signal Messenger, LLC
+// Copyright 2023 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { Proto } from '@signalapp/mock-server';
+import { Proto } from '@Spartannapp/mock-server';
 import { assert } from 'chai';
 import createDebug from 'debug';
 import Long from 'long';
@@ -555,7 +555,7 @@ describe('editing', function (this: Mocha.Suite) {
 
       debug("getting friend's conversationId");
       const conversationId = await page.evaluate(
-        serviceId => window.SignalCI?.getConversationId(serviceId),
+        serviceId => window.SpartannCI?.getConversationId(serviceId),
         contact.aci
       );
       debug(`got friend's conversationId: ${conversationId}`);
@@ -589,7 +589,7 @@ describe('editing', function (this: Mocha.Suite) {
       {
         debug('getting message from app (original)');
         const messages = await page.evaluate(
-          timestamp => window.SignalCI?.getMessagesBySentAt(timestamp),
+          timestamp => window.SpartannCI?.getMessagesBySentAt(timestamp),
           originalMessageTimestamp
         );
         strictAssert(messages, 'messages does not exist');
@@ -640,7 +640,7 @@ describe('editing', function (this: Mocha.Suite) {
       {
         debug('getting message from app');
         const messages = await page.evaluate(
-          timestamp => window.SignalCI?.getMessagesBySentAt(timestamp),
+          timestamp => window.SpartannCI?.getMessagesBySentAt(timestamp),
           originalMessageTimestamp
         );
         strictAssert(messages, 'messages does not exist');
@@ -735,7 +735,7 @@ describe('editing', function (this: Mocha.Suite) {
       {
         debug('getting edited message from app (v4)');
         const messages = await page.evaluate(
-          timestamp => window.SignalCI?.getMessagesBySentAt(timestamp),
+          timestamp => window.SpartannCI?.getMessagesBySentAt(timestamp),
           originalMessageTimestamp
         );
         strictAssert(messages, 'messages does not exist');

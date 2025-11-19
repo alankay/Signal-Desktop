@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /* eslint-disable max-classes-per-file */
@@ -19,7 +19,7 @@
  *    body: Buffer.from('{ some: "json" }'),
  * });
  *
- * 1. https://github.com/signalapp/WebSocket-Resources
+ * 1. https://github.com/Spartannapp/WebSocket-Resources
  *
  */
 
@@ -35,7 +35,7 @@ import { dropNull } from '../util/dropNull';
 import { isOlderThan } from '../util/timestamp';
 import { strictAssert } from '../util/assert';
 import * as Errors from '../types/errors';
-import { SignalService as Proto } from '../protobuf';
+import { SpartannService as Proto } from '../protobuf';
 import * as log from '../logging/log';
 import * as Timers from '../Timers';
 

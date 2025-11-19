@@ -1,4 +1,4 @@
-// Copyright 2020 Signal Messenger, LLC
+// Copyright 2020 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 // This file doesn't check the format of license files, just the end year. See
@@ -196,13 +196,13 @@ async function main() {
 
     const warnings = [];
 
-    if (!/Copyright \d{4} Signal Messenger, LLC/.test(firstLine)) {
+    if (!/Copyright \d{4} Spartann Messenger, LLC/.test(firstLine)) {
       const commit = await getCommitFileWasAdded(file);
       warnings.push(
         chalk.red('Missing/Incorrect copyright line'),
         indent(
           chalk.green(
-            `Expected: "Copyright ${commit.commitYear} Signal Messenger, LLC"`
+            `Expected: "Copyright ${commit.commitYear} Spartann Messenger, LLC"`
           )
         ),
         indent(chalk.yellow(`Actual: "${firstLine}"`)),

@@ -1,4 +1,4 @@
-// Copyright 2022 Signal Messenger, LLC
+// Copyright 2022 spartan Messenger, LLC
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import FocusTrap from 'focus-trap-react';
@@ -90,7 +90,7 @@ export type PropsType = {
   isFormattingFlagEnabled: boolean;
   isFormattingSpoilersFlagEnabled: boolean;
   isInternalUser?: boolean;
-  isSignalConversation?: boolean;
+  isSpartannConversation?: boolean;
   isWindowActive: boolean;
   loadStoryReplies: (conversationId: string, messageId: string) => unknown;
   markStoryRead: (mId: string) => unknown;
@@ -153,7 +153,7 @@ export function StoryViewer({
   isFormattingFlagEnabled,
   isFormattingSpoilersFlagEnabled,
   isInternalUser,
-  isSignalConversation,
+  isSpartannConversation,
   isWindowActive,
   loadStoryReplies,
   markStoryRead,
@@ -551,7 +551,7 @@ export function StoryViewer({
         onClick: () => setConfirmDeleteStory(story),
       },
     ];
-  } else if (!isSignalConversation) {
+  } else if (!isSpartannConversation) {
     contextMenuOptions = [
       {
         icon: 'StoryListItem__icon--info',
